@@ -3,14 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Hinotech Software — Soluții software simple, clare, făcute să dureze</title>
+<title>Hinotech — Soluții software simple, clare, făcute să dureze</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1300 1300'%3E%3Crect width='1300' height='1300' rx='300' fill='%23141311'/%3E%3Cg fill='%23FBFAF8' transform='translate(650 650) scale(.92) translate(-370.5 -351.5)'%3E%3Crect x='74' y='0' width='126' height='703'/%3E%3Crect x='541' y='0' width='126' height='703'/%3E%3Crect x='236' y='293' width='269' height='106'/%3E%3Crect x='-88' y='293' width='126' height='106'/%3E%3Crect x='703' y='293' width='126' height='106'/%3E%3C/g%3E%3C/svg%3E">
 <meta name="description" content="O firmă tehnologică din Republica Moldova, cu produse în română și în rusă.">
 <meta name="theme-color" content="#141311">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
 <style>
-/* Hinotech Software · la home (grafica decisa sulla tela Claude Design «Hinotech · deschiderea»).
+/* Hinotech · la home (grafica decisa sulla tela Claude Design «Hinotech · deschiderea»).
    1 · l'apertura scura: un tunnel con una frase al centro; attorno arrivano a cascata, partendo vicino al
        centro, quattro parole (securitate, integrare, eficiență, simplitate), ognuna con il suo simbolo
        (due motivi moldoveni cuciti a punto croce, due wagara giapponesi in un medaglione). Alla fine i
@@ -26,14 +27,15 @@
   --l1:rgba(20,19,17,.08);--l2:rgba(20,19,17,.12);--l3:rgba(20,19,17,.2);
   --d1:#F4F1EC;--d2:#CFC9BF;--d3:#948E84;--d4:#5E5952;--dl:rgba(255,255,255,.09);
   --rust:#9C4A38;--rust-n:#C06B54;
-  --inter:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --sans:"IBM Plex Sans","Segoe UI",system-ui,-apple-system,sans-serif;
+  --display:"Schibsted Grotesk","IBM Plex Sans","Helvetica Neue",Arial,sans-serif;
   --mono:"IBM Plex Mono",ui-monospace,"Cascadia Mono",monospace;
   --ease:cubic-bezier(.2,.65,.2,1);
   --wrap:1200px;--pad:clamp(20px,4.4vw,56px);--nav:64px;
 }
 *{box-sizing:border-box}
 html{background:var(--ink);-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--ink);color:var(--ink);font:400 16px/1.6 var(--inter);font-optical-sizing:auto;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-x:clip}
+body{margin:0;background:var(--ink);color:var(--ink);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-x:clip}
 a{color:inherit;text-decoration:none}
 h1,h2,h3,h4,p,ul,figure{margin:0}
 ul{padding:0;list-style:none}
@@ -48,9 +50,21 @@ section{position:relative}
 [id]{scroll-margin-top:var(--nav)}
 
 /* ── elementi comuni ── */
-.mark{display:block;flex:none;width:28px;height:28px}
-.brand{display:inline-flex;align-items:center;gap:11px;font-weight:600;font-size:15px;letter-spacing:-.015em;white-space:nowrap}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:42px;padding:0 18px;border-radius:10px;font:500 15px/1 var(--inter);letter-spacing:-.01em;white-space:nowrap;transition:background-color .18s var(--ease),box-shadow .18s var(--ease),transform .18s var(--ease),color .18s}
+.brand{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+/* il logo (tela «Hinotech · logo, una sola H»): la H del nome è il segno, un incastro passante con le misure della H di
+   Schibsted Grotesk 600 (aste 126, traversa 106, maiuscole 703 su 1000): due aste e una traversa che le attraversa ed esce dai due lati.
+   Nel menu, all'apertura, c'è il nome completo; dopo due secondi INOTECH rientra nella H, dall'ultima lettera, e resta il
+   segno; passando sopra con il mouse o con la tastiera il nome si riapre. Con «riduci movimento» resta il nome completo. */
+.wm{font:600 16px/1 var(--display);letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
+.wm-h{display:inline-block;height:.703em;width:.977em;margin-right:.14em;fill:currentColor;vertical-align:baseline;overflow:visible}
+.wm span{display:inline-block}
+.wm-t{display:inline-block;vertical-align:top;overflow:hidden;white-space:nowrap;max-width:var(--w,7em);transition:max-width .6s var(--ease) .12s}
+.wm-t span{display:inline-block;transition:opacity .3s var(--ease),transform .45s var(--ease);transition-delay:calc(var(--i) * 40ms + .1s)}
+.nav .brand.fold .wm-t{max-width:0}
+.nav .brand.fold .wm-t span{opacity:0;transform:translateX(-.35em);transition-delay:calc((6 - var(--i)) * 40ms)}
+.nav .brand.fold:hover .wm-t,.nav .brand.fold:focus-visible .wm-t{max-width:var(--w,7em);transition-delay:0s}
+.nav .brand.fold:hover .wm-t span,.nav .brand.fold:focus-visible .wm-t span{opacity:1;transform:none;transition-delay:calc(var(--i) * 40ms + .1s)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:42px;padding:0 18px;border-radius:10px;font:500 15px/1 var(--sans);letter-spacing:-.01em;white-space:nowrap;transition:background-color .18s var(--ease),box-shadow .18s var(--ease),transform .18s var(--ease),color .18s}
 .btn:active{transform:translateY(1px)}
 .btn span{display:inline-block;transition:transform .22s var(--ease)}
 .btn:hover span{transform:translateX(3px)}
@@ -66,10 +80,10 @@ section{position:relative}
 .lnk{display:inline-flex;align-items:center;gap:6px;font-weight:500;transition:color .18s var(--ease)}
 .lnk span{display:inline-block;transition:transform .22s var(--ease)}
 .lnk:hover span{transform:translateX(3px)}
-.lbl{display:inline-flex;align-items:center;gap:10px;font:500 14px/1 var(--inter);color:var(--ink3)}
+.lbl{display:inline-flex;align-items:center;gap:10px;font:500 14px/1 var(--sans);color:var(--ink3)}
 .lbl i{width:8px;height:8px;border-radius:2px;background:var(--rust)}
 .mono{font:400 12.5px/1.55 var(--mono);letter-spacing:.04em;color:var(--ink4)}
-.h2{font:600 clamp(32px,4.2vw,56px)/1.04 var(--inter);letter-spacing:-.04em;text-wrap:balance;color:var(--ink)}
+.h2{font:600 clamp(32px,4.2vw,56px)/1.04 var(--display);letter-spacing:-.02em;text-wrap:balance;color:var(--ink)}
 .sec{padding:clamp(96px,15vh,170px) 0}
 .sec-h{display:grid;gap:22px;margin-bottom:clamp(44px,7vh,72px)}
 .sec-h.split{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:end;column-gap:64px}
@@ -102,7 +116,7 @@ section{position:relative}
 .sw-i{display:grid;grid-template-columns:40px minmax(0,1fr);align-items:center;column-gap:14px;padding:12px;border-radius:10px;transition:background-color .15s var(--ease)}
 .sw-i:hover{background:rgba(255,255,255,.05)}
 .sw-ic{display:block;width:40px;height:40px;border-radius:10px;box-shadow:0 0 0 1px rgba(255,255,255,.12)}
-.sw-tx b{display:block;font:500 14.5px/1.3 var(--inter);letter-spacing:-.01em}
+.sw-tx b{display:block;font:500 14.5px/1.3 var(--sans);letter-spacing:-.01em}
 .sw-tx>span{display:block;margin-top:3px;font-size:13.5px;line-height:1.45;color:var(--d3)}
 .nav.on-light .sw-p{background:rgba(251,250,248,.98);box-shadow:0 0 0 1px var(--l2),0 26px 50px -18px rgba(20,19,17,.25);color:var(--ink)}
 .nav.on-light .sw-i:hover{background:rgba(20,19,17,.04)}
@@ -113,11 +127,11 @@ section{position:relative}
 .nav.on-light .menu-b{box-shadow:inset 0 0 0 1px var(--l3)}
 .menu{position:fixed;inset:0;z-index:60;display:flex;flex-direction:column;padding:calc(var(--nav) + 24px) var(--pad) 32px;background:rgba(251,250,248,.97);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);color:var(--ink)}
 .menu[hidden]{display:none}
-.menu a{padding:12px 0;border-bottom:1px solid var(--l1);font:600 28px/1.2 var(--inter);letter-spacing:-.03em}
+.menu a{padding:12px 0;border-bottom:1px solid var(--l1);font:600 28px/1.2 var(--display);letter-spacing:-.02em}
 .menu .btn{margin-top:28px;height:50px;font-size:16px;border:0}
 .menu-x{position:absolute;right:var(--pad);top:15px;height:34px;padding:0 14px;border-radius:8px;box-shadow:inset 0 0 0 1px var(--l3);font-size:14px;font-weight:500}
 /* nel menu del telefono «Software» è una riga che si apre con il «+» */
-.menu-sw{display:flex;align-items:center;justify-content:space-between;width:100%;padding:12px 0;border-bottom:1px solid var(--l1);font:600 28px/1.2 var(--inter);letter-spacing:-.03em;text-align:left}
+.menu-sw{display:flex;align-items:center;justify-content:space-between;width:100%;padding:12px 0;border-bottom:1px solid var(--l1);font:600 28px/1.2 var(--display);letter-spacing:-.02em;text-align:left}
 .pm{position:relative;flex:none;width:14px;height:14px;transition:transform .25s var(--ease)}
 .pm::before,.pm::after{content:"";position:absolute;left:0;top:6.4px;width:14px;height:1.4px;border-radius:1px;background:currentColor}
 .pm::after{transform:rotate(90deg)}
@@ -140,14 +154,14 @@ section{position:relative}
 .tlabel{font:500 12px/1 var(--mono);letter-spacing:.32em;text-transform:uppercase;color:var(--rust-n)}
 .tun-title .th{margin-top:22px}
 /* la frase centrale: le stesse righe nel titolo e nella maschera */
-.hl{margin:0;font:650 clamp(42px,6.2vw,92px)/.98 var(--inter);letter-spacing:-.05em;white-space:nowrap;text-align:center}
+.hl{margin:0;font:700 clamp(42px,6.2vw,92px)/.98 var(--display);letter-spacing:-.025em;white-space:nowrap;text-align:center}
 .tun-title h1{background:linear-gradient(180deg,#FFFFFF 0%,#F4F1EC 45%,rgba(244,241,236,.42) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
 .tlead{margin-top:22px;max-width:34em;font-size:clamp(15px,1.25vw,18px);line-height:1.55;color:var(--d3)}
 .tun-title .ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:30px}
 /* una parola: in un angolo, il simbolo nell'angolo opposto, nessuna linea tra loro; maiuscola e grande
    (68 px sul computer, 44 sul telefono: lo script la adatta allo schermo) */
 .pr{position:absolute;left:0;top:0;margin:0;visibility:hidden;transform-origin:0 0;will-change:transform,opacity;pointer-events:none}
-.pr .q{position:absolute;left:0;top:0;margin:0;font:600 68px/1.1 var(--inter);letter-spacing:.01em;text-transform:uppercase;color:#F4F1EC;white-space:nowrap}
+.pr .q{position:absolute;left:0;top:0;margin:0;font:600 68px/1.1 var(--display);letter-spacing:.01em;text-transform:uppercase;color:#F4F1EC;white-space:nowrap}
 .pr-fig{position:absolute;left:0;top:0;width:200px;margin:0}
 .pr-fig svg{display:block;width:100%;height:auto;overflow:visible}
 .pr.ring .q{opacity:0!important}
@@ -155,7 +169,7 @@ section{position:relative}
 .tun-end{position:absolute;inset:0;z-index:1001;display:flex;align-items:center;justify-content:center;pointer-events:none}
 .tun-last{color:#F4F1EC;opacity:0;will-change:opacity,transform,filter}
 .tun-base{position:absolute;inset:0;margin:0;padding:0;list-style:none}
-.tun-base li{position:absolute;left:0;top:0;opacity:0;font:600 14px/1 var(--inter);letter-spacing:.14em;text-transform:uppercase;color:var(--d2);text-align:center;white-space:nowrap}
+.tun-base li{position:absolute;left:0;top:0;opacity:0;font:500 13px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--d2);text-align:center;white-space:nowrap}
 .tun-cue{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:10px;font:500 11px/1 var(--mono);letter-spacing:.3em;text-transform:uppercase;color:var(--d3);opacity:var(--cue,1);pointer-events:none}
 .tun-cue i{width:1px;height:26px;background:linear-gradient(to bottom,var(--rust-n),transparent)}
 /* la maschera: tre strati fissi. Il primo moltiplica (nero, lettere bianche: dentro le lettere si vede ciò che
@@ -178,19 +192,19 @@ section{position:relative}
 .lx-first{padding-top:34vh}   /* quando la maschera si apre del tutto, la frase sta a metà schermo */
 .lx-cap{display:flex;align-items:center;gap:12px;font:500 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink4)}
 .lx-cap b{font-weight:500;color:var(--ink)}
-.lx-stmt{margin-top:30px;max-width:27em;font:500 clamp(26px,2.8vw,40px)/1.13 var(--inter);letter-spacing:-.025em;color:var(--ink4);text-wrap:pretty}
+.lx-stmt{margin-top:30px;max-width:27em;font:500 clamp(26px,2.8vw,40px)/1.13 var(--display);letter-spacing:-.02em;color:var(--ink4);text-wrap:pretty}
 .lx-stmt b{font-weight:500;color:var(--ink)}
 .lx-ch-h{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:64px;row-gap:22px;margin-top:30px}
-.lx-h2{font:500 clamp(36px,3.6vw,52px)/1.02 var(--inter);letter-spacing:-.032em;color:var(--ink)}
-.lx-lead{font:400 clamp(17px,1.4vw,20px)/1.5 var(--inter);letter-spacing:-.012em;color:var(--ink3);max-width:27em;padding-top:4px}
-.lx-more{display:inline-flex;align-items:center;gap:8px;margin-top:26px;font:500 15px/1 var(--inter);color:var(--ink)}
+.lx-h2{font:600 clamp(36px,3.6vw,52px)/1.02 var(--display);letter-spacing:-.02em;color:var(--ink)}
+.lx-lead{font:400 clamp(17px,1.4vw,20px)/1.5 var(--sans);letter-spacing:0;color:var(--ink3);max-width:27em;padding-top:4px}
+.lx-more{display:inline-flex;align-items:center;gap:8px;margin-top:26px;font:500 15px/1 var(--sans);color:var(--ink)}
 .lx-more i{font-style:normal;color:var(--ink4);transition:transform .22s var(--ease)}
 .lx-more:hover i{transform:translate(2px,-2px)}
 .lx-figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:clamp(56px,8vh,80px)}
 .lx-fig{display:flex;flex-direction:column;min-height:470px;padding:22px 28px 30px;border-radius:16px;background:var(--paper2);box-shadow:inset 0 0 0 1px var(--l1)}
 .lx-fig .n{font:500 11px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ink4)}
 .lx-fig svg{display:block;width:100%;height:240px;margin:30px 0 auto;overflow:visible}
-.lx-fig h3{margin-top:30px;font:500 17px/1.3 var(--inter);letter-spacing:-.015em}
+.lx-fig h3{margin-top:30px;font:600 17px/1.3 var(--display);letter-spacing:-.01em}
 .lx-fig p:not(.n){margin-top:6px;font-size:15px;line-height:1.55;color:var(--ink3);max-width:23em}
 .iso polygon,.iso path,.iso line{fill:var(--paper2);stroke:var(--ink);stroke-width:1;stroke-linejoin:round;vector-effect:non-scaling-stroke}
 .iso .hi polygon{stroke:var(--rust)}
@@ -208,7 +222,7 @@ section{position:relative}
 .lx-shine{position:absolute;inset:0;z-index:3;border-radius:inherit;pointer-events:none;box-shadow:inset 0 0 0 1px rgba(255,255,255,.36);-webkit-mask-image:radial-gradient(ellipse 260px 260px at var(--mx,30%) var(--my,0%),#000 0%,rgba(0,0,0,.55) 30%,rgba(0,0,0,.18) 50%,transparent 70%);mask-image:radial-gradient(ellipse 260px 260px at var(--mx,30%) var(--my,0%),#000 0%,rgba(0,0,0,.55) 30%,rgba(0,0,0,.18) 50%,transparent 70%)}
 .lx-bar{position:relative;display:flex;align-items:center;gap:10px;height:46px;padding:0 18px;border-bottom:1px solid rgba(255,255,255,.06);font:400 12px/1 var(--mono);letter-spacing:.03em;color:var(--d3)}
 .lx-bar>span:not(.t):not(.r){min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
-.lx-bar .t{flex:none;font:500 13.5px/1 var(--inter);letter-spacing:-.005em;color:var(--d1)}
+.lx-bar .t{flex:none;font:500 13.5px/1 var(--sans);letter-spacing:-.005em;color:var(--d1)}
 .lx-bar .r{margin-left:auto;display:flex;gap:6px}
 .lx-bar .r i{width:9px;height:9px;border-radius:3px;background:rgba(255,255,255,.1)}
 .lx-bar>svg{flex:none;width:16px;height:16px}
@@ -221,22 +235,22 @@ section{position:relative}
 .lx-mod{display:grid;grid-template-columns:16px 104px minmax(0,1fr);align-items:center;column-gap:14px;height:54px;padding:0 20px;border-top:1px solid rgba(255,255,255,.05)}
 .lx-mod:first-child{border-top:0}
 .lx-mod svg{width:16px;height:16px;fill:none;stroke:var(--d2);stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}
-.lx-mod b{font:500 15px/1 var(--inter);letter-spacing:-.01em;color:var(--d1)}
+.lx-mod b{font:500 15px/1 var(--sans);letter-spacing:-.01em;color:var(--d1)}
 .lx-mod span{font:400 12.5px/1.3 var(--mono);color:var(--d3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .lx-foot{position:absolute;left:0;right:0;bottom:0;height:44px;display:flex;align-items:center;padding:0 20px;border-top:1px solid rgba(255,255,255,.06);font:400 12px/1 var(--mono);color:var(--d4)}
 .lx-k{font:500 10.5px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--d4)}
 .lx-pb{position:relative;padding:22px 22px 0}
 .lx-chips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px}
-.lx-chip{display:flex;align-items:center;gap:9px;height:40px;padding:0 12px;border-radius:9px;background:rgba(255,255,255,.04);box-shadow:inset 0 0 0 1px rgba(255,255,255,.08);font:500 13.5px/1 var(--inter);color:var(--d1)}
+.lx-chip{display:flex;align-items:center;gap:9px;height:40px;padding:0 12px;border-radius:9px;background:rgba(255,255,255,.04);box-shadow:inset 0 0 0 1px rgba(255,255,255,.08);font:500 13.5px/1 var(--sans);color:var(--d1)}
 .lx-chip svg,.lx-chk svg{flex:none;width:14px;height:14px;fill:none;stroke:var(--rust-n);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.lx-spec{display:flex;align-items:center;gap:10px;height:44px;margin-top:14px;padding:0 14px;border-radius:9px;background:rgba(192,107,84,.1);box-shadow:inset 0 0 0 1px rgba(192,107,84,.28);font:500 13.5px/1 var(--inter)}
+.lx-spec{display:flex;align-items:center;gap:10px;height:44px;margin-top:14px;padding:0 14px;border-radius:9px;background:rgba(192,107,84,.1);box-shadow:inset 0 0 0 1px rgba(192,107,84,.28);font:500 13.5px/1 var(--sans)}
 .lx-spec i{width:8px;height:8px;border-radius:2px;background:var(--rust-n)}
 .lx-ghost{position:absolute;padding:22px;border-radius:14px;border:1px dashed var(--l3);background:rgba(244,241,236,.7)}
 .lx-ghost .k{font:500 10.5px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink4)}
-.lx-ghost .t{margin-top:12px;font:500 17px/1.3 var(--inter);letter-spacing:-.015em;color:var(--ink3)}
+.lx-ghost .t{margin-top:12px;font:600 17px/1.3 var(--display);letter-spacing:-.01em;color:var(--ink3)}
 .lx-ghost .gc{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:22px}
 .lx-ghost .gc i{height:34px;border-radius:9px;border:1px dashed var(--l2)}
-.lx-jr{display:grid;grid-template-columns:56px minmax(0,1fr) 84px 84px;align-items:center;column-gap:16px;height:56px;padding:0 20px;border-top:1px solid rgba(255,255,255,.05);font:400 14px/1.3 var(--inter);color:var(--d1)}
+.lx-jr{display:grid;grid-template-columns:56px minmax(0,1fr) 84px 84px;align-items:center;column-gap:16px;height:56px;padding:0 20px;border-top:1px solid rgba(255,255,255,.05);font:400 14px/1.3 var(--sans);color:var(--d1)}
 .lx-jr.h{height:38px;border-top:0;font:500 10.5px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--d4)}
 .lx-jr time,.lx-jr code{font:400 12.5px/1 var(--mono);color:var(--d3)}
 .lx-jr code.p{color:var(--d4)}
@@ -244,7 +258,7 @@ section{position:relative}
 .lx-chain{position:absolute;left:0;top:0;pointer-events:none;fill:none;stroke:var(--rust-n);stroke-width:1.1;stroke-linecap:round;opacity:.75}
 .lx-story [data-k="draw"]{stroke-dasharray:1 1}
 .lx-chks{padding-top:6px}
-.lx-chk{display:grid;grid-template-columns:16px minmax(0,1fr) auto;align-items:center;column-gap:12px;height:52px;padding:0 20px;border-top:1px solid rgba(255,255,255,.05);font:400 14px/1.3 var(--inter);color:var(--d1)}
+.lx-chk{display:grid;grid-template-columns:16px minmax(0,1fr) auto;align-items:center;column-gap:12px;height:52px;padding:0 20px;border-top:1px solid rgba(255,255,255,.05);font:400 14px/1.3 var(--sans);color:var(--d1)}
 .lx-chk:first-child{border-top:0}
 .lx-chk b{font-weight:400}
 .lx-chk span{font:400 12px/1 var(--mono);color:var(--d3)}
@@ -261,7 +275,7 @@ section{position:relative}
 .lx-g4 svg{display:block;width:40px;height:40px;margin-bottom:34px;overflow:visible}
 .lx-g4 svg *{fill:none;stroke:var(--ink);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
 .lx-g4 svg .hi{stroke:var(--rust)}
-.lx-g4 h3{font:500 16px/1.3 var(--inter);letter-spacing:-.015em}
+.lx-g4 h3{font:600 16px/1.3 var(--display);letter-spacing:-.01em}
 .lx-g4 p{margin-top:8px;font-size:14.5px;line-height:1.55;color:var(--ink3)}
 
 /* chi siamo */
@@ -275,21 +289,21 @@ section{position:relative}
 .lx-box.no{border:1px dashed var(--l3);color:var(--ink3)}
 .lx-box.no h3{color:var(--ink4)}
 .lx-name{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;column-gap:48px;row-gap:14px;margin-top:12px;padding:26px 30px;border-radius:16px;background:var(--paper2);box-shadow:inset 0 0 0 1px var(--l1)}
-.lx-name h3{font:500 17px/1.3 var(--inter);letter-spacing:-.015em}
+.lx-name h3{font:600 17px/1.3 var(--display);letter-spacing:-.01em}
 .lx-name div p{margin-top:6px;font-size:15px;line-height:1.6;color:var(--ink3);max-width:52em}
 .lx-name .pl{font:400 12.5px/1.6 var(--mono);color:var(--ink4);text-align:right}
 
 /* il contatto e il piè di pagina nero */
 .lx-close{padding:clamp(130px,18vh,170px) 0 clamp(120px,16vh,150px);text-align:center}
 .lx-close .lx-cap{justify-content:center}
-.lx-close h2{margin-top:26px;font:500 clamp(34px,3.6vw,52px)/1.06 var(--inter);letter-spacing:-.032em;text-wrap:balance}
+.lx-close h2{margin-top:26px;font:600 clamp(34px,3.6vw,52px)/1.06 var(--display);letter-spacing:-.02em;text-wrap:balance}
 .lx-close .wrap>p:not(.lx-cap){margin-top:20px;font-size:17px;color:var(--ink3)}
 .lx-ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:34px}
 .lx-ft{background:var(--ink);color:var(--d2);padding:72px 0 36px;font-size:14px}
 .lx-ft-in{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(4,minmax(0,1fr));column-gap:32px;row-gap:36px}
 .lx-ft .brand{color:var(--d1)}
 .lx-ft-b p{margin-top:16px;max-width:20em;color:var(--d3)}
-.lx-ft h4{margin-bottom:14px;font:500 13px/1 var(--inter);color:var(--d1)}
+.lx-ft h4{margin-bottom:14px;font:500 13px/1 var(--sans);color:var(--d1)}
 .lx-ft-c a,.lx-ft-c span{display:block;padding:5px 0;color:var(--d3);transition:color .15s var(--ease)}
 .lx-ft-c a:hover{color:var(--d1)}
 .lx-ft-c .soon{color:var(--d4)}
@@ -370,9 +384,8 @@ section{position:relative}
 
 <header class="nav" id="nav">
   <div class="wrap nav-in">
-    <a class="brand" href="#top" aria-label="Hinotech Software, începutul paginii">
-      <svg class="mark" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7.5" fill="#9C4A38"/><path d="M9.3 7.6v12.8M18.7 7.6v12.8M9.3 14.6h9.4" fill="none" stroke="#FBFAF8" stroke-width="2.8" stroke-linecap="round"/></svg>
-      <span>Hinotech Software</span></a>
+    <a class="brand" href="#top" aria-label="Hinotech, începutul paginii">
+      <span class="wm" aria-hidden="true"><svg class="wm-h" viewBox="-88 0 977 703"><rect x="74" y="0" width="126" height="703"/><rect x="541" y="0" width="126" height="703"/><rect x="236" y="293" width="269" height="106"/><rect x="-88" y="293" width="126" height="106"/><rect x="703" y="293" width="126" height="106"/></svg><span class="wm-t"><span style="--i:0">I</span><span style="--i:1">N</span><span style="--i:2">O</span><span style="--i:3">T</span><span style="--i:4">E</span><span style="--i:5">C</span><span style="--i:6">H</span></span></span></a>
     <nav class="links" aria-label="Secțiuni">
       <div class="sw">
         <button class="sw-b" type="button" aria-expanded="false" aria-controls="sw-p">Software<svg class="chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.6l3 3 3-3"/></svg></button>
@@ -404,13 +417,13 @@ section{position:relative}
 
 <main>
 <!-- ═══ 1 · l'apertura: il tunnel; la frase al centro, i cinque principi attorno, ognuno con il suo simbolo ═══ -->
-<section class="tunnel" id="top" aria-label="Hinotech Software">
+<section class="tunnel" id="top" aria-label="Hinotech">
   <div class="tun-pin" id="tun-pin">
     <div class="tun-glow"></div>
     <div class="tun-view">
       <div class="tun-world" id="tun-world">
         <div class="tun-title" id="tun-title">
-          <div class="tf"><p class="tlabel intro" style="--d:60">Hinotech Software · Republica Moldova</p></div>
+          <div class="tf"><p class="tlabel intro" style="--d:60">Hinotech · Republica Moldova</p></div>
           <div class="th" id="tun-h"><h1 class="hl intro" style="--d:160">Soluții software<br>simple, clare,<br>făcute să dureze.</h1></div>
           <div class="tf"><p class="tlead intro" style="--d:300">O firmă tehnologică din Republica Moldova, cu produse în română și în rusă.</p>
           <div class="ctas intro" style="--d:420"><a class="btn btn-l" href="#despre">Despre noi <span>→</span></a><a class="btn btn-gl" href="#contact">Contact</a></div></div>
@@ -502,13 +515,13 @@ section{position:relative}
 <footer class="ft lx-ft">
   <div class="wrap">
     <div class="lx-ft-in">
-      <div class="lx-ft-b"><a class="brand" href="#top"><svg class="mark" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7.5" fill="#9C4A38"/><path d="M9.3 7.6v12.8M18.7 7.6v12.8M9.3 14.6h9.4" fill="none" stroke="#FBFAF8" stroke-width="2.8" stroke-linecap="round"/></svg><span>Hinotech Software</span></a><p>Soluții software simple, clare, făcute să dureze.</p></div>
+      <div class="lx-ft-b"><a class="brand" href="#top" aria-label="Hinotech"><span class="wm" aria-hidden="true"><svg class="wm-h" viewBox="-88 0 977 703"><rect x="74" y="0" width="126" height="703"/><rect x="541" y="0" width="126" height="703"/><rect x="236" y="293" width="269" height="106"/><rect x="-88" y="293" width="126" height="106"/><rect x="703" y="293" width="126" height="106"/></svg>INOTECH</span></a><p>Soluții software simple, clare, făcute să dureze.</p></div>
       <nav class="lx-ft-c" aria-label="Software"><h4>Software</h4><a href="privacybox.html">PrivacyBox</a></nav>
       <nav class="lx-ft-c" aria-label="Companie"><h4>Companie</h4><a href="#despre">Despre noi</a><a href="#principii">Principii</a><a href="#contact">Carieră</a></nav>
       <nav class="lx-ft-c" aria-label="Securitate"><h4>Securitate</h4><a href="#securitate">Securitate</a><span class="soon">Confidențialitate</span><span class="soon">Cookie-uri</span></nav>
       <div class="lx-ft-c"><h4>Contact</h4><a href="mailto:contact@hinotech.md">contact@hinotech.md</a><span>Coteala, raionul Briceni</span><span>Republica Moldova</span></div>
     </div>
-    <div class="lx-ft-bot"><span>© 2026 Hinotech Software</span><span><b>RO</b> / RU</span></div>
+    <div class="lx-ft-bot"><span>© 2026 Hinotech</span><span><b>RO</b> / RU</span></div>
   </div>
 </footer>
 </div>
@@ -670,7 +683,7 @@ nav.addEventListener('focusin', () => nav.classList.toggle('up', false));
     const t0 = mkT[0].getBoundingClientRect(), f = mkF.getBoundingClientRect();
     const fs = parseFloat(getComputedStyle(mkT[0]).fontSize);
     const g = document.createElement('canvas').getContext('2d');
-    g.font = `650 ${fs}px Inter`;
+    g.font = `700 ${fs}px "Schibsted Grotesk"`;
     const m = g.measureText('l'), inkL = -m.actualBoundingBoxLeft, inkR = m.actualBoundingBoxRight;
     const stemW = Math.max(2, inkR - inkL);
     const fx = f.left - t0.left + (inkL + inkR) / 2, fy = f.top - t0.top + f.height / 2;
@@ -739,27 +752,42 @@ nav.addEventListener('focusin', () => nav.classList.toggle('up', false));
     const nw = P.words.length;
     P.words.forEach((w, i) => { w.style.opacity = (0.12 + 0.88 * clamp01((pw - (i / nw) * 0.6) / 0.4)).toFixed(3); });
   }
-  /* la frase della sezione 1.0: ogni parola parte chiarissima e diventa scura mentre si scorre */
-  const stmt = $('#principii .lx-stmt'), SW = [];
-  for (const node of [...stmt.childNodes]) {
-    const b = node.nodeType === 1, frag = document.createDocumentFragment();
-    node.textContent.split(/(\s+)/).forEach(tok => {
-      if (!tok) return;
-      if (/^\s+$/.test(tok)) { frag.appendChild(document.createTextNode(tok)); return; }
-      const sp = document.createElement('span'); sp.textContent = tok; frag.appendChild(sp); SW.push([sp, b]);
-    });
-    node.replaceWith(frag);
-  }
+  /* le frasi grandi (1.0 Principii, 4.0 Despre noi): ogni parola parte chiarissima e diventa scura mentre si scorre;
+     la prima frase arriva al nero, il resto quasi nero */
   const ST0 = [229, 223, 213], STB = [20, 19, 17], STR = [43, 42, 40];
-  let stmtP = -1;
-  function paintStmt(p) {
-    const n = SW.length;
-    SW.forEach(([sp, b], i) => {
+  function splitWords(el) {
+    const W = [];
+    for (const node of [...el.childNodes]) {
+      const b = node.nodeType === 1, frag = document.createDocumentFragment();
+      node.textContent.split(/(\s+)/).forEach(tok => {
+        if (!tok) return;
+        if (/^\s+$/.test(tok)) { frag.appendChild(document.createTextNode(tok)); return; }
+        const sp = document.createElement('span'); sp.textContent = tok; frag.appendChild(sp); W.push([sp, b]);
+      });
+      node.replaceWith(frag);
+    }
+    return W;
+  }
+  function paintWords(W, p) {
+    const n = W.length;
+    W.forEach(([sp, b], i) => {
       const d = sm(clamp01((p - (i / n) * 0.75) / 0.25)), F = b ? STB : STR;
       sp.style.color = `rgb(${Math.round(lerp(ST0[0], F[0], d))},${Math.round(lerp(ST0[1], F[1], d))},${Math.round(lerp(ST0[2], F[2], d))})`;
     });
   }
+  /* la 1.0 segue la maschera del tunnel (nel render qui sotto) */
+  const stmt = $('#principii .lx-stmt'), SW = splitWords(stmt);
+  let stmtP = -1;
+  const paintStmt = p => paintWords(SW, p);
   if (REDUCE) paintStmt(1);
+  /* le altre seguono la loro posizione: cominciano quando la frase entra dal basso dello schermo e finiscono quando
+     la sua cima è salita a un terzo dell'altezza */
+  $$('.lx-stmt').filter(e => e !== stmt).forEach((e, k) => {
+    const W = splitWords(e);
+    if (REDUCE) { paintWords(W, 1); return; }
+    part({ el: e, key: 'stmt' + (k + 2), mode: 'enter', a: 0.9, b: 0.3, render(p) { paintWords(W, p); } });
+    io.observe(e);
+  });
   const mT = [0, 0], m = [0, 0];
   if (FINE && !REDUCE) addEventListener('pointermove', e => { mT[0] = (e.clientX / innerWidth - 0.5) * 2; mT[1] = (e.clientY / innerHeight - 0.5) * 2; kick(); }, { passive: true });
   part({
@@ -855,6 +883,11 @@ nav.addEventListener('focusin', () => nav.classList.toggle('up', false));
         k = Math.exp(Math.log(geo.kmax) * sm(u));
         mkT.forEach(t => { t.style.transform = k > 1.0005 ? `scale(${k.toFixed(4)})` : ''; });
         mkEdge.style.opacity = (sm(win(s, M0, M0 + 0.14)) * (1 - sm(win(k, 1.6, 5)))).toFixed(3);
+      } else if (mkEdge.style.opacity !== '' || mkT[0].style.transform !== '') {
+        /* fuori dalla maschera non resta acceso niente: tornando su dallo zoom, il bordo delle lettere (ingrandite)
+           restava visibile sopra il finale, perché la sua opacità in linea vince sulla regola degli strati preparati */
+        mkEdge.style.opacity = '';
+        mkT.forEach(t => { t.style.transform = ''; });
       }
       const dark = on && k < 25;
       if (dark !== maskDark) { maskDark = dark; onNav(); }
@@ -1007,6 +1040,16 @@ if (STILL || REDUCE) root.classList.add('ready');
 else if (document.fonts && document.fonts.ready) Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 900))]).then(go); else go();
 window.__parts = parts; window.__measure = measure; window.__kick = kick;
 if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { for (const o of parts) { if (o.resize) o.resize(); o.dirty = true; } kick(); });
+})();
+</script>
+<script>
+/* il logo del menu: all'apertura il nome completo; dopo due secondi INOTECH rientra nella H (non con «riduci movimento») */
+(() => {
+  const b = document.querySelector('.nav .brand'), t = b && b.querySelector('.wm-t');
+  if (!t || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const fit = () => t.style.setProperty('--w', t.scrollWidth + 'px');
+  fit(); document.fonts.ready.then(fit); addEventListener('resize', fit);
+  setTimeout(() => { fit(); b.classList.add('fold'); }, 2600);
 })();
 </script>
 </body>

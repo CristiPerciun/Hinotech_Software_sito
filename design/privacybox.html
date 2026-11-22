@@ -3,14 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>PrivacyBox — un produs Hinotech Software</title>
+<title>PrivacyBox — un produs Hinotech</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1300 1300'%3E%3Crect width='1300' height='1300' rx='300' fill='%23141311'/%3E%3Cg fill='%23FBFAF8' transform='translate(650 650) scale(.92) translate(-370.5 -351.5)'%3E%3Crect x='74' y='0' width='126' height='703'/%3E%3Crect x='541' y='0' width='126' height='703'/%3E%3Crect x='236' y='293' width='269' height='106'/%3E%3Crect x='-88' y='293' width='126' height='106'/%3E%3Crect x='703' y='293' width='126' height='106'/%3E%3C/g%3E%3C/svg%3E">
 <meta name="description" content="Protecția datelor pentru firme, după Legea nr. 195/2024: registrele, documentele și termenele unei firme, într-o singură consolă.">
 <meta name="theme-color" content="#0E0D0C">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
 <style>
-/* Hinotech Software · la pagina di PrivacyBox (grafica decisa sulla tela Claude Design «Hinotech · deschiderea»,
+/* Hinotech · la pagina di PrivacyBox (grafica decisa sulla tela Claude Design «Hinotech · deschiderea»,
    foglio «PrivacyBox · pagina»). Si apre dal menu «Software» della home.
    Lo stile e i movimenti sono quelli di linear.app: pagina scura, titolo che entra sfocato una volta sola,
    titoli fermi allo scroll, finestre di prodotto che si compongono quando entrano nello schermo (e si azzerano
@@ -23,14 +24,15 @@
   --dl:rgba(255,255,255,.08);--dl2:rgba(255,255,255,.12);
   --rust:#9C4A38;--rust-n:#C06B54;--rust-l:#E7A28C;
   --ink:#141311;--ink3:#5F5A52;--paper:#FBFAF8;
-  --inter:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --sans:"IBM Plex Sans","Segoe UI",system-ui,-apple-system,sans-serif;
+  --display:"Schibsted Grotesk","IBM Plex Sans","Helvetica Neue",Arial,sans-serif;
   --mono:"IBM Plex Mono",ui-monospace,"Cascadia Mono",monospace;
   --ease:cubic-bezier(.2,.65,.2,1);
   --wrap:1200px;--pad:clamp(20px,4.4vw,56px);--nav:64px;
 }
 *{box-sizing:border-box}
 html{background:var(--bg);-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--t1);font:400 16px/1.6 var(--inter);font-optical-sizing:auto;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--t1);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-x:clip}
 a{color:inherit;text-decoration:none}
 h1,h2,h3,h4,p,ul,ol,figure{margin:0}
 ul,ol{padding:0;list-style:none}
@@ -45,9 +47,21 @@ section{position:relative}
 [id]{scroll-margin-top:var(--nav)}
 
 /* ── il menu: lo stesso della home, sempre su fondo scuro ── */
-.mark{display:block;flex:none;width:28px;height:28px}
-.brand{display:inline-flex;align-items:center;gap:11px;font-weight:600;font-size:15px;letter-spacing:-.015em;white-space:nowrap}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:42px;padding:0 18px;border-radius:10px;font:500 15px/1 var(--inter);letter-spacing:-.01em;white-space:nowrap;transition:background-color .18s var(--ease),box-shadow .18s var(--ease),transform .18s var(--ease),color .18s}
+.brand{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+/* il logo (tela «Hinotech · logo, una sola H»): la H del nome è il segno, un incastro passante con le misure della H di
+   Schibsted Grotesk 600 (aste 126, traversa 106, maiuscole 703 su 1000): due aste e una traversa che le attraversa ed esce dai due lati.
+   Nel menu, all'apertura, c'è il nome completo; dopo due secondi INOTECH rientra nella H, dall'ultima lettera, e resta il
+   segno; passando sopra con il mouse o con la tastiera il nome si riapre. Con «riduci movimento» resta il nome completo. */
+.wm{font:600 16px/1 var(--display);letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
+.wm-h{display:inline-block;height:.703em;width:.977em;margin-right:.14em;fill:currentColor;vertical-align:baseline;overflow:visible}
+.wm span{display:inline-block}
+.wm-t{display:inline-block;vertical-align:top;overflow:hidden;white-space:nowrap;max-width:var(--w,7em);transition:max-width .6s var(--ease) .12s}
+.wm-t span{display:inline-block;transition:opacity .3s var(--ease),transform .45s var(--ease);transition-delay:calc(var(--i) * 40ms + .1s)}
+.nav .brand.fold .wm-t{max-width:0}
+.nav .brand.fold .wm-t span{opacity:0;transform:translateX(-.35em);transition-delay:calc((6 - var(--i)) * 40ms)}
+.nav .brand.fold:hover .wm-t,.nav .brand.fold:focus-visible .wm-t{max-width:var(--w,7em);transition-delay:0s}
+.nav .brand.fold:hover .wm-t span,.nav .brand.fold:focus-visible .wm-t span{opacity:1;transform:none;transition-delay:calc(var(--i) * 40ms + .1s)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:42px;padding:0 18px;border-radius:10px;font:500 15px/1 var(--sans);letter-spacing:-.01em;white-space:nowrap;transition:background-color .18s var(--ease),box-shadow .18s var(--ease),transform .18s var(--ease),color .18s}
 .btn:active{transform:translateY(1px)}
 .btn-s{height:34px;padding:0 14px;font-size:14px;border-radius:8px}
 .btn-d{background:var(--t1);color:var(--ink)}
@@ -73,13 +87,13 @@ section{position:relative}
 .sw-i{display:grid;grid-template-columns:40px minmax(0,1fr);align-items:center;column-gap:14px;padding:12px;border-radius:10px;transition:background-color .15s var(--ease)}
 .sw-i:hover{background:rgba(255,255,255,.05)}
 .sw-ic{display:block;width:40px;height:40px;border-radius:10px;box-shadow:0 0 0 1px rgba(255,255,255,.12)}
-.sw-tx b{display:flex;align-items:center;gap:8px;font:500 14.5px/1.3 var(--inter);letter-spacing:-.01em;color:var(--t1)}
+.sw-tx b{display:flex;align-items:center;gap:8px;font:500 14.5px/1.3 var(--sans);letter-spacing:-.01em;color:var(--t1)}
 .sw-tx>span{display:block;margin-top:3px;font-size:13.5px;line-height:1.45;color:var(--t3)}
 .sw-i[aria-current="page"] b::after{content:"";width:6px;height:6px;border-radius:2px;background:var(--rust-n)}
 .menu-b{display:none;margin-left:auto;height:34px;padding:0 14px;border-radius:8px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.2);font-size:14px;font-weight:500}
 .menu{position:fixed;inset:0;z-index:60;display:flex;flex-direction:column;padding:calc(var(--nav) + 24px) var(--pad) 32px;overflow-y:auto;background:rgba(14,13,12,.97);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);color:var(--t1)}
 .menu[hidden]{display:none}
-.menu>a,.menu-sw{padding:12px 0;border-bottom:1px solid var(--dl);font:600 28px/1.2 var(--inter);letter-spacing:-.03em}
+.menu>a,.menu-sw{padding:12px 0;border-bottom:1px solid var(--dl);font:600 28px/1.2 var(--display);letter-spacing:-.02em}
 .menu-sw{display:flex;align-items:center;justify-content:space-between;width:100%;text-align:left}
 .pm{position:relative;flex:none;width:14px;height:14px;transition:transform .25s var(--ease)}
 .pm::before,.pm::after{content:"";position:absolute;left:0;top:6.4px;width:14px;height:1.4px;border-radius:1px;background:currentColor}
@@ -97,7 +111,7 @@ section{position:relative}
 .pb-tag svg{flex:none;width:22px;height:22px;border-radius:6px;box-shadow:0 0 0 1px rgba(255,255,255,.14)}
 .pb-tag b{font-weight:600;letter-spacing:-.01em;color:var(--t1)}
 .pb-tag span::before{content:"·";margin-right:10px;color:var(--t4)}
-.pb-h1{margin-top:28px;font:600 clamp(38px,5.1vw,72px)/1.02 var(--inter);letter-spacing:-.042em}
+.pb-h1{margin-top:28px;font:700 clamp(38px,5.1vw,72px)/1.02 var(--display);letter-spacing:-.025em}
 .pb-h1 .ln{display:block;width:fit-content;background:linear-gradient(180deg,#FFFFFF 15%,#E4DED4 70%,#C9C2B7 115%);-webkit-background-clip:text;background-clip:text;color:transparent}
 .pb-sub{display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:20px 40px;margin-top:28px}
 .pb-sub p{max-width:34em;font-size:clamp(16px,1.25vw,18px);line-height:1.55;color:var(--t3)}
@@ -114,15 +128,15 @@ section{position:relative}
 
 /* la frase: ferma, la prima parte chiara e il resto grigio */
 .lead-s{padding:clamp(120px,18vh,180px) 0 clamp(110px,16vh,160px)}
-.lead-s h2{max-width:1060px;font:500 clamp(28px,3.35vw,48px)/1.1 var(--inter);letter-spacing:-.03em;color:#7A746B;text-wrap:pretty}
+.lead-s h2{max-width:1060px;font:500 clamp(28px,3.35vw,48px)/1.1 var(--display);letter-spacing:-.02em;color:#7A746B;text-wrap:pretty}
 .lead-s h2 b{font-weight:500;color:var(--t1)}
 
 /* i capitoli: titolo a sinistra, il perché a destra, poi la finestra che si compone */
 .ch{padding:clamp(110px,15vh,150px) 0 clamp(96px,13vh,130px);border-top:1px solid var(--dl)}
 .ch-h{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:64px;row-gap:22px;align-items:start}
-.ch-t{font:500 clamp(34px,3.4vw,48px)/1.04 var(--inter);letter-spacing:-.032em;color:var(--t1)}
-.ch-p{max-width:28em;padding-top:6px;font:400 clamp(17px,1.45vw,21px)/1.5 var(--inter);letter-spacing:-.012em;color:var(--t2)}
-.ch-more{display:inline-flex;align-items:center;gap:8px;margin-top:28px;font:500 15px/1 var(--inter);color:var(--t3);transition:color .15s var(--ease)}
+.ch-t{font:600 clamp(34px,3.4vw,48px)/1.04 var(--display);letter-spacing:-.02em;color:var(--t1)}
+.ch-p{max-width:28em;padding-top:6px;font:400 clamp(17px,1.45vw,21px)/1.5 var(--sans);letter-spacing:0;color:var(--t2)}
+.ch-more{display:inline-flex;align-items:center;gap:8px;margin-top:28px;font:500 15px/1 var(--sans);color:var(--t3);transition:color .15s var(--ease)}
 .ch-more i{font-style:normal;display:inline-block;transition:transform .22s var(--ease)}
 .ch-more:hover{color:var(--t1)}
 .ch-more:hover i{transform:translateX(3px)}
@@ -135,7 +149,7 @@ section{position:relative}
 .shine{position:absolute;inset:0;z-index:3;border-radius:inherit;pointer-events:none;box-shadow:inset 0 0 0 1px rgba(255,255,255,.34);-webkit-mask-image:radial-gradient(ellipse 260px 260px at var(--mx,30%) var(--my,0%),#000 0%,rgba(0,0,0,.55) 30%,rgba(0,0,0,.18) 50%,transparent 70%);mask-image:radial-gradient(ellipse 260px 260px at var(--mx,30%) var(--my,0%),#000 0%,rgba(0,0,0,.55) 30%,rgba(0,0,0,.18) 50%,transparent 70%)}
 .bar{position:relative;display:flex;align-items:center;gap:10px;height:46px;padding:0 18px;border-bottom:1px solid rgba(255,255,255,.06);font:400 12px/1 var(--mono);letter-spacing:.03em;color:var(--t3)}
 .bar>span:not(.t):not(.r){min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
-.bar .t{flex:none;font:500 13.5px/1 var(--inter);letter-spacing:-.005em;color:var(--t1)}
+.bar .t{flex:none;font:500 13.5px/1 var(--sans);letter-spacing:-.005em;color:var(--t1)}
 .bar .r{margin-left:auto;display:flex;gap:6px}
 .bar .r i{width:9px;height:9px;border-radius:3px;background:rgba(255,255,255,.1)}
 .k{font:500 10.5px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--t3)}
@@ -144,9 +158,9 @@ section{position:relative}
 /* 01 · il dosar: dal questionario ai documenti */
 .w-q{left:60px;top:110px;width:420px;height:404px;z-index:2}
 .q{position:relative;padding:22px 22px 0}
-.q-t{margin-top:12px;font:500 19px/1.3 var(--inter);letter-spacing:-.018em}
+.q-t{margin-top:12px;font:600 19px/1.3 var(--display);letter-spacing:-.01em}
 .q-a{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:18px}
-.opt{position:relative;display:flex;align-items:center;justify-content:center;height:40px;border-radius:9px;background:rgba(255,255,255,.04);box-shadow:inset 0 0 0 1px rgba(255,255,255,.09);font:500 14px/1 var(--inter);color:var(--t3)}
+.opt{position:relative;display:flex;align-items:center;justify-content:center;height:40px;border-radius:9px;background:rgba(255,255,255,.04);box-shadow:inset 0 0 0 1px rgba(255,255,255,.09);font:500 14px/1 var(--sans);color:var(--t3)}
 .opt.sel{color:var(--t1)}
 .opt .on{position:absolute;inset:0;border-radius:inherit;background:rgba(192,107,84,.14);box-shadow:inset 0 0 0 1px rgba(192,107,84,.62)}
 .opt b{position:relative;font-weight:500}
@@ -154,26 +168,26 @@ section{position:relative}
 .q-g{margin-top:6px}
 .q-g li{display:grid;grid-template-columns:22px minmax(0,1fr);column-gap:8px;padding:9px 0}
 .q-g svg{margin-top:2px;color:var(--rust-n)}
-.q-g b{display:block;font:500 14px/1.3 var(--inter);letter-spacing:-.005em}
+.q-g b{display:block;font:500 14px/1.3 var(--sans);letter-spacing:-.005em}
 .q-g span{display:block;margin-top:4px;font:400 12.5px/1.3 var(--mono);color:var(--t3)}
 .w-dos{left:490px;top:0;width:890px;height:524px}
 .dos{position:relative;padding-top:8px}
 .dos li{display:grid;grid-template-columns:26px minmax(0,1fr) 96px 58px 184px;align-items:center;column-gap:16px;height:78px;padding:0 22px;border-top:1px solid rgba(255,255,255,.05)}
 .dos li:first-child{border-top:0}
 .dos .n{font:400 12px/1 var(--mono);color:var(--t4)}
-.dos b{display:block;font:500 15px/1.25 var(--inter);letter-spacing:-.01em}
+.dos b{display:block;font:500 15px/1.25 var(--sans);letter-spacing:-.01em}
 .dos .d{display:block;margin-top:5px;font-size:13px;line-height:1.3;color:var(--t3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .pr{position:relative;height:3px;border-radius:2px;background:rgba(255,255,255,.08);overflow:hidden}
 .pr i{position:absolute;left:0;top:0;bottom:0;width:calc(var(--p) * 100%);border-radius:inherit;background:#CFC9BF;transform-origin:0 50%}
 .pr.part i{background:var(--rust-n)}
 .dos .c{font:400 12.5px/1 var(--mono);color:var(--t3);text-align:right}
-.tag{justify-self:start;display:inline-flex;align-items:center;gap:7px;height:28px;padding:0 10px;border-radius:7px;font:500 12.5px/1 var(--inter);white-space:nowrap}
+.tag{justify-self:start;display:inline-flex;align-items:center;gap:7px;height:28px;padding:0 10px;border-radius:7px;font:500 12.5px/1 var(--sans);white-space:nowrap}
 .tag.ok{color:var(--t2);background:rgba(255,255,255,.04);box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
 .tag.ok svg{width:13px;height:13px}
 .tag.miss{color:var(--rust-l);background:rgba(192,107,84,.12);box-shadow:inset 0 0 0 1px rgba(192,107,84,.34)}
 .tag.sign{color:var(--t1);background:rgba(255,255,255,.05);box-shadow:inset 0 0 0 1px rgba(255,255,255,.18)}
 .dos-f{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;gap:14px;height:64px;padding:0 22px;border-top:1px solid rgba(255,255,255,.06);font:400 12px/1 var(--mono);color:var(--t3)}
-.dos-f .dl{display:inline-flex;align-items:center;gap:8px;height:34px;padding:0 14px;border-radius:999px;background:#E9E4DC;color:var(--ink);font:500 13.5px/1 var(--inter)}
+.dos-f .dl{display:inline-flex;align-items:center;gap:8px;height:34px;padding:0 14px;border-radius:999px;background:#E9E4DC;color:var(--ink);font:500 13.5px/1 var(--sans)}
 .dos-f .r{margin-left:auto}
 
 /* i moduli, come l'elenco «Features» di linear.app: il «+» apre una riga di spiegazione */
@@ -199,25 +213,25 @@ section{position:relative}
 .phone img{width:100%;border-radius:37px}
 .w-mail{left:760px;top:548px;z-index:3;display:grid;grid-template-columns:34px minmax(0,1fr);column-gap:12px;width:332px;padding:16px 18px 17px}
 .w-mail .ic{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;color:var(--rust-n);background:rgba(192,107,84,.14);box-shadow:inset 0 0 0 1px rgba(192,107,84,.4)}
-.w-mail b{display:block;margin-top:7px;font:500 14.5px/1.3 var(--inter);letter-spacing:-.008em}
+.w-mail b{display:block;margin-top:7px;font:500 14.5px/1.3 var(--sans);letter-spacing:-.008em}
 .w-mail .s{display:block;margin-top:6px;font:400 12.5px/1 var(--mono);color:var(--t3)}
 .st-note{position:absolute;left:60px;top:716px;font:400 12px/1 var(--mono);letter-spacing:.04em;color:var(--t3)}
 
 /* 03 · sul motore comune: sei finestre del motore e, al centro, quello che è solo di PrivacyBox */
 .row{position:absolute;inset:0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
 .mw{top:40px;width:184px;height:300px}
-.mw-h{display:flex;align-items:center;gap:9px;height:46px;padding:0 16px;border-bottom:1px solid rgba(255,255,255,.06);font:500 13.5px/1 var(--inter);letter-spacing:-.005em}
+.mw-h{display:flex;align-items:center;gap:9px;height:46px;padding:0 16px;border-bottom:1px solid rgba(255,255,255,.06);font:500 13.5px/1 var(--sans);letter-spacing:-.005em}
 .mw-h .ic16{width:15px;height:15px;color:var(--t2)}
 .mw-l{padding:8px 16px 0}
 .mw-l li{padding:9px 0;border-top:1px solid rgba(255,255,255,.05);font-size:12.5px;line-height:1.35;color:var(--t2)}
 .mw-l li:first-child{border-top:0}
 .mw-l li.m{font:400 11.5px/1.35 var(--mono);color:var(--t3)}
-.mw-f{position:absolute;left:14px;right:14px;bottom:14px;display:flex;align-items:center;gap:8px;height:30px;padding:0 10px;border-radius:8px;background:rgba(192,107,84,.1);box-shadow:inset 0 0 0 1px rgba(192,107,84,.3);font:500 12px/1 var(--inter);color:var(--rust-l)}
+.mw-f{position:absolute;left:14px;right:14px;bottom:14px;display:flex;align-items:center;gap:8px;height:30px;padding:0 10px;border-radius:8px;background:rgba(192,107,84,.1);box-shadow:inset 0 0 0 1px rgba(192,107,84,.3);font:500 12px/1 var(--sans);color:var(--rust-l)}
 .mw-f .ic16{width:13px;height:13px;stroke-width:1.8}
 .mw.pb{top:16px;width:240px;height:348px;z-index:2;background:linear-gradient(180deg,#2A211D,#171513 62%);box-shadow:inset 0 0 0 1px rgba(192,107,84,.5),0 50px 100px -30px rgba(0,0,0,.9),0 0 90px -24px rgba(192,107,84,.3)}
 .mw.pb .mw-h svg{width:18px;height:18px;border-radius:5px}
 .pb-in{padding:20px 18px 0}
-.pb-big{margin-top:12px;font:500 21px/1.15 var(--inter);letter-spacing:-.02em}
+.pb-big{margin-top:12px;font:600 21px/1.15 var(--display);letter-spacing:-.015em}
 .pb-law{margin-top:8px;font:400 12.5px/1 var(--mono);color:var(--rust-l)}
 .pb-use{margin-top:26px;padding-top:18px;border-top:1px solid rgba(255,255,255,.07)}
 .dots{display:flex;gap:6px;margin-top:12px}
@@ -230,10 +244,10 @@ section{position:relative}
 
 /* la chiusa, come quella di linear.app: due righe e due bottoni tondi */
 .cl{padding:clamp(150px,22vh,220px) 0 clamp(140px,20vh,200px);border-top:1px solid var(--dl);text-align:center}
-.cl h2{font:600 clamp(34px,4.6vw,64px)/1.05 var(--inter);letter-spacing:-.04em;text-wrap:balance}
+.cl h2{font:700 clamp(34px,4.6vw,64px)/1.05 var(--display);letter-spacing:-.025em;text-wrap:balance}
 .cl h2 span{display:block;width:fit-content;margin-inline:auto;text-wrap:balance;background:linear-gradient(180deg,#FFFFFF 20%,#CFC9BF 120%);-webkit-background-clip:text;background-clip:text;color:transparent}
 .ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:40px}
-.pill{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 20px;border-radius:999px;font:500 15px/1 var(--inter);letter-spacing:-.01em;white-space:nowrap;transition:background-color .18s var(--ease),box-shadow .18s var(--ease),transform .18s var(--ease)}
+.pill{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 20px;border-radius:999px;font:500 15px/1 var(--sans);letter-spacing:-.01em;white-space:nowrap;transition:background-color .18s var(--ease),box-shadow .18s var(--ease),transform .18s var(--ease)}
 .pill:active{transform:translateY(1px)}
 .pill i{font-style:normal;display:inline-block;transition:transform .22s var(--ease)}
 .pill:hover i{transform:translate(2px,-2px)}
@@ -246,7 +260,7 @@ section{position:relative}
 .ft{padding:72px 0 36px;border-top:1px solid var(--dl);color:var(--t2);font-size:14px}
 .ft-in{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(4,minmax(0,1fr));column-gap:32px;row-gap:36px}
 .ft-b p{margin-top:16px;max-width:20em;color:var(--t3)}
-.ft h4{margin-bottom:14px;font:500 13px/1 var(--inter);color:var(--t1)}
+.ft h4{margin-bottom:14px;font:500 13px/1 var(--sans);color:var(--t1)}
 .ft-c a,.ft-c span{display:block;padding:5px 0;color:var(--t3);transition:color .15s var(--ease)}
 .ft-c a:hover{color:var(--t1)}
 .ft-c .soon{color:var(--t4)}
@@ -313,9 +327,8 @@ section{position:relative}
 
 <header class="nav" id="nav">
   <div class="wrap nav-in">
-    <a class="brand" href="home.html" aria-label="Hinotech Software, pagina principală">
-      <svg class="mark" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7.5" fill="#9C4A38"/><path d="M9.3 7.6v12.8M18.7 7.6v12.8M9.3 14.6h9.4" fill="none" stroke="#FBFAF8" stroke-width="2.8" stroke-linecap="round"/></svg>
-      <span>Hinotech Software</span></a>
+    <a class="brand" href="home.html" aria-label="Hinotech, pagina principală">
+      <span class="wm" aria-hidden="true"><svg class="wm-h" viewBox="-88 0 977 703"><rect x="74" y="0" width="126" height="703"/><rect x="541" y="0" width="126" height="703"/><rect x="236" y="293" width="269" height="106"/><rect x="-88" y="293" width="126" height="106"/><rect x="703" y="293" width="126" height="106"/></svg><span class="wm-t"><span style="--i:0">I</span><span style="--i:1">N</span><span style="--i:2">O</span><span style="--i:3">T</span><span style="--i:4">E</span><span style="--i:5">C</span><span style="--i:6">H</span></span></span></a>
     <nav class="links" aria-label="Secțiuni">
       <div class="sw">
         <button class="sw-b here" type="button" aria-expanded="false" aria-controls="sw-p">Software<svg class="chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.6l3 3 3-3"/></svg></button>
@@ -349,7 +362,7 @@ section{position:relative}
 <!-- ═══ l'apertura ═══ -->
 <section class="hero" id="top" aria-labelledby="pb-h1">
   <div class="wrap">
-    <p class="pb-tag intro" style="--d:40"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7.16" fill="#141311"/><g fill="#FBFAF8"><polygon points="11.65,7.07 24.31,9.20 22.80,10.55 12.91,8.77"/><polygon points="24.31,9.20 23.81,23.54 22.47,21.74 22.80,10.55"/><polygon points="23.81,23.54 11.90,20.31 13.05,19.27 22.47,21.74"/><polygon points="11.90,20.31 11.65,7.07 12.91,8.77 13.05,19.27"/><polygon points="8.01,8.28 21.08,10.67 19.53,12.08 9.33,10.09"/><polygon points="21.08,10.67 20.75,25.77 19.35,23.85 19.53,12.08"/><polygon points="20.75,25.77 8.48,22.16 9.64,21.10 19.35,23.85"/><polygon points="8.48,22.16 8.01,8.28 9.33,10.09 9.64,21.10"/></g></svg><b>PrivacyBox</b><span>Un produs Hinotech Software</span></p>
+    <p class="pb-tag intro" style="--d:40"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7.16" fill="#141311"/><g fill="#FBFAF8"><polygon points="11.65,7.07 24.31,9.20 22.80,10.55 12.91,8.77"/><polygon points="24.31,9.20 23.81,23.54 22.47,21.74 22.80,10.55"/><polygon points="23.81,23.54 11.90,20.31 13.05,19.27 22.47,21.74"/><polygon points="11.90,20.31 11.65,7.07 12.91,8.77 13.05,19.27"/><polygon points="8.01,8.28 21.08,10.67 19.53,12.08 9.33,10.09"/><polygon points="21.08,10.67 20.75,25.77 19.35,23.85 19.53,12.08"/><polygon points="20.75,25.77 8.48,22.16 9.64,21.10 19.35,23.85"/><polygon points="8.48,22.16 8.01,8.28 9.33,10.09 9.64,21.10"/></g></svg><b>PrivacyBox</b><span>Un produs Hinotech</span></p>
     <h1 class="pb-h1" id="pb-h1"><span class="ln intro" style="--d:130">Protecția datelor pentru firme,</span> <span class="ln intro" style="--d:250">după Legea nr. 195/2024.</span></h1>
     <div class="pb-sub">
       <p class="intro" style="--d:380">Registrele, documentele și termenele unei firme, într-&#8288;o singură consolă.</p>
@@ -369,7 +382,7 @@ section{position:relative}
 <!-- la frase -->
 <section class="lead-s" aria-label="Pe scurt">
   <div class="wrap">
-    <h2><b>Primul produs Hinotech Software.</b> Pentru propria companie sau, sub marca biroului, pentru fiecare client din portofoliu: dosarul rămâne la zi și gata pentru control.</h2>
+    <h2><b>Primul produs Hinotech.</b> Pentru propria companie sau, sub marca biroului, pentru fiecare client din portofoliu: dosarul rămâne la zi și gata pentru control.</h2>
   </div>
 </section>
 
@@ -456,7 +469,7 @@ section{position:relative}
 <!-- ═══ 03 · sul motore comune ═══ -->
 <section class="ch" id="motor" aria-labelledby="ch3">
   <div class="wrap">
-    <div class="ch-h"><h2 class="ch-t" id="ch3">Pe motorul<br>comun</h2><div><p class="ch-p">Clienții, rolurile, versiunile, registrele, termenele și jurnalul sunt scrise o singură dată, în motorul Hinotech Software. PrivacyBox le folosește pe toate; specific produsului este protecția datelor, după Legea nr. 195/2024.</p><a class="ch-more" href="home.html#arhitectura">Arhitectura <i aria-hidden="true">→</i></a></div></div>
+    <div class="ch-h"><h2 class="ch-t" id="ch3">Pe motorul<br>comun</h2><div><p class="ch-p">Clienții, rolurile, versiunile, registrele, termenele și jurnalul sunt scrise o singură dată, în motorul Hinotech. PrivacyBox le folosește pe toate; specific produsului este protecția datelor, după Legea nr. 195/2024.</p><a class="ch-more" href="home.html#arhitectura">Arhitectura <i aria-hidden="true">→</i></a></div></div>
   </div>
   <div class="stage" style="--sh:400px">
     <div class="canvas story" data-story role="img" aria-label="Cele șase module ale motorului comun și, la mijloc, PrivacyBox, care le folosește pe toate">
@@ -485,13 +498,13 @@ section{position:relative}
 <footer class="ft">
   <div class="wrap">
     <div class="ft-in">
-      <div class="ft-b"><a class="brand" href="home.html"><svg class="mark" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7.5" fill="#9C4A38"/><path d="M9.3 7.6v12.8M18.7 7.6v12.8M9.3 14.6h9.4" fill="none" stroke="#FBFAF8" stroke-width="2.8" stroke-linecap="round"/></svg><span>Hinotech Software</span></a><p>Soluții software simple, clare, făcute să dureze.</p></div>
+      <div class="ft-b"><a class="brand" href="home.html" aria-label="Hinotech"><span class="wm" aria-hidden="true"><svg class="wm-h" viewBox="-88 0 977 703"><rect x="74" y="0" width="126" height="703"/><rect x="541" y="0" width="126" height="703"/><rect x="236" y="293" width="269" height="106"/><rect x="-88" y="293" width="126" height="106"/><rect x="703" y="293" width="126" height="106"/></svg>INOTECH</span></a><p>Soluții software simple, clare, făcute să dureze.</p></div>
       <nav class="ft-c" aria-label="Software"><h4>Software</h4><a href="privacybox.html" aria-current="page">PrivacyBox</a></nav>
       <nav class="ft-c" aria-label="Companie"><h4>Companie</h4><a href="home.html#despre">Despre noi</a><a href="home.html#principii">Principii</a><a href="home.html#contact">Carieră</a></nav>
       <nav class="ft-c" aria-label="Securitate"><h4>Securitate</h4><a href="home.html#securitate">Securitate</a><span class="soon">Confidențialitate</span><span class="soon">Cookie-uri</span></nav>
       <div class="ft-c"><h4>Contact</h4><a href="mailto:contact@hinotech.md">contact@hinotech.md</a><span>Coteala, raionul Briceni</span><span>Republica Moldova</span></div>
     </div>
-    <div class="ft-bot"><span>© 2026 Hinotech Software</span><span><b>RO</b> / RU</span></div>
+    <div class="ft-bot"><span>© 2026 Hinotech</span><span><b>RO</b> / RU</span></div>
   </div>
 </footer>
 
@@ -623,6 +636,16 @@ $$('.fi>button').forEach(b => b.addEventListener('click', () => {
 const go = () => requestAnimationFrame(() => root.classList.add('ready'));
 if (STILL || REDUCE) root.classList.add('ready');
 else if (document.fonts && document.fonts.ready) Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 900))]).then(go); else go();
+})();
+</script>
+<script>
+/* il logo del menu: all'apertura il nome completo; dopo due secondi INOTECH rientra nella H (non con «riduci movimento») */
+(() => {
+  const b = document.querySelector('.nav .brand'), t = b && b.querySelector('.wm-t');
+  if (!t || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const fit = () => t.style.setProperty('--w', t.scrollWidth + 'px');
+  fit(); document.fonts.ready.then(fit); addEventListener('resize', fit);
+  setTimeout(() => { fit(); b.classList.add('fold'); }, 2600);
 })();
 </script>
 </body>
