@@ -1,15 +1,27 @@
-# Hinotech Software — il sito della casa madre
+# Hinotech — il sito della casa madre
 
 Avvio: 17/11/2026. Pagine di progetto (si aprono nel browser, con internet: 3D e caratteri vengono dalla rete):
 
-- [`design/home.html`](design/home.html): **la home di adesso** (18/11). Si apre con un tunnel: la frase al centro, attorno quattro parole (securitate, integrare, eficiență, simplitate), ognuna con il suo simbolo moldavo o giapponese; alla fine l'ultima frase, «Stau la baza soluțiilor noastre.», diventa una maschera sulla pagina chiara, in stile linear.app. La grafica sta sulla tela Claude Design «Hinotech · deschiderea» (https://claude.ai/artifact/95NipTVRzS7wjLaswWmKFp, privata); il ritmo compatto del 19/11 e le quattro parole del 20/11 stanno sull'altra tela con lo stesso nome (https://claude.ai/artifact/7VHuB1hZBpUND2eoWt5W32, tavole «Tunelul · ritm compact (19/11)» e «Tunelul · patru cuvinte și fraza de la bază (20/11)»).
+**Stato al 30/11/2026.** Il sito è pubblico dal 19/11 (GitHub Pages, ramo `main`) e dal 21/11 il nome sul sito è
+«Hinotech». Il 30/11 il collaudo generale: il tunnel dura 2,5 schermi invece di 4,75, con le parole una dopo
+l'altra; il motore comune non è più raccontato, né nella home né nella pagina PrivacyBox (il founder: è una parte
+tecnica); dal piè di pagina sono uscite le voci che non portavano da nessuna parte; come luogo resta solo
+«Republica Moldova». La H del titolo non è più l'incastro, che in piccolo sembrava una croce (il founder: «troppo
+rustico»): sono tre segmenti che non si toccano, la proposta B di tre, scelta dal founder lo stesso giorno. Il brief, l'analisi, i colori, le
+tre proposte per la H e la proposta per la pagina sotto la maschera stanno sulla tela
+Claude Design «Hinotech · deschiderea», pagina «Collaudo 30/11»
+(https://claude.ai/artifact/95NipTVRzS7wjLaswWmKFp, privata). La proposta non è ancora sul sito: la decide il
+founder.
+
+- [`design/home.html`](design/home.html): **la home di adesso**. Si apre con un tunnel: la frase al centro, attorno quattro parole (securitate, integrare, eficiență, simplitate), senza simboli dal 20/11; alla fine l'ultima frase, «Stau la baza soluțiilor noastre.», diventa una maschera sulla pagina chiara. La grafica sta sulla tela Claude Design «Hinotech · deschiderea» (https://claude.ai/artifact/95NipTVRzS7wjLaswWmKFp, privata): il ritmo del 30/11 è nella pagina «Collaudo 30/11», le tavole del 18/11 nella pagina «Arhivă»; il ritmo compatto del 19/11 e le quattro parole del 20/11 stanno sull'altra tela con lo stesso nome (https://claude.ai/artifact/7VHuB1hZBpUND2eoWt5W32, tavole «Tunelul · ritm compact (19/11)» e «Tunelul · patru cuvinte și fraza de la bază (20/11)»).
+- [`design/privacybox.html`](design/privacybox.html): la pagina del prodotto, dal menu «Software».
 - [`design/apertura.html`](design/apertura.html), [`design/home-otel.html`](design/home-otel.html), [`design/home-fereastra.html`](design/home-fereastra.html): le prove del 18/11 da cui è nata la home.
 - [`design/sat.html`](design/sat.html): il villaggio di notte (17–18/11), messo da parte il 18/11.
 - [`design/proposte.html`](design/proposte.html): le tre proposte da cui è stata scelta (A villaggio, B cantiere di hinoki, C corte coreana).
 - [`design/tempio.html`](design/tempio.html) e [`design/direzioni.html`](design/direzioni.html): il primo tentativo (il tempio), messo da parte il 17/11.
 
-Repository git proprio, privato su GitHub (`CristiPerciun/Hinotech_Software_sito`, ramo `main`), escluso da
-Brainstorming con `.git/info/exclude`.
+Repository git proprio su GitHub (`CristiPerciun/Hinotech_Software_sito`, ramo `main`), pubblico dal 19/11,
+escluso da Brainstorming con `.git/info/exclude`.
 
 ## Che cosa è
 
@@ -21,9 +33,11 @@ Chi lo legge: ODA, banche, partner istituzionali, futuri collaboratori, investit
 ## Vincoli
 
 - **Il nome va online solo dopo il deposito del marchio all'AGEPI** (§2.6: il marchio si deposita
-  prima di annunciare il nome). Fino ad allora il sito resta su questo PC.
-- Domini: `hinotech.md` e `hinotechsoftware.com` (`hinotech.com` è preso). Si scrive sempre
-  «Hinotech Software», in due parole.
+  prima di annunciare il nome). Fino ad allora il sito resta su questo PC. (Il 19/11 il founder ha deciso di
+  pubblicarlo su GitHub Pages.)
+- Domini: `hinotech.md` e `hinotechsoftware.com` (`hinotech.com` è preso). Dal 21/11 sul sito si scrive
+  «Hinotech». Il 30/11 `hinotech.md` non risulta ancora registrato: l'indirizzo `contact@hinotech.md` del sito
+  non riceve posta finché il dominio non c'è.
 - È la casa madre di un prodotto di privacy, quindi il sito dà l'esempio: nessun tracker, nessun
   cookie non necessario (quindi nessun banner), font e librerie serviti dal nostro dominio (niente
   Google Fonts né CDN in produzione), CSP e intestazioni di sicurezza severe.
@@ -123,8 +137,8 @@ parlano dell'azienda; PrivacyBox compare solo come primo piano.
 | 6 | 木組み · Îmbinarea | Dovada, înaintea promisiunii. | Ca într-o îmbinare fără cuie, fiecare piesă se verifică: teste la fiecare livrare, datele fiecărui client izolate, rezultate pe care le poate verifica oricine. | «Prova prima della promessa» (Dossier §2.3, principio 3; dosar §3) |
 | 7 | 相輪 · Vârful | Piesă cu piesă. | Ce există se vede în lemn; ce urmează, în desen. | Come leggere il tempio, e come lavoriamo: nessun prodotto mostrato prima che esista |
 
-Firma in fondo: il sigillo 檜, «Hinotech Software», «Coteala, raionul Briceni · Republica Moldova»
-(la sede decisa il 27/10).
+Firma in fondo: il sigillo 檜, «Hinotech Software», «Republica Moldova» (dal 30/11 il sito indica solo il
+paese).
 
 **Che cosa non scriviamo**, anche se è vero:
 - le frasi di un prodotto (il «dosar viu», le clausole «De revizuit», il controllo): stanno sul sito
@@ -145,7 +159,38 @@ Firma in fondo: il sigillo 檜, «Hinotech Software», «Coteala, raionul Bricen
 - Kengo Kuma usa incastri di hinoki senza chiodi: *cidori* al GC Prostho Museum, *jigoku-gumi* a
   SunnyHills.
 
-## Il tunnel: quattro parole, quattro simboli (18–20/11)
+## Il tunnel: quattro parole (18–30/11)
+
+**30/11, il ritmo di adesso.** Il founder: la parte iniziale è troppo estesa; le parole devono comparire una
+dopo l'altra, con il tempo di scomparsa di adesso; molto più vicine tra loro, anche nello scroll. Ora:
+
+- il titolo si stringe a nocciolo entro 0,26 schermi;
+- le quattro parole partono da 0,16, una ogni **0,17 schermi** (prima ogni mezzo schermo). Il cammino di ognuna
+  dura uno schermo, come prima, e ognuna svanisce in 0,2 schermi, come prima: per questo a metà sullo schermo ce
+  ne sono tre o quattro insieme, ognuna a una profondità diversa;
+- si fermano più vicine tra loro e alla frase, a girandola: sul computer i bordi a 0,13 e 0,87 dello schermo
+  (erano a 0,085 e 0,915), due sopra la frase e due sotto, mai sulla stessa riga; sul telefono lo stesso, in
+  verticale. Sopra e sotto, la parola che arriva prima è la più esterna: quando passa accanto non attraversa la
+  riga della successiva. Sul telefono le parole crescono meno mentre passano, e svaniscono prima di toccare il
+  bordo;
+- da 1,12 il nocciolo svanisce e si accende, da sola, l'ultima frase. La fila delle quattro parole sotto la frase
+  è uscita lo stesso giorno, con il tratto di scroll che occupava (il founder: «un elemento in più che non
+  serve», tolto «in modo da rendere più corto lo scroll»);
+- a 1,70, appena accesa, la frase diventa la maschera; lo zoom nella «l» va da 1,78 a 2,42; la pagina è in cima a
+  **2,5 schermi** (il tunnel è 350vh; prima 575vh, 4,75 schermi).
+
+Lo zoom misurava la scatola dell'inchiostro della «l», che in Schibsted Grotesk ha un ricciolo in basso a destra:
+l'asta vera è più stretta, e alla fine copriva solo due terzi dello schermo, con una banda scura a destra che
+spariva di colpo. Ora l'asta si misura su una riga a metà altezza, sopra il ricciolo. I salti più lunghi di 1,6
+schermi (il menu, il tasto Fine) non fanno correre il tunnel. Provato con la rotella, con il dito e con spinte
+forti, in giù e in su, a 1440×900, 768×1024 e 390×844: la luce sale una volta sola, senza lampi; con «riduci
+movimento» le parole stanno ferme in griglia.
+
+**30/11, che cosa è uscito dalle pagine.** La sezione «Arhitectura» con il motore comune, la sua voce di menu e
+il capitolo «Pe motorul comun» della pagina PrivacyBox: il founder, 30/11, «è una parte tecnica». Dal piè di
+pagina: «RO / RU» (la versione russa non c'è), «Confidențialitate» e «Cookie-uri» (pagine che non esistono),
+«Carieră» (apriva il contatto). «Coteala, raionul Briceni»: resta «Republica Moldova». I grigi delle etichette
+piccole sono più scuri (il contrasto era 3,5:1 su carta e 2,7:1 sul nero; ora 5,2:1 e 5,0:1).
 
 **20/11, le parole di adesso.** Il founder: al posto dei principi, quattro parole, **SECURITATE, INTEGRARE,
 EFICIENȚĂ, SIMPLITATE**, e alla fine l'ultima frase **«Stau la baza soluțiilor noastre.»** Sul sito sono
@@ -207,7 +252,8 @@ quando la composizione si ferma nel suo angolo il disegno è già finito. Alla f
 simboli scendono in fila alla base sotto l'ultima frase, poi salgono in lei; la frase diventa una maschera (tre
 strati fissi: nero con le lettere bianche in moltiplica, il colore del tunnel in schiarisci, il bordo delle
 lettere). Dentro le lettere sale la pagina chiara e si entra dalla «l» di «la»; lo zoom finisce quando la
-pagina arriva in alto: **4,75 schermi** (il tunnel è 575vh; prima 960vh, 8,6 schermi). Con «riduci
+pagina arriva in alto: **4,75 schermi** (il tunnel è 575vh; prima 960vh, 8,6 schermi). Dal 30/11 gli schermi
+sono 2,5: i numeri sono nel paragrafo in cima a questa sezione. Con «riduci
 movimento» le quattro parole stanno ferme in griglia, con l'ultima frase sotto.
 
 **Il lampo bianco** (il founder: «si nota molto quando lo scroll è veloce»). La maschera segue lo scroll con
@@ -308,7 +354,7 @@ Le skill si installano nel progetto (`hinotech-site/.claude/skills/`), non in tu
 
 | # | Decisione | Proposta | Stato |
 |---|---|---|---|
-| D1 | Direzione grafica | la home `design/home.html`: tunnel con la frase centrale e i cinque principi con i loro simboli, poi la pagina chiara in stile linear.app; il villaggio (`design/sat.html`) e il tempio sono messi da parte | **in corso** (18/11) |
+| D1 | Direzione grafica | la home `design/home.html`: tunnel con la frase centrale e le quattro parole, poi la pagina chiara; il villaggio (`design/sat.html`) e il tempio sono messi da parte. Proposta del 30/11 per la pagina sotto la maschera (quattro parole, una riga e una figura ciascuna), sulla tela | **in corso** (30/11) |
 | D2 | Tecnologia | Astro 6 + Three.js (+ GSAP se serve), su Cloudflare | da decidere |
 | D3 | Realismo del tempio | materiali fotografati in tempo reale (fatto); poi il kit vero o i render | da decidere |
 | D4 | Caratteri | T2, editoriale (Cormorant Garamond + IBM Plex): è quello del tempio | da decidere |

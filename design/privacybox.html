@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>PrivacyBox — un produs Hinotech</title>
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1300 1300'%3E%3Crect width='1300' height='1300' rx='300' fill='%23141311'/%3E%3Cg fill='%23FBFAF8' transform='translate(650 650) scale(.92) translate(-370.5 -351.5)'%3E%3Crect x='74' y='0' width='126' height='703'/%3E%3Crect x='541' y='0' width='126' height='703'/%3E%3Crect x='236' y='293' width='269' height='106'/%3E%3Crect x='-88' y='293' width='126' height='106'/%3E%3Crect x='703' y='293' width='126' height='106'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1300 1300'%3E%3Crect width='1300' height='1300' rx='300' fill='%23141311'/%3E%3Cg fill='%23FBFAF8' transform='translate(650 650) scale(1.05) translate(-370.5 -351.5)'%3E%3Crect x='74' y='0' width='126' height='703'/%3E%3Crect x='541' y='0' width='126' height='703'/%3E%3Crect x='264' y='288' width='213' height='116'/%3E%3C/g%3E%3C/svg%3E">
 <meta name="description" content="Protecția datelor pentru firme, după Legea nr. 195/2024: registrele, documentele și termenele unei firme, într-o singură consolă.">
 <meta name="theme-color" content="#0E0D0C">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,6 +17,7 @@
    titoli fermi allo scroll, finestre di prodotto che si compongono quando entrano nello schermo (e si azzerano
    quando escono), un filo di luce sul bordo che segue lo scroll, un bagliore fermo dentro le finestre.
    I disegni sono nostri: la console vera con dati fittizi e finestre fatte con i dati della console.
+   Il capitolo «Pe motorul comun» è uscito il 30/11: è una parte tecnica, non serve a chi legge.
    Testi: il paragrafo PrivacyBox che stava nella home, più frasi prese da privacybox.md. */
 :root{
   --bg:#0E0D0C;--bg2:#171614;
@@ -48,12 +49,14 @@ section{position:relative}
 
 /* ── il menu: lo stesso della home, sempre su fondo scuro ── */
 .brand{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
-/* il logo (tela «Hinotech · logo, una sola H»): la H del nome è il segno, un incastro passante con le misure della H di
-   Schibsted Grotesk 600 (aste 126, traversa 106, maiuscole 703 su 1000): due aste e una traversa che le attraversa ed esce dai due lati.
+/* il logo (tela «Hinotech · deschiderea», tavola «La H del titolo», proposta B del 30/11): la H del nome è il segno, tre
+   segmenti che non si toccano, come in un display: le due aste della H di Schibsted Grotesk 600 (larghe 126, alte 703 su
+   1000) e una traversa sospesa tra loro (213 × 116, a 64 dalle aste). Sta nella parola come una lettera, senza sporgere:
+   lo spazio tra H e I è quello delle altre lettere (0,074 em del carattere più 0,14 di spaziatura).
    Nel menu, all'apertura, c'è il nome completo; dopo due secondi INOTECH rientra nella H, dall'ultima lettera, e resta il
    segno; passando sopra con il mouse o con la tastiera il nome si riapre. Con «riduci movimento» resta il nome completo. */
 .wm{font:600 16px/1 var(--display);letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
-.wm-h{display:inline-block;height:.703em;width:.977em;margin-right:.14em;fill:currentColor;vertical-align:baseline;overflow:visible}
+.wm-h{display:inline-block;height:.703em;width:.593em;margin-right:.214em;fill:currentColor;vertical-align:baseline}
 .wm span{display:inline-block}
 .wm-t{display:inline-block;vertical-align:top;overflow:hidden;white-space:nowrap;max-width:var(--w,7em);transition:max-width .6s var(--ease) .12s}
 .wm-t span{display:inline-block;transition:opacity .3s var(--ease),transform .45s var(--ease);transition-delay:calc(var(--i) * 40ms + .1s)}
@@ -136,10 +139,6 @@ section{position:relative}
 .ch-h{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:64px;row-gap:22px;align-items:start}
 .ch-t{font:600 clamp(34px,3.4vw,48px)/1.04 var(--display);letter-spacing:-.02em;color:var(--t1)}
 .ch-p{max-width:28em;padding-top:6px;font:400 clamp(17px,1.45vw,21px)/1.5 var(--sans);letter-spacing:0;color:var(--t2)}
-.ch-more{display:inline-flex;align-items:center;gap:8px;margin-top:28px;font:500 15px/1 var(--sans);color:var(--t3);transition:color .15s var(--ease)}
-.ch-more i{font-style:normal;display:inline-block;transition:transform .22s var(--ease)}
-.ch-more:hover{color:var(--t1)}
-.ch-more:hover i{transform:translateX(3px)}
 
 /* il palco: disegnato su 1440 px, rimpicciolito un poco sotto quella larghezza; i bordi escono dallo schermo */
 .stage{position:relative;height:calc(var(--sh) * var(--s,1));margin-top:clamp(64px,9vh,96px);overflow-x:clip}
@@ -217,28 +216,6 @@ section{position:relative}
 .w-mail .s{display:block;margin-top:6px;font:400 12.5px/1 var(--mono);color:var(--t3)}
 .st-note{position:absolute;left:60px;top:716px;font:400 12px/1 var(--mono);letter-spacing:.04em;color:var(--t3)}
 
-/* 03 · sul motore comune: sei finestre del motore e, al centro, quello che è solo di PrivacyBox */
-.row{position:absolute;inset:0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
-.mw{top:40px;width:184px;height:300px}
-.mw-h{display:flex;align-items:center;gap:9px;height:46px;padding:0 16px;border-bottom:1px solid rgba(255,255,255,.06);font:500 13.5px/1 var(--sans);letter-spacing:-.005em}
-.mw-h .ic16{width:15px;height:15px;color:var(--t2)}
-.mw-l{padding:8px 16px 0}
-.mw-l li{padding:9px 0;border-top:1px solid rgba(255,255,255,.05);font-size:12.5px;line-height:1.35;color:var(--t2)}
-.mw-l li:first-child{border-top:0}
-.mw-l li.m{font:400 11.5px/1.35 var(--mono);color:var(--t3)}
-.mw-f{position:absolute;left:14px;right:14px;bottom:14px;display:flex;align-items:center;gap:8px;height:30px;padding:0 10px;border-radius:8px;background:rgba(192,107,84,.1);box-shadow:inset 0 0 0 1px rgba(192,107,84,.3);font:500 12px/1 var(--sans);color:var(--rust-l)}
-.mw-f .ic16{width:13px;height:13px;stroke-width:1.8}
-.mw.pb{top:16px;width:240px;height:348px;z-index:2;background:linear-gradient(180deg,#2A211D,#171513 62%);box-shadow:inset 0 0 0 1px rgba(192,107,84,.5),0 50px 100px -30px rgba(0,0,0,.9),0 0 90px -24px rgba(192,107,84,.3)}
-.mw.pb .mw-h svg{width:18px;height:18px;border-radius:5px}
-.pb-in{padding:20px 18px 0}
-.pb-big{margin-top:12px;font:600 21px/1.15 var(--display);letter-spacing:-.015em}
-.pb-law{margin-top:8px;font:400 12.5px/1 var(--mono);color:var(--rust-l)}
-.pb-use{margin-top:26px;padding-top:18px;border-top:1px solid rgba(255,255,255,.07)}
-.dots{display:flex;gap:6px;margin-top:12px}
-.dots i{display:grid;place-items:center;width:22px;height:22px;border-radius:6px;background:rgba(192,107,84,.16);box-shadow:inset 0 0 0 1px rgba(192,107,84,.45)}
-.dots svg{width:12px;height:12px;fill:none;stroke:var(--rust-l);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.pb-use p:not(.k){margin-top:12px;font-size:12.5px;line-height:1.4;color:var(--t2)}
-
 /* le storie delle finestre: finché non entrano nello schermo il contenuto aspetta */
 .js:not(.rm) .story:not(.on) [data-s]{opacity:0}
 
@@ -258,14 +235,12 @@ section{position:relative}
 
 /* il piè di pagina, lo stesso della home */
 .ft{padding:72px 0 36px;border-top:1px solid var(--dl);color:var(--t2);font-size:14px}
-.ft-in{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(4,minmax(0,1fr));column-gap:32px;row-gap:36px}
+.ft-in{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(3,minmax(0,1fr));column-gap:32px;row-gap:36px}
 .ft-b p{margin-top:16px;max-width:20em;color:var(--t3)}
 .ft h4{margin-bottom:14px;font:500 13px/1 var(--sans);color:var(--t1)}
 .ft-c a,.ft-c span{display:block;padding:5px 0;color:var(--t3);transition:color .15s var(--ease)}
 .ft-c a:hover{color:var(--t1)}
-.ft-c .soon{color:var(--t4)}
 .ft-bot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 20px;margin-top:64px;padding-top:22px;border-top:1px solid var(--dl);font:400 12.5px/1 var(--mono);color:var(--t3)}
-.ft-bot b{font-weight:500;color:var(--t1)}
 
 /* ── la comparsa al primo caricamento (una volta), come il titolo di linear.app ── */
 .js .intro{opacity:0;transform:translateY(14px);filter:blur(8px)}
@@ -303,18 +278,12 @@ section{position:relative}
   .phone{order:1;align-self:center;width:min(300px,78%)!important}
   .w-mail{order:2;align-self:center;max-width:380px;width:100%!important}
   .st-note{order:4}
-  .row{position:relative;display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;-webkit-mask-image:none;mask-image:none}
-  .row>*{position:relative!important;left:auto!important;top:auto!important;width:auto!important;height:auto!important}
-  .mw{min-height:236px;padding-bottom:58px}
-  .mw.pb{grid-column:1/-1;order:-1;min-height:0;padding-bottom:20px}
   .ft-in{grid-template-columns:1fr 1fr}
   .ft-b{grid-column:1/-1}
 }
 @media (max-width:560px){
   .pb-new{white-space:normal}
   .q-t{font-size:17px}
-  .row{grid-template-columns:1fr}
-  .mw{min-height:0;padding-bottom:58px}
   .ft-bot{flex-direction:column}
 }
 /* senza movimento: tutto è già al suo posto */
@@ -328,7 +297,7 @@ section{position:relative}
 <header class="nav" id="nav">
   <div class="wrap nav-in">
     <a class="brand" href="home.html" aria-label="Hinotech, pagina principală">
-      <span class="wm" aria-hidden="true"><svg class="wm-h" viewBox="-88 0 977 703"><rect x="74" y="0" width="126" height="703"/><rect x="541" y="0" width="126" height="703"/><rect x="236" y="293" width="269" height="106"/><rect x="-88" y="293" width="126" height="106"/><rect x="703" y="293" width="126" height="106"/></svg><span class="wm-t"><span style="--i:0">I</span><span style="--i:1">N</span><span style="--i:2">O</span><span style="--i:3">T</span><span style="--i:4">E</span><span style="--i:5">C</span><span style="--i:6">H</span></span></span></a>
+      <span class="wm" aria-hidden="true"><svg class="wm-h" viewBox="74 0 593 703"><rect x="74" y="0" width="126" height="703"/><rect x="541" y="0" width="126" height="703"/><rect x="264" y="288" width="213" height="116"/></svg><span class="wm-t"><span style="--i:0">I</span><span style="--i:1">N</span><span style="--i:2">O</span><span style="--i:3">T</span><span style="--i:4">E</span><span style="--i:5">C</span><span style="--i:6">H</span></span></span></a>
     <nav class="links" aria-label="Secțiuni">
       <div class="sw">
         <button class="sw-b here" type="button" aria-expanded="false" aria-controls="sw-p">Software<svg class="chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.6l3 3 3-3"/></svg></button>
@@ -339,7 +308,7 @@ section{position:relative}
           </a>
         </div>
       </div>
-      <a href="home.html#principii">Principii</a><a href="home.html#arhitectura">Arhitectura</a><a href="home.html#securitate">Securitate</a><a href="home.html#despre">Despre noi</a>
+      <a href="home.html#principii">Principii</a><a href="home.html#securitate">Securitate</a><a href="home.html#despre">Despre noi</a>
     </nav>
     <a class="btn btn-c btn-s" href="#contact">Contact</a>
     <button class="menu-b" type="button" aria-expanded="false" aria-controls="menu">Meniu</button>
@@ -354,7 +323,7 @@ section{position:relative}
       <span class="sw-tx"><b>PrivacyBox</b><span>Protecția datelor pentru firme, după Legea nr. 195/2024.</span></span>
     </a>
   </div>
-  <a href="home.html#principii">Principii</a><a href="home.html#arhitectura">Arhitectura</a><a href="home.html#securitate">Securitate</a><a href="home.html#despre">Despre noi</a>
+  <a href="home.html#principii">Principii</a><a href="home.html#securitate">Securitate</a><a href="home.html#despre">Despre noi</a>
   <a class="btn btn-d" href="#contact">Contact</a>
 </div>
 
@@ -466,26 +435,6 @@ section{position:relative}
   </div>
 </section>
 
-<!-- ═══ 03 · sul motore comune ═══ -->
-<section class="ch" id="motor" aria-labelledby="ch3">
-  <div class="wrap">
-    <div class="ch-h"><h2 class="ch-t" id="ch3">Pe motorul<br>comun</h2><div><p class="ch-p">Clienții, rolurile, versiunile, registrele, termenele și jurnalul sunt scrise o singură dată, în motorul Hinotech. PrivacyBox le folosește pe toate; specific produsului este protecția datelor, după Legea nr. 195/2024.</p><a class="ch-more" href="home.html#arhitectura">Arhitectura <i aria-hidden="true">→</i></a></div></div>
-  </div>
-  <div class="stage" style="--sh:400px">
-    <div class="canvas story" data-story role="img" aria-label="Cele șase module ale motorului comun și, la mijloc, PrivacyBox, care le folosește pe toate">
-      <div class="row">
-        <div class="win mw" style="left:6px" data-s="1" data-mx="50%"><div class="glow"></div><p class="mw-h"><svg class="ic16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 14V3.5h7V14M10 7h3v7M5.2 6h2.6M5.2 8.6h2.6M5.2 11.2h2.6M2 14h12"/></svg>Clienți</p><ul class="mw-l"><li>Moldova Tech Innovations SRL</li><li>Alfa Impex SRL</li><li class="m">portofoliu · 7 clienți</li></ul><p class="mw-f" data-s="8"><svg class="ic16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3l6-7"/></svg>în PrivacyBox</p><div class="shine"></div></div>
-        <div class="win mw" style="left:204px" data-s="2" data-mx="50%"><div class="glow"></div><p class="mw-h"><svg class="ic16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9v11h-9zM6 10.5h4M6.5 5h3v3h-3z"/></svg>Roluri</p><ul class="mw-l"><li>Partener · vede tot portofoliul</li><li>Client · doar dosarul lui</li><li class="m">contabil → cititor</li></ul><p class="mw-f" data-s="9"><svg class="ic16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3l6-7"/></svg>în PrivacyBox</p><div class="shine"></div></div>
-        <div class="win mw" style="left:402px" data-s="3" data-mx="50%"><div class="glow"></div><p class="mw-h"><svg class="ic16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2l6 3-6 3-6-3zM2 8l6 3 6-3M2 11l6 3 6-3"/></svg>Versiuni</p><ul class="mw-l"><li>Registrul activităților · v7</li><li>Nota de supraveghere video · v2</li><li class="m">emise o dată, neschimbate</li></ul><p class="mw-f" data-s="10"><svg class="ic16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3l6-7"/></svg>în PrivacyBox</p><div class="shine"></div></div>
-        <div class="win mw pb" style="left:600px" data-s="7" data-k="up" data-mx="50%"><div class="glow"></div><p class="mw-h"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7.16" fill="#141311"/><g fill="#FBFAF8"><polygon points="11.65,7.07 24.31,9.20 22.80,10.55 12.91,8.77"/><polygon points="24.31,9.20 23.81,23.54 22.47,21.74 22.80,10.55"/><polygon points="23.81,23.54 11.90,20.31 13.05,19.27 22.47,21.74"/><polygon points="11.90,20.31 11.65,7.07 12.91,8.77 13.05,19.27"/><polygon points="8.01,8.28 21.08,10.67 19.53,12.08 9.33,10.09"/><polygon points="21.08,10.67 20.75,25.77 19.35,23.85 19.53,12.08"/><polygon points="20.75,25.77 8.48,22.16 9.64,21.10 19.35,23.85"/><polygon points="8.48,22.16 8.01,8.28 9.33,10.09 9.64,21.10"/></g></svg>PrivacyBox</p><div class="pb-in"><p class="k">Specific produsului</p><p class="pb-big">Protecția datelor</p><p class="pb-law">Legea nr. 195/2024</p><div class="pb-use"><p class="k">Din motor</p><div class="dots" data-s="14" aria-hidden="true"><i><svg viewBox="0 0 16 16"><path d="M4 8.5l2.5 2.5L12 5"/></svg></i><i><svg viewBox="0 0 16 16"><path d="M4 8.5l2.5 2.5L12 5"/></svg></i><i><svg viewBox="0 0 16 16"><path d="M4 8.5l2.5 2.5L12 5"/></svg></i><i><svg viewBox="0 0 16 16"><path d="M4 8.5l2.5 2.5L12 5"/></svg></i><i><svg viewBox="0 0 16 16"><path d="M4 8.5l2.5 2.5L12 5"/></svg></i><i><svg viewBox="0 0 16 16"><path d="M4 8.5l2.5 2.5L12 5"/></svg></i></div><p>Folosește toate cele șase module.</p></div></div><div class="shine"></div></div>
-        <div class="win mw" style="left:854px" data-s="4" data-mx="50%"><div class="glow"></div><p class="mw-h"><svg class="ic16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 2.5h11v11h-11zM2.5 6h11M2.5 9.7h11M6.5 2.5v11"/></svg>Registre</p><ul class="mw-l"><li>Activități · 24</li><li>Cereri · 2 deschise</li><li class="m">ținute la zi</li></ul><p class="mw-f" data-s="11"><svg class="ic16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3l6-7"/></svg>în PrivacyBox</p><div class="shine"></div></div>
-        <div class="win mw" style="left:1052px" data-s="5" data-mx="50%"><div class="glow"></div><p class="mw-h"><svg class="ic16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4h11v9.5h-11zM2.5 7h11M5.5 2.5v3M10.5 2.5v3"/></svg>Termene</p><ul class="mw-l"><li>26.09 · nota de informare</li><li>30.09 · acordul DPA</li><li class="m">alerte înainte de scadență</li></ul><p class="mw-f" data-s="12"><svg class="ic16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3l6-7"/></svg>în PrivacyBox</p><div class="shine"></div></div>
-        <div class="win mw" style="left:1250px" data-s="6" data-mx="50%"><div class="glow"></div><p class="mw-h"><svg class="ic16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 5.5h4a2.5 2.5 0 0 1 0 5h-4a2.5 2.5 0 0 1 0-5zM8.5 5.5h4a2.5 2.5 0 0 1 0 5h-4"/></svg>Jurnal</p><ul class="mw-l"><li>09:12 · lanț verificat</li><li>1.284 de evenimente</li><li class="m">fără abateri</li></ul><p class="mw-f" data-s="13"><svg class="ic16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3l6-7"/></svg>în PrivacyBox</p><div class="shine"></div></div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- la chiusa -->
 <section class="cl" id="contact" aria-labelledby="cl-h">
   <div class="wrap">
@@ -498,13 +447,12 @@ section{position:relative}
 <footer class="ft">
   <div class="wrap">
     <div class="ft-in">
-      <div class="ft-b"><a class="brand" href="home.html" aria-label="Hinotech"><span class="wm" aria-hidden="true"><svg class="wm-h" viewBox="-88 0 977 703"><rect x="74" y="0" width="126" height="703"/><rect x="541" y="0" width="126" height="703"/><rect x="236" y="293" width="269" height="106"/><rect x="-88" y="293" width="126" height="106"/><rect x="703" y="293" width="126" height="106"/></svg>INOTECH</span></a><p>Soluții software simple, clare, făcute să dureze.</p></div>
+      <div class="ft-b"><a class="brand" href="home.html" aria-label="Hinotech"><span class="wm" aria-hidden="true"><svg class="wm-h" viewBox="74 0 593 703"><rect x="74" y="0" width="126" height="703"/><rect x="541" y="0" width="126" height="703"/><rect x="264" y="288" width="213" height="116"/></svg>INOTECH</span></a><p>Soluții software simple, clare, făcute să dureze.</p></div>
       <nav class="ft-c" aria-label="Software"><h4>Software</h4><a href="privacybox.html" aria-current="page">PrivacyBox</a></nav>
-      <nav class="ft-c" aria-label="Companie"><h4>Companie</h4><a href="home.html#despre">Despre noi</a><a href="home.html#principii">Principii</a><a href="home.html#contact">Carieră</a></nav>
-      <nav class="ft-c" aria-label="Securitate"><h4>Securitate</h4><a href="home.html#securitate">Securitate</a><span class="soon">Confidențialitate</span><span class="soon">Cookie-uri</span></nav>
-      <div class="ft-c"><h4>Contact</h4><a href="mailto:contact@hinotech.md">contact@hinotech.md</a><span>Coteala, raionul Briceni</span><span>Republica Moldova</span></div>
+      <nav class="ft-c" aria-label="Companie"><h4>Companie</h4><a href="home.html#despre">Despre noi</a><a href="home.html#principii">Principii</a><a href="home.html#securitate">Securitate</a></nav>
+      <div class="ft-c"><h4>Contact</h4><a href="mailto:contact@hinotech.md">contact@hinotech.md</a><span>Republica Moldova</span></div>
     </div>
-    <div class="ft-bot"><span>© 2026 Hinotech</span><span><b>RO</b> / RU</span></div>
+    <div class="ft-bot"><span>© 2026 Hinotech</span><span>Republica Moldova</span></div>
   </div>
 </footer>
 

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Hinotech — Soluții software simple, clare, făcute să dureze</title>
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1300 1300'%3E%3Crect width='1300' height='1300' rx='300' fill='%23141311'/%3E%3Cg fill='%23FBFAF8' transform='translate(650 650) scale(.92) translate(-370.5 -351.5)'%3E%3Crect x='74' y='0' width='126' height='703'/%3E%3Crect x='541' y='0' width='126' height='703'/%3E%3Crect x='236' y='293' width='269' height='106'/%3E%3Crect x='-88' y='293' width='126' height='106'/%3E%3Crect x='703' y='293' width='126' height='106'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1300 1300'%3E%3Crect width='1300' height='1300' rx='300' fill='%23141311'/%3E%3Cg fill='%23FBFAF8' transform='translate(650 650) scale(1.05) translate(-370.5 -351.5)'%3E%3Crect x='74' y='0' width='126' height='703'/%3E%3Crect x='541' y='0' width='126' height='703'/%3E%3Crect x='264' y='288' width='213' height='116'/%3E%3C/g%3E%3C/svg%3E">
 <meta name="description" content="O firmă tehnologică din Republica Moldova, cu produse în română și în rusă.">
 <meta name="theme-color" content="#141311">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -12,20 +12,20 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
 <style>
 /* Hinotech · la home (grafica decisa sulla tela Claude Design «Hinotech · deschiderea»).
-   1 · l'apertura scura: un tunnel con una frase al centro; attorno arrivano a cascata, partendo vicino al
-       centro, quattro parole (securitate, integrare, eficiență, simplitate), ognuna con il suo simbolo
-       (due motivi moldoveni cuciti a punto croce, due wagara giapponesi in un medaglione). Alla fine i
-       simboli scendono in fila alla base e sopra si accende l'ultima frase, «Stau la baza soluțiilor
-       noastre.»: è lei la maschera, dentro le lettere sale la pagina chiara e si entra dalla «l» di «la».
+   1 · l'apertura scura: un tunnel con una frase al centro; attorno arrivano una dopo l'altra, partendo
+       vicino al centro, quattro parole (securitate, integrare, eficiență, simplitate). Alla fine si accende,
+       da sola, l'ultima frase, «Stau la baza soluțiilor noastre.»: è lei la maschera, dentro le lettere sale
+       la pagina chiara e si entra dalla «l» di «la».
    2 · da lì le sezioni si animano come su linear.app: testo che si accende, disegni al tratto.
+       Il motore comune non è più raccontato (30/11: è una parte tecnica): la pagina dice chi è Hinotech.
    Nel menu, «Software»: al clic scende PrivacyBox, che apre la sua pagina (privacybox.html, stile linear.app).
    Lo scroll resta quello del browser: niente rotella bloccata. Prototipo locale: caratteri da
    Google Fonts e due foto collegate dalla rete; nel sito vero li serviamo dal nostro dominio. */
 :root{
-  --ink:#141311;--ink2:#2B2A28;--ink3:#5F5A52;--ink4:#8A847B;--ink5:#B9B2A7;
+  --ink:#141311;--ink2:#2B2A28;--ink3:#5F5A52;--ink4:#6E6961;--ink5:#B3ADA2;
   --paper:#FBFAF8;--paper2:#F4F1EC;--paper3:#ECE7DF;--warm:#F6F1E9;
   --l1:rgba(20,19,17,.08);--l2:rgba(20,19,17,.12);--l3:rgba(20,19,17,.2);
-  --d1:#F4F1EC;--d2:#CFC9BF;--d3:#948E84;--d4:#5E5952;--dl:rgba(255,255,255,.09);
+  --d1:#F4F1EC;--d2:#CFC9BF;--d3:#948E83;--d4:#8A847B;--dl:rgba(255,255,255,.09);
   --rust:#9C4A38;--rust-n:#C06B54;
   --sans:"IBM Plex Sans","Segoe UI",system-ui,-apple-system,sans-serif;
   --display:"Schibsted Grotesk","IBM Plex Sans","Helvetica Neue",Arial,sans-serif;
@@ -51,12 +51,14 @@ section{position:relative}
 
 /* ── elementi comuni ── */
 .brand{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
-/* il logo (tela «Hinotech · logo, una sola H»): la H del nome è il segno, un incastro passante con le misure della H di
-   Schibsted Grotesk 600 (aste 126, traversa 106, maiuscole 703 su 1000): due aste e una traversa che le attraversa ed esce dai due lati.
+/* il logo (tela «Hinotech · deschiderea», tavola «La H del titolo», proposta B del 30/11): la H del nome è il segno, tre
+   segmenti che non si toccano, come in un display: le due aste della H di Schibsted Grotesk 600 (larghe 126, alte 703 su
+   1000) e una traversa sospesa tra loro (213 × 116, a 64 dalle aste). Sta nella parola come una lettera, senza sporgere:
+   lo spazio tra H e I è quello delle altre lettere (0,074 em del carattere più 0,14 di spaziatura).
    Nel menu, all'apertura, c'è il nome completo; dopo due secondi INOTECH rientra nella H, dall'ultima lettera, e resta il
    segno; passando sopra con il mouse o con la tastiera il nome si riapre. Con «riduci movimento» resta il nome completo. */
 .wm{font:600 16px/1 var(--display);letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
-.wm-h{display:inline-block;height:.703em;width:.977em;margin-right:.14em;fill:currentColor;vertical-align:baseline;overflow:visible}
+.wm-h{display:inline-block;height:.703em;width:.593em;margin-right:.214em;fill:currentColor;vertical-align:baseline}
 .wm span{display:inline-block}
 .wm-t{display:inline-block;vertical-align:top;overflow:hidden;white-space:nowrap;max-width:var(--w,7em);transition:max-width .6s var(--ease) .12s}
 .wm-t span{display:inline-block;transition:opacity .3s var(--ease),transform .45s var(--ease);transition-delay:calc(var(--i) * 40ms + .1s)}
@@ -143,7 +145,7 @@ section{position:relative}
 .menu .sw-tx>span{color:var(--ink3)}
 
 /* ══ 1 · l'apertura: il tunnel ══ */
-.tunnel{height:575vh;background:var(--ink);color:var(--d1)}
+.tunnel{height:350vh;background:var(--ink);color:var(--d1)}
 .tun-pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
 .tun-pin.fin{background:var(--paper)}
 .tun-pin.fin>*{visibility:hidden}
@@ -158,18 +160,13 @@ section{position:relative}
 .tun-title h1{background:linear-gradient(180deg,#FFFFFF 0%,#F4F1EC 45%,rgba(244,241,236,.42) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
 .tlead{margin-top:22px;max-width:34em;font-size:clamp(15px,1.25vw,18px);line-height:1.55;color:var(--d3)}
 .tun-title .ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:30px}
-/* una parola: in un angolo, il simbolo nell'angolo opposto, nessuna linea tra loro; maiuscola e grande
-   (68 px sul computer, 44 sul telefono: lo script la adatta allo schermo) */
+/* una parola: nel suo angolo attorno alla frase, maiuscola e grande (68 px sul computer, 44 sul telefono:
+   lo script la adatta allo schermo); nessuna linea e nessun simbolo */
 .pr{position:absolute;left:0;top:0;margin:0;visibility:hidden;transform-origin:0 0;will-change:transform,opacity;pointer-events:none}
 .pr .q{position:absolute;left:0;top:0;margin:0;font:600 68px/1.1 var(--display);letter-spacing:.01em;text-transform:uppercase;color:#F4F1EC;white-space:nowrap}
-.pr-fig{position:absolute;left:0;top:0;width:200px;margin:0}
-.pr-fig svg{display:block;width:100%;height:auto;overflow:visible}
-.pr.ring .q{opacity:0!important}
-/* il finale: l'ultima frase al centro, dove poi la ritaglia la maschera; sotto, le quattro parole alla base */
+/* il finale: l'ultima frase al centro, da sola, dove poi la ritaglia la maschera */
 .tun-end{position:absolute;inset:0;z-index:1001;display:flex;align-items:center;justify-content:center;pointer-events:none}
 .tun-last{color:#F4F1EC;opacity:0;will-change:opacity,transform,filter}
-.tun-base{position:absolute;inset:0;margin:0;padding:0;list-style:none}
-.tun-base li{position:absolute;left:0;top:0;opacity:0;font:500 13px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--d2);text-align:center;white-space:nowrap}
 .tun-cue{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:10px;font:500 11px/1 var(--mono);letter-spacing:.3em;text-transform:uppercase;color:var(--d3);opacity:var(--cue,1);pointer-events:none}
 .tun-cue i{width:1px;height:26px;background:linear-gradient(to bottom,var(--rust-n),transparent)}
 /* la maschera: tre strati fissi. Il primo moltiplica (nero, lettere bianche: dentro le lettere si vede ciò che
@@ -187,7 +184,7 @@ section{position:relative}
 /* ══ 2 · la pagina chiara: sale sotto la maschera, poi si scorre ══ */
 .page-light{position:relative;z-index:3;margin-top:-100vh;background:var(--paper)}
 
-/* principi: una frase ferma, tre figure al tratto in tre pannelli */
+/* principi: una frase che si scurisce scorrendo, tre figure al tratto in tre pannelli */
 .lx-sec{padding:clamp(110px,15vh,160px) 0 0}
 .lx-first{padding-top:34vh}   /* quando la maschera si apre del tutto, la frase sta a metà schermo */
 .lx-cap{display:flex;align-items:center;gap:12px;font:500 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink4)}
@@ -225,31 +222,8 @@ section{position:relative}
 .lx-bar .t{flex:none;font:500 13.5px/1 var(--sans);letter-spacing:-.005em;color:var(--d1)}
 .lx-bar .r{margin-left:auto;display:flex;gap:6px}
 .lx-bar .r i{width:9px;height:9px;border-radius:3px;background:rgba(255,255,255,.1)}
-.lx-bar>svg{flex:none;width:16px;height:16px}
-.w-eng{left:120px;top:0;width:640px;height:452px}
-.w-pb{left:700px;top:156px;width:560px;height:330px}
-.g-next{left:1100px;top:24px;width:320px;height:250px}
 .w-jr{left:120px;top:0;width:780px;height:390px}
 .w-rel{left:860px;top:130px;width:460px;height:316px}
-.lx-mods{position:relative;padding:6px 0}
-.lx-mod{display:grid;grid-template-columns:16px 104px minmax(0,1fr);align-items:center;column-gap:14px;height:54px;padding:0 20px;border-top:1px solid rgba(255,255,255,.05)}
-.lx-mod:first-child{border-top:0}
-.lx-mod svg{width:16px;height:16px;fill:none;stroke:var(--d2);stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}
-.lx-mod b{font:500 15px/1 var(--sans);letter-spacing:-.01em;color:var(--d1)}
-.lx-mod span{font:400 12.5px/1.3 var(--mono);color:var(--d3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.lx-foot{position:absolute;left:0;right:0;bottom:0;height:44px;display:flex;align-items:center;padding:0 20px;border-top:1px solid rgba(255,255,255,.06);font:400 12px/1 var(--mono);color:var(--d4)}
-.lx-k{font:500 10.5px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--d4)}
-.lx-pb{position:relative;padding:22px 22px 0}
-.lx-chips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px}
-.lx-chip{display:flex;align-items:center;gap:9px;height:40px;padding:0 12px;border-radius:9px;background:rgba(255,255,255,.04);box-shadow:inset 0 0 0 1px rgba(255,255,255,.08);font:500 13.5px/1 var(--sans);color:var(--d1)}
-.lx-chip svg,.lx-chk svg{flex:none;width:14px;height:14px;fill:none;stroke:var(--rust-n);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.lx-spec{display:flex;align-items:center;gap:10px;height:44px;margin-top:14px;padding:0 14px;border-radius:9px;background:rgba(192,107,84,.1);box-shadow:inset 0 0 0 1px rgba(192,107,84,.28);font:500 13.5px/1 var(--sans)}
-.lx-spec i{width:8px;height:8px;border-radius:2px;background:var(--rust-n)}
-.lx-ghost{position:absolute;padding:22px;border-radius:14px;border:1px dashed var(--l3);background:rgba(244,241,236,.7)}
-.lx-ghost .k{font:500 10.5px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink4)}
-.lx-ghost .t{margin-top:12px;font:600 17px/1.3 var(--display);letter-spacing:-.01em;color:var(--ink3)}
-.lx-ghost .gc{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:22px}
-.lx-ghost .gc i{height:34px;border-radius:9px;border:1px dashed var(--l2)}
 .lx-jr{display:grid;grid-template-columns:56px minmax(0,1fr) 84px 84px;align-items:center;column-gap:16px;height:56px;padding:0 20px;border-top:1px solid rgba(255,255,255,.05);font:400 14px/1.3 var(--sans);color:var(--d1)}
 .lx-jr.h{height:38px;border-top:0;font:500 10.5px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--d4)}
 .lx-jr time,.lx-jr code{font:400 12.5px/1 var(--mono);color:var(--d3)}
@@ -258,6 +232,7 @@ section{position:relative}
 .lx-chain{position:absolute;left:0;top:0;pointer-events:none;fill:none;stroke:var(--rust-n);stroke-width:1.1;stroke-linecap:round;opacity:.75}
 .lx-story [data-k="draw"]{stroke-dasharray:1 1}
 .lx-chks{padding-top:6px}
+.lx-chk svg{flex:none;width:14px;height:14px;fill:none;stroke:var(--rust-n);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .lx-chk{display:grid;grid-template-columns:16px minmax(0,1fr) auto;align-items:center;column-gap:12px;height:52px;padding:0 20px;border-top:1px solid rgba(255,255,255,.05);font:400 14px/1.3 var(--sans);color:var(--d1)}
 .lx-chk:first-child{border-top:0}
 .lx-chk b{font-weight:400}
@@ -300,15 +275,13 @@ section{position:relative}
 .lx-close .wrap>p:not(.lx-cap){margin-top:20px;font-size:17px;color:var(--ink3)}
 .lx-ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:34px}
 .lx-ft{background:var(--ink);color:var(--d2);padding:72px 0 36px;font-size:14px}
-.lx-ft-in{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(4,minmax(0,1fr));column-gap:32px;row-gap:36px}
+.lx-ft-in{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(3,minmax(0,1fr));column-gap:32px;row-gap:36px}
 .lx-ft .brand{color:var(--d1)}
 .lx-ft-b p{margin-top:16px;max-width:20em;color:var(--d3)}
 .lx-ft h4{margin-bottom:14px;font:500 13px/1 var(--sans);color:var(--d1)}
 .lx-ft-c a,.lx-ft-c span{display:block;padding:5px 0;color:var(--d3);transition:color .15s var(--ease)}
 .lx-ft-c a:hover{color:var(--d1)}
-.lx-ft-c .soon{color:var(--d4)}
 .lx-ft-bot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 20px;margin-top:64px;padding-top:22px;border-top:1px solid var(--dl);font:400 12.5px/1 var(--mono);color:var(--d4)}
-.lx-ft-bot b{font-weight:500;color:var(--d1)}
 
 /* ── comparsa al primo caricamento (una volta) ── */
 .js .intro{opacity:0;transform:translateY(14px);filter:blur(6px)}
@@ -329,8 +302,6 @@ section{position:relative}
   .lx-stage{height:auto;padding:0 var(--pad);overflow:visible}
   .lx-canvas{position:relative;left:auto;top:auto;width:auto;height:auto;transform:none;display:flex;flex-direction:column;gap:14px}
   .lx-canvas>*{position:relative!important;left:auto!important;top:auto!important;width:auto!important;height:auto!important}
-  .lx-foot{position:relative}
-  .w-eng{order:1}.w-pb{order:2}.g-next{order:3}
   .lx-g4{grid-template-columns:1fr 1fr}
   .lx-g4 .cell{padding:28px 20px 30px 0!important;border-right:0;border-bottom:1px solid var(--l1)}
   .lx-g4 .cell:nth-child(odd){padding-right:20px!important;border-right:1px solid var(--l1)}
@@ -342,13 +313,8 @@ section{position:relative}
 }
 @media (max-width:720px){
   .hl{font-size:clamp(28px,8.6vw,44px)}
-  .tun-base li{font-size:10px;letter-spacing:.1em}
   .tlabel{letter-spacing:.22em;font-size:10.5px}
   .tlead{font-size:15px}
-  .lx-mod{grid-template-columns:16px 78px minmax(0,1fr);column-gap:10px;padding:0 14px}
-  .lx-mod b{font-size:14px}
-  .lx-mod span{font-size:11.5px}
-  .lx-chips{grid-template-columns:repeat(2,minmax(0,1fr))}
   .lx-jr{grid-template-columns:40px minmax(0,1fr) 58px;column-gap:10px;height:auto;min-height:52px;padding:10px 14px;font-size:13px}
   .lx-jr .p,.lx-jr.h span:nth-child(3),.lx-chain{display:none}
   .lx-chk{padding:0 14px;font-size:13.5px}
@@ -370,10 +336,8 @@ section{position:relative}
 .rm .hl{white-space:normal}
 .rm .pr{position:relative;visibility:visible;opacity:1!important;transform:none!important;display:flex;align-items:center;gap:24px}
 .rm .pr .q{position:static;font-size:28px}
-.rm .pr-fig{position:static;flex:none;width:140px}
 .rm .tun-end{position:relative;inset:auto;display:block;margin-top:72px;text-align:center}
 .rm .tun-last{opacity:1}
-.rm .tun-base{display:none}
 @media (max-width:720px){.rm .tun-world{grid-template-columns:1fr}}
 .rm .page-light{margin-top:0}
 .rm .lx-story [data-s]{opacity:1!important;filter:none!important;transform:none!important;stroke-dashoffset:0!important}
@@ -385,7 +349,7 @@ section{position:relative}
 <header class="nav" id="nav">
   <div class="wrap nav-in">
     <a class="brand" href="#top" aria-label="Hinotech, începutul paginii">
-      <span class="wm" aria-hidden="true"><svg class="wm-h" viewBox="-88 0 977 703"><rect x="74" y="0" width="126" height="703"/><rect x="541" y="0" width="126" height="703"/><rect x="236" y="293" width="269" height="106"/><rect x="-88" y="293" width="126" height="106"/><rect x="703" y="293" width="126" height="106"/></svg><span class="wm-t"><span style="--i:0">I</span><span style="--i:1">N</span><span style="--i:2">O</span><span style="--i:3">T</span><span style="--i:4">E</span><span style="--i:5">C</span><span style="--i:6">H</span></span></span></a>
+      <span class="wm" aria-hidden="true"><svg class="wm-h" viewBox="74 0 593 703"><rect x="74" y="0" width="126" height="703"/><rect x="541" y="0" width="126" height="703"/><rect x="264" y="288" width="213" height="116"/></svg><span class="wm-t"><span style="--i:0">I</span><span style="--i:1">N</span><span style="--i:2">O</span><span style="--i:3">T</span><span style="--i:4">E</span><span style="--i:5">C</span><span style="--i:6">H</span></span></span></a>
     <nav class="links" aria-label="Secțiuni">
       <div class="sw">
         <button class="sw-b" type="button" aria-expanded="false" aria-controls="sw-p">Software<svg class="chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.6l3 3 3-3"/></svg></button>
@@ -396,7 +360,7 @@ section{position:relative}
           </a>
         </div>
       </div>
-      <a href="#principii">Principii</a><a href="#arhitectura">Arhitectura</a><a href="#securitate">Securitate</a><a href="#despre">Despre noi</a>
+      <a href="#principii">Principii</a><a href="#securitate">Securitate</a><a href="#despre">Despre noi</a>
     </nav>
     <a class="btn btn-c btn-s" href="#contact">Contact</a>
     <button class="menu-b" type="button" aria-expanded="false" aria-controls="menu">Meniu</button>
@@ -411,12 +375,12 @@ section{position:relative}
       <span class="sw-tx"><b>PrivacyBox</b><span>Protecția datelor pentru firme, după Legea nr. 195/2024.</span></span>
     </a>
   </div>
-  <a href="#principii">Principii</a><a href="#arhitectura">Arhitectura</a><a href="#securitate">Securitate</a><a href="#despre">Despre noi</a>
+  <a href="#principii">Principii</a><a href="#securitate">Securitate</a><a href="#despre">Despre noi</a>
   <a class="btn btn-d" href="#contact">Contact</a>
 </div>
 
 <main>
-<!-- ═══ 1 · l'apertura: il tunnel; la frase al centro, i cinque principi attorno, ognuno con il suo simbolo ═══ -->
+<!-- ═══ 1 · l'apertura: il tunnel; la frase al centro, le quattro parole attorno, una dopo l'altra ═══ -->
 <section class="tunnel" id="top" aria-label="Hinotech">
   <div class="tun-pin" id="tun-pin">
     <div class="tun-glow"></div>
@@ -435,7 +399,6 @@ section{position:relative}
       </div>
       <div class="tun-end" id="tun-end">
         <p class="hl tun-last">Stau la baza<br>soluțiilor noastre.</p>
-        <ul class="tun-base" aria-hidden="true"><li>Securitate</li><li>Integrare</li><li>Eficiență</li><li>Simplitate</li></ul>
       </div>
     </div>
     <p class="tun-cue">Derulați<i></i></p>
@@ -464,23 +427,12 @@ section{position:relative}
   </div>
 </section>
 
-<!-- 2.0 · il motore comune: due finestre nere che si compongono entrando -->
-<section class="lx-sec" id="arhitectura">
-  <div class="wrap">
-    <p class="lx-cap"><b>2.0</b>Arhitectura</p>
-    <div class="lx-ch-h"><h2 class="lx-h2">Un motor<br>comun</h2><p class="lx-lead">Clienții, rolurile, versiunile, registrele, termenele și jurnalul sunt scrise o singură dată. Fiecare produs nou pornește de la ele.</p></div>
-  </div>
-  <div class="lx-stage" id="motor" style="--sh:520px">
-    <div class="lx-canvas lx-story" data-story><div class="lx-ghost g-next" data-s="17" data-k="up"><p class="k">Următorul produs</p><p class="t">Pe același motor.</p><div class="gc" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="lx-win w-eng" data-mx="30%" role="img" aria-label="Motorul comun: clienți, roluri, versiuni, registre, termene, jurnal"><div class="lx-glow"></div><div class="lx-bar"><svg viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7.5" fill="#9C4A38"/><path d="M9.3 7.6v12.8M18.7 7.6v12.8M9.3 14.6h9.4" fill="none" stroke="#FBFAF8" stroke-width="2.8" stroke-linecap="round"/></svg><span class="t">motor</span><span>comun · 6 module</span><span class="r" aria-hidden="true"><i></i><i></i><i></i></span></div><div class="lx-mods"><div class="lx-mod" data-s="1"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 14V3.5h7V14M10 7h3v7M5.2 6h2.6M5.2 8.6h2.6M5.2 11.2h2.6M2 14h12"/></svg><b>Clienți</b><span>datele fiecărui client, izolate</span></div><div class="lx-mod" data-s="2"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9v11h-9zM6 10.5h4M6.5 5h3v3h-3z"/></svg><b>Roluri</b><span>cine vede, cine modifică</span></div><div class="lx-mod" data-s="3"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2l6 3-6 3-6-3zM2 8l6 3 6-3M2 11l6 3 6-3"/></svg><b>Versiuni</b><span>emise o dată, neschimbate</span></div><div class="lx-mod" data-s="4"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 2.5h11v11h-11zM2.5 6h11M2.5 9.7h11M6.5 2.5v11"/></svg><b>Registre</b><span>evidențe ținute la zi</span></div><div class="lx-mod" data-s="5"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4h11v9.5h-11zM2.5 7h11M5.5 2.5v3M10.5 2.5v3"/></svg><b>Termene</b><span>alerte înainte de scadență</span></div><div class="lx-mod" data-s="6"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 5.5h4a2.5 2.5 0 0 1 0 5h-4a2.5 2.5 0 0 1 0-5zM8.5 5.5h4a2.5 2.5 0 0 1 0 5h-4"/></svg><b>Jurnal</b><span>lanț de hash, cu marcaje de timp</span></div></div><p class="lx-foot" data-s="7">Scris o singură dată · folosit de fiecare produs</p><div class="lx-shine"></div></div><div class="lx-win w-pb" data-s="8" data-k="up" data-mx="70%" role="img" aria-label="PrivacyBox folosește cele șase module ale motorului"><div class="lx-glow"></div><div class="lx-bar"><span class="t">PrivacyBox</span><span>folosește motorul</span><span class="r" aria-hidden="true"><i></i><i></i><i></i></span></div><div class="lx-pb"><p class="lx-k">Din motor</p><div class="lx-chips"><div class="lx-chip" data-s="10"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3l6-7"/></svg>Clienți</div><div class="lx-chip" data-s="11"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3l6-7"/></svg>Roluri</div><div class="lx-chip" data-s="12"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3l6-7"/></svg>Versiuni</div><div class="lx-chip" data-s="13"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3l6-7"/></svg>Registre</div><div class="lx-chip" data-s="14"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3l6-7"/></svg>Termene</div><div class="lx-chip" data-s="15"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3l6-7"/></svg>Jurnal</div></div><p class="lx-k" style="margin-top:24px">Specific produsului</p><div class="lx-spec" data-s="16"><i></i>Protecția datelor · Legea nr. 195/2024</div></div><div class="lx-shine"></div></div></div>
-  </div>
-</section>
-
 <!-- (la sezione «Produse» con la console di PrivacyBox è passata nella pagina privacybox.html, menu «Software») -->
 
-<!-- 3.0 · la sicurezza: il jurnal e la livrare, poi le quattro garanzie -->
+<!-- 2.0 · la sicurezza: il jurnal e la livrare, poi le quattro garanzie -->
 <section class="lx-sec" id="securitate">
   <div class="wrap">
-    <p class="lx-cap"><b>3.0</b>Securitate</p>
+    <p class="lx-cap"><b>2.0</b>Securitate</p>
     <div class="lx-ch-h"><h2 class="lx-h2">Dovada,<br>înaintea promisiunii.</h2><p class="lx-lead">Produsul trebuie să reziste în fața unui inspector, nu doar a unui utilizator.</p></div>
   </div>
   <div class="lx-stage" id="sec" style="--sh:470px">
@@ -489,16 +441,16 @@ section{position:relative}
   <div class="wrap"><div class="lx-g4" id="grid4"><div class="cell"><svg viewBox="0 0 44 44" aria-hidden="true"><rect x="5" y="5" width="34" height="34" rx="7" pathLength="1"/><path class="hi" d="M14 22.5l5.5 5.5L31 16.5" pathLength="1"/></svg><h3>Teste la fiecare livrare</h3><p>Versiuni care, odată emise, nu se mai schimbă.</p></div><div class="cell"><svg viewBox="0 0 44 44" aria-hidden="true"><rect x="3" y="12" width="10" height="20" rx="2.5" pathLength="1"/><rect x="17" y="12" width="10" height="20" rx="2.5" pathLength="1"/><rect class="hi" x="31" y="12" width="10" height="20" rx="2.5" pathLength="1"/></svg><h3>Datele fiecărui client, izolate</h3><p>Găzduite în Spațiul Economic European, criptate, cât mai puține.</p></div><div class="cell"><svg viewBox="0 0 44 44" aria-hidden="true"><rect x="2" y="17" width="14" height="10" rx="5" pathLength="1"/><rect x="15" y="17" width="14" height="10" rx="5" pathLength="1"/><rect class="hi" x="28" y="17" width="14" height="10" rx="5" pathLength="1"/></svg><h3>Rezultate verificabile de oricine</h3><p>Un jurnal de evenimente legat printr-un lanț de hash, cu marcaje de timp.</p></div><div class="cell"><svg viewBox="0 0 44 44" aria-hidden="true"><rect x="6" y="6" width="32" height="32" rx="7" pathLength="1"/><path class="hi" d="M11.5 32.5l21-21" pathLength="1"/></svg><h3>Acest site, ca exemplu</h3><p>Niciun tracker, niciun cookie inutil, deci niciun banner.</p></div></div></div>
 </section>
 
-<!-- 4.0 · chi siamo -->
+<!-- 3.0 · chi siamo -->
 <section class="lx-sec" id="despre">
   <div class="wrap">
-    <p class="lx-cap"><b>4.0</b>Despre noi</p>
+    <p class="lx-cap"><b>3.0</b>Despre noi</p>
     <h2 class="lx-stmt"><b>Un producător de software din Republica Moldova.</b> Transformăm obligații legale care se repetă în procese digitale ghidate, în română și în rusă, și le distribuim prin profesioniștii care consiliază deja companiile mici.</h2>
     <div class="lx-about">
       <div class="lx-box yes"><h3>Ce suntem</h3><ul><li>Producător de software de produs.</li><li>Un produs care se vinde de multe ori, nu ore care se vând o dată.</li><li>Vândut prin contabili, avocați și consultanți, sub marca lor.</li></ul></div>
-      <div class="lx-box no"><h3>Ce nu suntem</h3><ul><li>Nu suntem o agenție de dezvoltare la comandă.</li><li>Nu vindem ore de consultanță.</li><li>Nu revindem software-ul altcuiva: motorul este scris aici.</li></ul></div>
+      <div class="lx-box no"><h3>Ce nu suntem</h3><ul><li>Nu suntem o agenție de dezvoltare la comandă.</li><li>Nu vindem ore de consultanță.</li><li>Nu revindem software-ul altcuiva: îl scriem noi.</li></ul></div>
     </div>
-    <div class="lx-name"><div><h3>De unde vine numele</h3><p>Hinotech vine de la hinoki, chiparosul japonez din care se construiesc templele. Stâlpul central al pagodei Hōryū-ji, din hinoki, a fost tăiat în anul 594; pagoda stă și azi în picioare.</p></div><p class="pl">Coteala, raionul Briceni<br>Republica Moldova</p></div>
+    <div class="lx-name"><div><h3>De unde vine numele</h3><p>Hinotech vine de la hinoki, chiparosul japonez din care se construiesc templele. Stâlpul central al pagodei Hōryū-ji, din hinoki, a fost tăiat în anul 594; pagoda stă și azi în picioare.</p></div><p class="pl">Republica Moldova</p></div>
   </div>
 </section>
 
@@ -515,13 +467,12 @@ section{position:relative}
 <footer class="ft lx-ft">
   <div class="wrap">
     <div class="lx-ft-in">
-      <div class="lx-ft-b"><a class="brand" href="#top" aria-label="Hinotech"><span class="wm" aria-hidden="true"><svg class="wm-h" viewBox="-88 0 977 703"><rect x="74" y="0" width="126" height="703"/><rect x="541" y="0" width="126" height="703"/><rect x="236" y="293" width="269" height="106"/><rect x="-88" y="293" width="126" height="106"/><rect x="703" y="293" width="126" height="106"/></svg>INOTECH</span></a><p>Soluții software simple, clare, făcute să dureze.</p></div>
+      <div class="lx-ft-b"><a class="brand" href="#top" aria-label="Hinotech"><span class="wm" aria-hidden="true"><svg class="wm-h" viewBox="74 0 593 703"><rect x="74" y="0" width="126" height="703"/><rect x="541" y="0" width="126" height="703"/><rect x="264" y="288" width="213" height="116"/></svg>INOTECH</span></a><p>Soluții software simple, clare, făcute să dureze.</p></div>
       <nav class="lx-ft-c" aria-label="Software"><h4>Software</h4><a href="privacybox.html">PrivacyBox</a></nav>
-      <nav class="lx-ft-c" aria-label="Companie"><h4>Companie</h4><a href="#despre">Despre noi</a><a href="#principii">Principii</a><a href="#contact">Carieră</a></nav>
-      <nav class="lx-ft-c" aria-label="Securitate"><h4>Securitate</h4><a href="#securitate">Securitate</a><span class="soon">Confidențialitate</span><span class="soon">Cookie-uri</span></nav>
-      <div class="lx-ft-c"><h4>Contact</h4><a href="mailto:contact@hinotech.md">contact@hinotech.md</a><span>Coteala, raionul Briceni</span><span>Republica Moldova</span></div>
+      <nav class="lx-ft-c" aria-label="Companie"><h4>Companie</h4><a href="#despre">Despre noi</a><a href="#principii">Principii</a><a href="#securitate">Securitate</a></nav>
+      <div class="lx-ft-c"><h4>Contact</h4><a href="mailto:contact@hinotech.md">contact@hinotech.md</a><span>Republica Moldova</span></div>
     </div>
-    <div class="lx-ft-bot"><span>© 2026 Hinotech</span><span><b>RO</b> / RU</span></div>
+    <div class="lx-ft-bot"><span>© 2026 Hinotech</span><span>Republica Moldova</span></div>
   </div>
 </footer>
 </div>
@@ -563,7 +514,7 @@ function measure() {
   for (const o of parts) {
     const f = Q.get(o.key);
     o.target = (f != null && f !== '') ? (o.prog ? +f : clamp01(+f)) : REDUCE ? (o.rm ?? 1) : o.prog ? o.prog() : progressOf(o);
-    if (o.prog && Math.abs(o.target - o.p) > 3) { o.p = o.target; o.dirty = true; }   /* un salto (menu, Fine): niente corsa nel tunnel */
+    if (o.prog && Math.abs(o.target - o.p) > 1.6) { o.p = o.target; o.dirty = true; }   /* un salto (menu, Fine): niente corsa nel tunnel */
   }
   kick();
 }
@@ -599,7 +550,7 @@ addEventListener('scroll', onNav, { passive: true }); addEventListener('resize',
 const spy = new IntersectionObserver(es => {
   for (const e of es) if (e.isIntersecting) $$('.links>a').forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id));
 }, { rootMargin: '-45% 0px -50% 0px' });
-['principii', 'arhitectura', 'securitate', 'despre'].forEach(id => spy.observe(document.getElementById(id)));
+['principii', 'securitate', 'despre'].forEach(id => spy.observe(document.getElementById(id)));
 /* «Software»: si apre e si chiude al clic; Esc, un clic fuori o lo scroll in giù lo chiudono */
 const swB = $('.sw-b'), swP = $('#sw-p');
 let swT = 0;
@@ -643,48 +594,59 @@ nav.addEventListener('focusin', () => nav.classList.toggle('up', false));
 
 /* ═════════════ 1 · il tunnel ═════════════
    s = quanti schermi si sono scorsi dentro il tunnel (con il piccolo ritardo di tutto il resto).
-   0 → 0,4     il titolo perde riga, frase e bottoni e si stringe al centro: è il nocciolo;
-   0,3 → 2,6   le quattro parole a cascata, una ogni mezzo schermo: ognuna parte vicino al centro (al 30 % della
-               sua distanza), arriva nel suo angolo, si ferma e poi passa accanto a chi guarda. La successiva
-               parte quando la precedente è ancora ferma; quando parte la terza, la prima è già sparita.
-               La parola si accende e il simbolo si cuce o si disegna mentre arriva: va a tempo, così si
-               completa anche se ci si ferma, ma non resta mai indietro rispetto allo scroll;
-   2,62 → 3,3  il nocciolo svanisce; i quattro simboli arrivano dal fondo e si mettono in fila in basso, ognuno
-               con la sua parola; sopra si accende l'ultima frase, «Stau la baza soluțiilor noastre.»;
-   3,44 → 3,6  i simboli salgono nella frase e svaniscono;
-   3,6         la frase passa alla maschera (tre strati fissi con le stesse righe): dentro le lettere c'è carta;
-   3,75 → 4,75 sotto sale la pagina chiara e la si vede nelle lettere;
-   3,8 → 4,75  si entra nella «l» di «la», finché la pagina riempie lo schermo.
+   Ritmo del 30/11: tutto in 2,5 schermi (prima 4,75).
+   0 → 0,26    il titolo perde riga, frase e bottoni e si stringe al centro: è il nocciolo;
+   0,16 → 1,5  le quattro parole, una dopo l'altra, una ogni 0,17 schermi (prima ogni mezzo schermo): ognuna parte
+               vicino al centro (al 30 % della sua distanza), arriva nel suo angolo, si ferma e poi passa accanto a
+               chi guarda. Il cammino e la scomparsa di ogni parola durano quanto prima (uno schermo in tutto,
+               0,2 per svanire): per questo, a metà, le parole sullo schermo sono tre o quattro insieme, ognuna a
+               una profondità diversa. La parola si accende a tempo mentre arriva, così si completa anche se ci
+               si ferma, ma non resta mai indietro rispetto allo scroll;
+   1,12 → 1,6  il nocciolo svanisce mentre passa l'ultima parola; al suo posto si accende, da sola, l'ultima frase,
+               «Stau la baza soluțiilor noastre.» (la fila delle quattro parole sotto la frase è uscita il 30/11,
+               e con lei il tratto di scroll che occupava: un elemento in più, che non serviva);
+   1,70        la frase, appena accesa, passa alla maschera (tre strati fissi con le stesse righe): dentro le
+               lettere c'è carta;
+   1,5 → 2,5   sotto sale la pagina chiara e la si vede nelle lettere;
+   1,78 → 2,42 si entra nella «l» di «la», finché la pagina riempie lo schermo; a 2,5 la pagina è in cima.
    Tutto torna indietro scorrendo all'insù. Niente scorre da solo. */
 {
   const el = $('.tunnel'), pin = $('#tun-pin'), title = $('#tun-title'), hw = $('#tun-h');
   const fades = $$('.tun-title .tf');
-  const end = $('#tun-end'), last = $('.tun-last', end), baseW = $$('.tun-base li', end);
+  const end = $('#tun-end'), last = $('.tun-last', end);
   const mk = $('#mk'), mkT = $$('#mk .mk-t'), mkEdge = $('#mk .mk-edge'), mkF = $('#mk .mk-f');
-  const S0 = 0.3, SP = 0.5, DUR = 1.0, R0 = 2.62, M0 = 3.6, Z0 = 3.8, Z1 = 4.75;   /* Z1 + 1 = altezza del tunnel (575vh) */
+  const S0 = 0.16, SP = 0.17, DUR = 1.0, R0 = 1.12, M0 = 1.70, Z0 = 1.78, Z1 = 2.5;   /* Z1 + 1 = altezza del tunnel (350vh) */
   const pairs = $$('.pr', el).map((n, i) => {
     const q = $('.q', n);
     q.innerHTML = q.textContent.trim().split(/\s+/).map(w => `<span>${w}</span>`).join(' ');
-    const P = { n, i, q, words: $$('span', q),
-      rv: 0, rvT: 0, floor: 0, drawn: -1, size: 200, sc: [0, 0] };
-    return P;
+    return { n, i, q, words: $$('span', q), rv: 0, rvT: 0, floor: 0, drawn: -1 };
   });
-  const geo = { W: 1, H: 1, tw: 1, th: 1, hc: 0, hh: 1, kmax: 200, symB: 84, colW: 230, baseY: 180 };
+  const geo = { W: 1, H: 1, tw: 1, th: 1, hc: 0, hh: 1, kmax: 200 };
   function layout() {
     geo.W = innerWidth; geo.H = innerHeight;
     geo.tw = title.offsetWidth; geo.th = title.offsetHeight;
     geo.hc = hw.offsetTop + hw.offsetHeight / 2; geo.hh = hw.offsetHeight;
     if (REDUCE) return;
     layoutPairs();
-    layoutBase();
-    /* il punto da cui si entra: il centro dell'asta della «l», misurato sul carattere vero */
+    /* il punto da cui si entra: il centro dell'asta della «l», misurato sul carattere vero. In Schibsted Grotesk la «l»
+       ha un ricciolo in basso a destra: la scatola dell'inchiostro è larga una volta e mezza l'asta, e misurando quella
+       lo zoom finiva con l'asta che copriva solo due terzi dello schermo (una banda scura a destra, che spariva di colpo).
+       L'asta vera si legge su una riga a metà altezza, sopra il ricciolo. */
     mk.classList.add('measure');
     mkT.forEach(t => { t.style.transform = 'none'; });
     const t0 = mkT[0].getBoundingClientRect(), f = mkF.getBoundingClientRect();
     const fs = parseFloat(getComputedStyle(mkT[0]).fontSize);
-    const g = document.createElement('canvas').getContext('2d');
-    g.font = `700 ${fs}px "Schibsted Grotesk"`;
-    const m = g.measureText('l'), inkL = -m.actualBoundingBoxLeft, inkR = m.actualBoundingBoxRight;
+    const cv = document.createElement('canvas'), EM = 240, X0 = 60;
+    cv.width = EM; cv.height = Math.round(EM * 1.3);
+    const g = cv.getContext('2d', { willReadFrequently: true });
+    g.font = `700 ${EM}px "Schibsted Grotesk"`;
+    g.fillText('l', X0, EM);
+    const row = g.getImageData(0, Math.round(EM * 0.6), EM, 1).data;
+    let ia = -1, ib = -1;
+    for (let x = 0; x < EM; x++) if (row[x * 4 + 3] > 127) { if (ia < 0) ia = x; ib = x + 1; }
+    let inkL, inkR;
+    if (ia >= 0) { inkL = (ia - X0) / EM * fs; inkR = (ib - X0) / EM * fs; }
+    else { g.font = `700 ${fs}px "Schibsted Grotesk"`; const m = g.measureText('l'); inkL = -m.actualBoundingBoxLeft; inkR = m.actualBoundingBoxRight; }
     const stemW = Math.max(2, inkR - inkL);
     const fx = f.left - t0.left + (inkL + inkR) / 2, fy = f.top - t0.top + f.height / 2;
     mkT.forEach(t => { t.style.transformOrigin = `${fx.toFixed(2)}px ${fy.toFixed(2)}px`; });
@@ -694,55 +656,39 @@ nav.addEventListener('focusin', () => nav.classList.toggle('up', false));
   }
   const mob = () => geo.W < 720;
   const coreS = () => (mob() ? 0.62 : 0.58);
-  /* le composizioni: il nome in un angolo, il simbolo nell'angolo opposto, mai sulla stessa riga; ogni principio ha
-     la sua diagonale (↘ ↙ ↖ ↗, poi la verticale). Nome: [x, y, allineamento, ancorato in basso]; simbolo: [x, y] del
-     centro; tutto in frazioni dello schermo. */
+  /* dove si ferma ogni parola, attorno alla frase, in giro orario: [x, y, allineamento, ancorata in basso], in frazioni
+     dello schermo. Ora che le parole stanno sullo schermo insieme sono più vicine tra loro e alla frase (sul computer
+     i bordi erano a 0,085 e 0,915) e mai sulla stessa riga: due sopra la frase e due sotto, a girandola, così la prima
+     sta di fronte alla terza e la seconda alla quarta e l'equilibrio passa per il centro. Sopra e sotto, la parola che
+     arriva prima è quella più esterna: quando passa accanto non attraversa la riga della successiva. */
   const COMP = {
-    d: [{ n: [0.085, 0.16, 'l', 0], s: [0.733, 0.70] }, { n: [0.915, 0.17, 'r', 0], s: [0.265, 0.69] },
-        { n: [0.915, 0.86, 'r', 1], s: [0.25, 0.30] }, { n: [0.085, 0.86, 'l', 1], s: [0.745, 0.31] },
-        { n: [0.5, 0.15, 'c', 0], s: [0.5, 0.76] }],
-    m: [{ n: [0.06, 0.15, 'l', 0], s: [0.66, 0.73] }, { n: [0.94, 0.15, 'r', 0], s: [0.34, 0.73] },
-        { n: [0.94, 0.86, 'r', 1], s: [0.34, 0.27] }, { n: [0.06, 0.86, 'l', 1], s: [0.66, 0.27] },
-        { n: [0.5, 0.14, 'c', 0], s: [0.5, 0.74] }]
+    d: [[0.13, 0.17, 'l', 0], [0.87, 0.255, 'r', 0], [0.87, 0.83, 'r', 1], [0.13, 0.745, 'l', 1]],
+    m: [[0.09, 0.125, 'l', 0], [0.91, 0.215, 'r', 0], [0.91, 0.875, 'r', 1], [0.09, 0.785, 'l', 1]]
   };
   const f1 = v => v.toFixed(1);
   function layoutPairs() {
     const W = geo.W, H = geo.H, mo = mob();
     const k = mo ? 1 : Math.min(1, Math.max(0.62, Math.min(H / 900, W / 1440)));
     /* il nome grande il doppio di prima (34 → 68 px; sul telefono 24 → 44, meno sugli schermi più stretti) */
-    const fs = mo ? Math.min(44, W * 0.113) : 68 * k, nw = mo ? W * 0.86 : 600 * k, size = mo ? 130 : 220 * k;
+    const fs = mo ? Math.min(44, W * 0.113) : 68 * k, nw = mo ? W * 0.82 : 600 * k;
     for (const P of pairs) {
       const C = COMP[mo ? 'm' : 'd'][P.i], n = P.n, q = P.q;
       n.style.width = W + 'px'; n.style.height = H + 'px'; n.style.transform = 'none';
       q.style.fontSize = fs.toFixed(1) + 'px'; q.style.width = nw.toFixed(0) + 'px';
-      q.style.textAlign = C.n[2] === 'r' ? 'right' : C.n[2] === 'c' ? 'center' : 'left';
+      q.style.textAlign = C[2] === 'r' ? 'right' : 'left';
       const qh = q.offsetHeight;
-      q.style.left = f1(C.n[2] === 'l' ? C.n[0] * W : C.n[2] === 'r' ? C.n[0] * W - nw : C.n[0] * W - nw / 2) + 'px';
-      q.style.top = f1(C.n[3] ? C.n[1] * H - qh : C.n[1] * H) + 'px';
-      P.size = size; P.sc = [C.s[0] * W, C.s[1] * H];
+      q.style.left = f1(C[2] === 'l' ? C[0] * W : C[0] * W - nw) + 'px';
+      q.style.top = f1(C[3] ? C[1] * H - qh : C[1] * H) + 'px';
     }
-  }
-  /* il finale: la fila delle quattro parole sotto l'ultima frase, che sta al centro come la maschera */
-  function layoutBase() {
-    const W = geo.W, H = geo.H, mo = mob();
-    const k = mo ? 1 : Math.min(1, Math.max(0.62, Math.min(H / 900, W / 1440)));
-    geo.symB = mo ? 56 : 84 * k;
-    geo.colW = mo ? W * 0.22 : Math.min(W * 0.16, 230 * k);
-    geo.baseY = last.offsetHeight / 2 + (mo ? 36 : 56 * k) + geo.symB / 2;
-    const top = H / 2 + geo.baseY + geo.symB / 2 + (mo ? 10 : 14 * k);
-    baseW.forEach((lb, i) => {
-      lb.style.width = f1(geo.colW) + 'px';
-      lb.style.left = f1(W / 2 + (i - (baseW.length - 1) / 2) * geo.colW - geo.colW / 2) + 'px';
-      lb.style.top = f1(top) + 'px';
-    });
   }
   /* il cammino in profondità, come scala apparente (1 = fermo nel suo angolo): parte vicino al centro (R_FAR, in
      fondo al tunnel), arriva rallentando, resta un momento, poi passa accanto accelerando; la velocità non salta */
-  const T_IN = 0.3, T_HOLD = 0.55, R_FAR = 0.3, R_HOLD = 1.035, R_END = 2.4;
+  const T_IN = 0.3, T_HOLD = 0.55, R_FAR = 0.34, R_HOLD = 1.035;
+  const rEnd = () => (mob() ? 1.8 : 2.4);   /* sul telefono la parola cresce meno mentre passa: svanisce prima di toccare il bordo */
   const reach = t => (t >= T_IN ? 1 : 1 - Math.pow(1 - Math.pow(Math.max(0, t) / T_IN, 1.5), 2.4));
   const scaleAt = t => t < T_IN ? lerp(R_FAR, 1, reach(t))
     : t < T_HOLD ? lerp(1, R_HOLD, sm((t - T_IN) / (T_HOLD - T_IN)))
-    : lerp(R_HOLD, R_END, Math.pow((t - T_HOLD) / (1 - T_HOLD), 1.8));
+    : lerp(R_HOLD, rEnd(), Math.pow((t - T_HOLD) / (1 - T_HOLD), 1.8));
   /* la comparsa di un principio, da 0 a 1 in poco più di un secondo: il nome parola per parola */
   function draw(P) {
     const rv = P.rv;
@@ -752,7 +698,7 @@ nav.addEventListener('focusin', () => nav.classList.toggle('up', false));
     const nw = P.words.length;
     P.words.forEach((w, i) => { w.style.opacity = (0.12 + 0.88 * clamp01((pw - (i / nw) * 0.6) / 0.4)).toFixed(3); });
   }
-  /* le frasi grandi (1.0 Principii, 4.0 Despre noi): ogni parola parte chiarissima e diventa scura mentre si scorre;
+  /* le frasi grandi (1.0 Principii, 3.0 Despre noi): ogni parola parte chiarissima e diventa scura mentre si scorre;
      la prima frase arriva al nero, il resto quasi nero */
   const ST0 = [229, 223, 213], STB = [20, 19, 17], STR = [43, 42, 40];
   function splitWords(el) {
@@ -807,19 +753,19 @@ nav.addEventListener('focusin', () => nav.classList.toggle('up', false));
     },
     render(s) {
       if (REDUCE) { for (const P of pairs) { P.rv = 1; draw(P); } return; }
-      this.k = s > R0 - 0.35 ? 9 : 5;   /* verso la fine la camera insegue lo scroll più da vicino */
+      this.k = s > M0 - 0.6 ? 9 : 5;   /* verso la fine la camera insegue lo scroll più da vicino */
       const W = geo.W, H = geo.H, mo = mob();
       const PZ = mo ? 900 : 1200, pan = mo ? 0 : 34;
       /* il titolo: eroe → nocciolo; alla fine svanisce e al suo posto si accende l'ultima frase */
-      const k1 = easeIO(win(s, 0.05, 0.4));
+      const k1 = easeIO(win(s, 0.03, 0.26));
       const sc = lerp(1, coreS(), k1);
       const anchor = lerp(geo.th / 2, geo.hc, k1);
       const mm = 1 - sm(win(s, R0 - 0.15, R0 + 0.45));
       const mx = -m[0] * pan * 0.3 * mm, my = -m[1] * pan * 0.3 * mm;
       title.style.transform = `translate3d(${mx.toFixed(1)}px,${my.toFixed(1)}px,0) scale(${sc.toFixed(4)}) translate(${(-geo.tw / 2).toFixed(1)}px,${(-anchor).toFixed(1)}px)`;
-      const fo = 1 - sm(win(s, 0.03, 0.22));
+      const fo = 1 - sm(win(s, 0.02, 0.16));
       for (const f of fades) { f.style.opacity = fo.toFixed(3); f.style.visibility = fo < 0.01 ? 'hidden' : ''; }
-      hw.style.opacity = (lerp(1, 0.42, sm(win(s, 0.2, 0.42))) * (1 - sm(win(s, R0, R0 + 0.25)))).toFixed(3);
+      hw.style.opacity = (lerp(1, 0.42, sm(win(s, 0.1, 0.3))) * (1 - sm(win(s, R0, R0 + 0.25)))).toFixed(3);
       /* l'ultima frase: entra sfocata nel punto esatto in cui poi la ritaglia la maschera */
       const lp = sm(win(s, R0 + 0.2, R0 + 0.5));
       end.style.visibility = s > R0 ? '' : 'hidden';
@@ -827,45 +773,28 @@ nav.addEventListener('focusin', () => nav.classList.toggle('up', false));
       last.style.filter = lp > 0.995 ? '' : `blur(${((1 - lp) * 8).toFixed(2)}px)`;
       last.style.transform = lp > 0.995 ? '' : `translateY(${((1 - lp) * 16).toFixed(1)}px)`;
       pin.style.setProperty('--cue', (1 - win(s, 0.008, 0.05)).toFixed(3));
-      /* le parole */
-      const inEnd = s >= R0 && s < M0 + 0.05;
+      /* le parole: ognuna fa il suo cammino, una dopo l'altra; le vite si sovrappongono */
       for (const P of pairs) {
-        const a = S0 + SP * P.i, t = (s - a) / DUR, lb = baseW[P.i];
+        const a = S0 + SP * P.i, t = (s - a) / DUR;
         let rvT = P.rvT;
-        if (inEnd) {
-          /* alla base: i simboli arrivano dal fondo uno dopo l'altro e si mettono in fila sotto la frase, ognuno con
-             la sua parola; alla fine salgono nella frase e svaniscono prima della maschera */
-          rvT = 1; P.rv = 1;
-          const e = easeOut(clamp01((s - R0 - P.i * 0.07) / 0.4)), c = sm(clamp01((s - (M0 - 0.16)) / 0.16));
-          const x = (P.i - (pairs.length - 1) / 2) * geo.colW * (1 - c), y = geo.baseY * (1 - c);
-          const sR = geo.symB / P.size * (1 - 0.8 * c), z = lerp(-900, 0, e), op = e * (1 - c);
-          P.n.classList.add('ring');
+        if (t <= 0 || t >= 1) {
+          P.n.style.visibility = 'hidden';
+          if (t <= 0) rvT = 0;
+          P.floor = t >= 1 ? 1 : 0;
+        } else {
+          if (t < 0.01) rvT = 0; else if (t > 0.03) rvT = 1;
+          P.floor = clamp01((t - 0.03) / (T_IN - 0.03));   /* quando si ferma nel suo angolo la parola è già accesa */
+          const z = PZ * (1 - 1 / scaleAt(t));
+          /* appare appena è uscita da sotto la frase, già vicino al centro; svanisce mentre passa accanto, in 0,2 schermi
+             come prima */
+          const op = sm((t - 0.04) / 0.09) * (1 - sm((t - 0.62) / 0.2)) * (0.7 + 0.3 * reach(t));
           P.n.style.visibility = op > 0.003 ? 'visible' : 'hidden';
           P.n.style.opacity = op.toFixed(3);
-          P.n.style.transform = `perspective(${PZ}px) translate3d(${(x - P.sc[0] * sR).toFixed(1)}px,${(y - P.sc[1] * sR).toFixed(1)}px,${z.toFixed(1)}px) scale(${sR.toFixed(4)})`;
-          P.n.style.zIndex = '901';
-          lb.style.opacity = (sm((e - 0.55) / 0.45) * (1 - c)).toFixed(3);
-        } else {
-          lb.style.opacity = '0';
-          P.n.classList.remove('ring');
-          if (t <= 0 || t >= 1) {
-            P.n.style.visibility = 'hidden';
-            if (t <= 0) rvT = 0;
-            P.floor = t >= 1 ? 1 : 0;
-          } else {
-            if (t < 0.01) rvT = 0; else if (t > 0.03) rvT = 1;
-            P.floor = clamp01((t - 0.03) / (T_IN - 0.03));   /* quando si ferma nel suo angolo il disegno è finito */
-            const z = PZ * (1 - 1 / scaleAt(t));
-            /* appare subito, già vicino al centro; svanisce mentre passa, prima che parta il principio dopo il successivo */
-            const op = sm(t / 0.07) * (1 - sm((t - 0.62) / 0.2)) * (0.7 + 0.3 * reach(t));
-            P.n.style.visibility = op > 0.003 ? 'visible' : 'hidden';
-            P.n.style.opacity = op.toFixed(3);
-            P.n.style.transform = `perspective(${PZ}px) translate3d(${(-W / 2 + mx * 1.6).toFixed(1)}px,${(-H / 2 + my * 1.6).toFixed(1)}px,${z.toFixed(1)}px)`;
-            P.n.style.zIndex = String(900 + P.i);
-          }
+          P.n.style.transform = `perspective(${PZ}px) translate3d(${(-W / 2 + mx * 1.6).toFixed(1)}px,${(-H / 2 + my * 1.6).toFixed(1)}px,${z.toFixed(1)}px)`;
+          P.n.style.zIndex = String(900 + P.i);
         }
         if (rvT !== P.rvT) { P.rvT = rvT; kick(); }
-        if (P.rvT === 1 && P.rv < P.floor) P.rv = P.floor;   /* con lo scroll veloce il disegno non resta indietro */
+        if (P.rvT === 1 && P.rv < P.floor) P.rv = P.floor;   /* con lo scroll veloce la parola non resta indietro */
         draw(P);
       }
       /* la maschera */
@@ -879,7 +808,9 @@ nav.addEventListener('focusin', () => nav.classList.toggle('up', false));
       mk.classList.toggle('on', on);
       let k = 1;
       if (on) {
-        const u = clamp01((s - Z0) / (Z1 - Z0));
+        /* lo zoom finisce un attimo prima che la pagina arrivi in cima: chi salta a «Principii» dal menu (la sezione si
+           ferma 64 px sotto il bordo) trova la maschera già tutta aperta, con il suo margine, e non una striscia scura */
+        const u = clamp01((s - Z0) / (Z1 - 0.08 - Z0));
         k = Math.exp(Math.log(geo.kmax) * sm(u));
         mkT.forEach(t => { t.style.transform = k > 1.0005 ? `scale(${k.toFixed(4)})` : ''; });
         mkEdge.style.opacity = (sm(win(s, M0, M0 + 0.14)) * (1 - sm(win(k, 1.6, 5)))).toFixed(3);
