@@ -2,18 +2,24 @@
 
 Avvio: 17/11/2026. Pagine di progetto (si aprono nel browser, con internet: 3D e caratteri vengono dalla rete):
 
-**Stato al 30/11/2026.** Il sito è pubblico dal 19/11 (GitHub Pages, ramo `main`) e dal 21/11 il nome sul sito è
+**Stato al 1/12/2026.** Il sito è pubblico dal 19/11 (GitHub Pages, ramo `main`) e dal 21/11 il nome sul sito è
 «Hinotech». Il 30/11 il collaudo generale: il tunnel dura 2,5 schermi invece di 4,75, con le parole una dopo
 l'altra; il motore comune non è più raccontato, né nella home né nella pagina PrivacyBox (il founder: è una parte
 tecnica); dal piè di pagina sono uscite le voci che non portavano da nessuna parte; come luogo resta solo
 «Republica Moldova». La H del titolo non è più l'incastro, che in piccolo sembrava una croce (il founder: «troppo
 rustico»): sono tre segmenti che non si toccano, la proposta B di tre, scelta dal founder lo stesso giorno. Il brief, l'analisi, i colori, le
-tre proposte per la H e la proposta per la pagina sotto la maschera stanno sulla tela
+tre proposte per la H, i fotogrammi della home scura e la proposta per la pagina sotto la maschera stanno sulla tela
 Claude Design «Hinotech · deschiderea», pagina «Collaudo 30/11»
 (https://claude.ai/artifact/95NipTVRzS7wjLaswWmKFp, privata). La proposta non è ancora sul sito: la decide il
 founder.
 
-- [`design/home.html`](design/home.html): **la home di adesso**. Si apre con un tunnel: la frase al centro, attorno quattro parole (securitate, integrare, eficiență, simplitate), senza simboli dal 20/11; alla fine l'ultima frase, «Stau la baza soluțiilor noastre.», diventa una maschera sulla pagina chiara. La grafica sta sulla tela Claude Design «Hinotech · deschiderea» (https://claude.ai/artifact/95NipTVRzS7wjLaswWmKFp, privata): il ritmo del 30/11 è nella pagina «Collaudo 30/11», le tavole del 18/11 nella pagina «Arhivă»; il ritmo compatto del 19/11 e le quattro parole del 20/11 stanno sull'altra tela con lo stesso nome (https://claude.ai/artifact/7VHuB1hZBpUND2eoWt5W32, tavole «Tunelul · ritm compact (19/11)» e «Tunelul · patru cuvinte și fraza de la bază (20/11)»).
+**1/12, tutto scuro.** Il founder, 30/11: i colori delle pagine uguali a quelli di `design/privacybox.html`, la
+stessa palette per tutte le pagine; e per la pagina chiara sotto la frase: «sì, tutto scuro». La home ora dichiara
+gli stessi colori della pagina PrivacyBox, con gli stessi nomi: fondo `#0E0D0C`, testi chiari, un solo accento. La
+pagina sotto la maschera è scura come il tunnel e si entra ancora dalla «l», con le lettere in controluce (sotto,
+«Il tunnel» e «I colori»).
+
+- [`design/home.html`](design/home.html): **la home di adesso**. Si apre con un tunnel: la frase al centro, attorno quattro parole (securitate, integrare, eficiență, simplitate), senza simboli dal 20/11; alla fine l'ultima frase, «Stau la baza soluțiilor noastre.», diventa una maschera sulla pagina, scura come tutto il sito dal 1/12. La grafica sta sulla tela Claude Design «Hinotech · deschiderea» (https://claude.ai/artifact/95NipTVRzS7wjLaswWmKFp, privata): il ritmo del 30/11 è nella pagina «Collaudo 30/11», le tavole del 18/11 nella pagina «Arhivă»; il ritmo compatto del 19/11 e le quattro parole del 20/11 stanno sull'altra tela con lo stesso nome (https://claude.ai/artifact/7VHuB1hZBpUND2eoWt5W32, tavole «Tunelul · ritm compact (19/11)» e «Tunelul · patru cuvinte și fraza de la bază (20/11)»).
 - [`design/privacybox.html`](design/privacybox.html): la pagina del prodotto, dal menu «Software».
 - [`design/apertura.html`](design/apertura.html), [`design/home-otel.html`](design/home-otel.html), [`design/home-fereastra.html`](design/home-fereastra.html): le prove del 18/11 da cui è nata la home.
 - [`design/sat.html`](design/sat.html): il villaggio di notte (17–18/11), messo da parte il 18/11.
@@ -159,7 +165,46 @@ paese).
 - Kengo Kuma usa incastri di hinoki senza chiodi: *cidori* al GC Prostho Museum, *jigoku-gumi* a
   SunnyHills.
 
-## Il tunnel: quattro parole (18–30/11)
+## Il tunnel: quattro parole (18/11–1/12)
+
+**1/12, tutto scuro: l'ingresso dalla «l» su una pagina scura.** Il founder, 30/11: i colori delle pagine uguali a
+quelli di `design/privacybox.html`, la stessa palette per tutte; la pagina chiara sotto la frase diventa scura.
+Che cosa cambia nella home:
+
+- la pagina sotto la maschera, i suoi pannelli e il piè di pagina stanno sul fondo `#0E0D0C`; le finestre hanno la
+  sfumatura di quelle della pagina PrivacyBox; i bottoni sono gli stessi (chiaro pieno, scuro con il filo);
+- il menu non cambia più colore: non c'è più una pagina chiara su cui scurirsi;
+- le frasi grandi (1.0 e 3.0) si accendono mentre si scorre, da quasi invisibili a chiare (la prima frase) e al
+  grigio `#7A746B` (il seguito), come la frase ferma della pagina PrivacyBox; prima si scurivano;
+- le figure al tratto sono chiare, su un pannello `#171614`; il pezzo che conta è ruggine (`#C06B54`);
+- **l'ingresso**. Prima le lettere erano finestre di carta nel buio. Ora, a 1,70, il tunnel passa la frase accesa
+  a tre strati fissi con le stesse righe; da 1,72 a 1,96 la frase si spegne, il bagliore del tunnel cresce attorno
+  e le lettere si ritagliano nel bagliore: restano sagome scure in controluce, e dentro si vede la pagina. Lo zoom
+  nella «l» è quello di prima (1,78 → 2,42). I tre strati: nero con le lettere bianche, in moltiplica (dentro le
+  lettere passa ciò che sta sotto); il fondo del tunnel con il suo bagliore, in schiarisci, con le lettere che da
+  trasparenti diventano nere; la frase accesa, che si spegne.
+
+Tre correzioni trovate collaudando l'ingresso:
+
+- la maschera si accendeva 0,05 schermi prima che il tunnel spegnesse la sua frase: in quel tratto le due frasi
+  stavano una sull'altra e il bordo delle lettere si ingrossava. Ora lo scambio avviene nello stesso fotogramma;
+- la frase del tunnel stava su uno strato suo, che il browser appoggia al pixel intero più vicino, e le copie
+  della maschera no: allo scambio le lettere si spostavano di una frazione di pixel. Ora, ferma e accesa, la frase
+  torna nel disegno del tunnel. Misurato: tra il fotogramma prima dello scambio e quello dopo, la differenza più
+  grande è 2–3 su 255, su computer e telefono;
+- sul telefono, quando la barra del browser si ritira, lo strato fisso della maschera si allunga e il tunnel (alto
+  `100svh`) no: la frase della maschera, centrata nello strato, allo scambio sarebbe scesa di mezza barra. Ora la
+  frase e il bagliore della maschera stanno in un riquadro alto `100svh`, come il tunnel. Provato ricreando la
+  situazione (tunnel alto 788 px su uno schermo di 844): stessa posizione, nessuna differenza. Su un telefono vero
+  resta da guardare.
+
+Provato a 1440×900, 768×1024 e 390×844: 53 controlli automatici (ancore, menu, salti, «riduci movimento», lo
+scambio pixel per pixel, la luminosità lungo l'ingresso) e film dello scroll vero, con la rotella e con il dito, in
+giù e in su. Lungo tutto l'ingresso la luminosità media dello schermo resta tra 14 e 24 su 255: non c'è più niente
+di chiaro che possa lampeggiare. I contrasti, misurati su ogni testo della home: nessuno sotto la soglia (4,5:1 il
+testo normale, 3:1 quello grande). I più deboli: il seguito delle frasi grandi (4,2:1, testo grande), l'etichetta
+ruggine dell'apertura (5,1:1), il grigio dei paragrafi (6,4:1 sul fondo, 5,6:1 nelle finestre). Nel jurnal
+l'hash «precedent» usava il quarto grigio, che nelle finestre scende a 4,1:1: ora usa il terzo.
 
 **30/11, il ritmo di adesso.** Il founder: la parte iniziale è troppo estesa; le parole devono comparire una
 dopo l'altra, con il tempo di scomparsa di adesso; molto più vicine tra loro, anche nello scroll. Ora:
@@ -183,8 +228,8 @@ Lo zoom misurava la scatola dell'inchiostro della «l», che in Schibsted Grotes
 l'asta vera è più stretta, e alla fine copriva solo due terzi dello schermo, con una banda scura a destra che
 spariva di colpo. Ora l'asta si misura su una riga a metà altezza, sopra il ricciolo. I salti più lunghi di 1,6
 schermi (il menu, il tasto Fine) non fanno correre il tunnel. Provato con la rotella, con il dito e con spinte
-forti, in giù e in su, a 1440×900, 768×1024 e 390×844: la luce sale una volta sola, senza lampi; con «riduci
-movimento» le parole stanno ferme in griglia.
+forti, in giù e in su, a 1440×900, 768×1024 e 390×844: senza lampi (la pagina sotto era ancora chiara: la luce saliva
+una volta sola); con «riduci movimento» le parole stanno ferme in griglia.
 
 **30/11, che cosa è uscito dalle pagine.** La sezione «Arhitectura» con il motore comune, la sua voce di menu e
 il capitolo «Pe motorul comun» della pagina PrivacyBox: il founder, 30/11, «è una parte tecnica». Dal piè di
@@ -275,9 +320,34 @@ ricompare solo scorrendo all'insù, in cima alla pagina o arrivandoci con la tas
 **Che cosa non diciamo dei simboli**: la stessa fonte moldava avverte che i significati dei motivi sono
 studiati poco e che circolano invenzioni. Le note restano qui e sulla tela; sul sito solo nome e simbolo.
 
-## I colori: quelli della console, letti alla giapponese
+## I colori: una palette per tutte le pagine (dal 1/12)
 
-Gli stessi esadecimali della console («Nordic Roots», `cos_palette.dart` e il blocco 1 di
+Ogni pagina del sito usa i colori di `design/privacybox.html`, dichiarati in `:root` con gli stessi nomi (il
+founder, 30/11: la stessa palette per tutte le pagine).
+
+| Nome | Valore | Uso |
+|---|---|---|
+| `--bg` | `#0E0D0C` | il fondo: pagina, tunnel, piè di pagina |
+| `--bg2` | `#171614` | i pannelli: le figure al tratto, «De unde vine numele» |
+| le finestre | `#1E1C1A` → `#161513` | jurnal, livrare, «Ce suntem»: la sfumatura delle finestre della pagina PrivacyBox |
+| `--t1` | `#F4F1EC` | titoli, testo, bottone pieno |
+| `--t2` | `#CFC9BF` | sottotitoli, tratto delle figure |
+| `--t3` | `#9A9389` | paragrafi, etichette |
+| `--t4` | `#827C73` | solo tratti e spigoli nascosti: per il testo piccolo non basta (4,1:1 nelle finestre) |
+| le frasi grandi | `#7A746B` | il seguito delle frasi grandi, dopo la prima frase chiara |
+| `--dl`, `--dl2` | bianco all'8 % e al 12 % | i fili |
+| `--rust-n` | `#C06B54` | **l'accento**, sul fondo scuro |
+| `--rust-l` | `#E7A28C` | le etichette piccole in ruggine |
+| `--rust` | `#9C4A38` | il ruggine pieno: dichiarato, sul fondo scuro non serve |
+| `--ink`, `--paper` | `#141311`, `#FBFAF8` | il testo dei bottoni chiari, il segno di PrivacyBox |
+
+Controllato confrontando i due `:root` e ogni colore che il browser usa davvero nelle due pagine: i valori sono
+identici; gli unici colori che ha solo la home sono il bagliore del tunnel, gli strati della maschera e il grigio
+da cui partono le frasi grandi prima di accendersi. Di chiaro restano solo i bottoni.
+
+### L'origine: i colori della console, letti alla giapponese (17/11)
+
+Da qui è partito tutto: l'inchiostro, la carta e il ruggine della palette scura sono questi. Gli stessi esadecimali della console («Nordic Roots», `cos_palette.dart` e il blocco 1 di
 `apps/site/assets/site.css`). Cambia la lettura, non i valori.
 
 | Token della console | Esadecimale | Qui si chiama | Uso sul sito |
@@ -354,7 +424,7 @@ Le skill si installano nel progetto (`hinotech-site/.claude/skills/`), non in tu
 
 | # | Decisione | Proposta | Stato |
 |---|---|---|---|
-| D1 | Direzione grafica | la home `design/home.html`: tunnel con la frase centrale e le quattro parole, poi la pagina chiara; il villaggio (`design/sat.html`) e il tempio sono messi da parte. Proposta del 30/11 per la pagina sotto la maschera (quattro parole, una riga e una figura ciascuna), sulla tela | **in corso** (30/11) |
+| D1 | Direzione grafica | la home `design/home.html`: tunnel con la frase centrale e le quattro parole, poi la pagina, scura come tutto il sito dal 1/12; il villaggio (`design/sat.html`) e il tempio sono messi da parte. Proposta del 30/11 per la pagina sotto la maschera (quattro parole, una riga e una figura ciascuna), sulla tela | **in corso** (1/12) |
 | D2 | Tecnologia | Astro 6 + Three.js (+ GSAP se serve), su Cloudflare | da decidere |
 | D3 | Realismo del tempio | materiali fotografati in tempo reale (fatto); poi il kit vero o i render | da decidere |
 | D4 | Caratteri | T2, editoriale (Cormorant Garamond + IBM Plex): è quello del tempio | da decidere |

@@ -6,27 +6,30 @@
 <title>Hinotech — Soluții software simple, clare, făcute să dureze</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1300 1300'%3E%3Crect width='1300' height='1300' rx='300' fill='%23141311'/%3E%3Cg fill='%23FBFAF8' transform='translate(650 650) scale(1.05) translate(-370.5 -351.5)'%3E%3Crect x='74' y='0' width='126' height='703'/%3E%3Crect x='541' y='0' width='126' height='703'/%3E%3Crect x='264' y='288' width='213' height='116'/%3E%3C/g%3E%3C/svg%3E">
 <meta name="description" content="O firmă tehnologică din Republica Moldova, cu produse în română și în rusă.">
-<meta name="theme-color" content="#141311">
+<meta name="theme-color" content="#0E0D0C">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
 <style>
 /* Hinotech · la home (grafica decisa sulla tela Claude Design «Hinotech · deschiderea»).
-   1 · l'apertura scura: un tunnel con una frase al centro; attorno arrivano una dopo l'altra, partendo
-       vicino al centro, quattro parole (securitate, integrare, eficiență, simplitate). Alla fine si accende,
-       da sola, l'ultima frase, «Stau la baza soluțiilor noastre.»: è lei la maschera, dentro le lettere sale
-       la pagina chiara e si entra dalla «l» di «la».
+   I colori sono quelli di privacybox.html, gli stessi per tutte le pagine (il founder, 30/11): fondo scuro,
+   testi chiari, un solo accento.
+   1 · l'apertura: un tunnel con una frase al centro; attorno arrivano una dopo l'altra, partendo vicino al
+       centro, quattro parole (securitate, integrare, eficiență, simplitate). Alla fine si accende, da sola,
+       l'ultima frase, «Stau la baza soluțiilor noastre.»: è lei la maschera. Le lettere si spengono e restano
+       sagome scure in controluce: dentro si vede la pagina, e si entra dalla «l» di «la».
    2 · da lì le sezioni si animano come su linear.app: testo che si accende, disegni al tratto.
        Il motore comune non è più raccontato (30/11: è una parte tecnica): la pagina dice chi è Hinotech.
    Nel menu, «Software»: al clic scende PrivacyBox, che apre la sua pagina (privacybox.html, stile linear.app).
-   Lo scroll resta quello del browser: niente rotella bloccata. Prototipo locale: caratteri da
-   Google Fonts e due foto collegate dalla rete; nel sito vero li serviamo dal nostro dominio. */
+   Lo scroll resta quello del browser: niente rotella bloccata. Prototipo locale: i caratteri arrivano
+   da Google Fonts; nel sito vero li serviamo dal nostro dominio. */
 :root{
-  --ink:#141311;--ink2:#2B2A28;--ink3:#5F5A52;--ink4:#6E6961;--ink5:#B3ADA2;
-  --paper:#FBFAF8;--paper2:#F4F1EC;--paper3:#ECE7DF;--warm:#F6F1E9;
-  --l1:rgba(20,19,17,.08);--l2:rgba(20,19,17,.12);--l3:rgba(20,19,17,.2);
-  --d1:#F4F1EC;--d2:#CFC9BF;--d3:#948E83;--d4:#8A847B;--dl:rgba(255,255,255,.09);
-  --rust:#9C4A38;--rust-n:#C06B54;
+  /* la stessa palette di privacybox.html */
+  --bg:#0E0D0C;--bg2:#171614;
+  --t1:#F4F1EC;--t2:#CFC9BF;--t3:#9A9389;--t4:#827C73;
+  --dl:rgba(255,255,255,.08);--dl2:rgba(255,255,255,.12);
+  --rust:#9C4A38;--rust-n:#C06B54;--rust-l:#E7A28C;
+  --ink:#141311;--ink3:#5F5A52;--paper:#FBFAF8;
   --sans:"IBM Plex Sans","Segoe UI",system-ui,-apple-system,sans-serif;
   --display:"Schibsted Grotesk","IBM Plex Sans","Helvetica Neue",Arial,sans-serif;
   --mono:"IBM Plex Mono",ui-monospace,"Cascadia Mono",monospace;
@@ -34,17 +37,17 @@
   --wrap:1200px;--pad:clamp(20px,4.4vw,56px);--nav:64px;
 }
 *{box-sizing:border-box}
-html{background:var(--ink);-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--ink);color:var(--ink);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-x:clip}
+html{background:var(--bg);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--t1);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-x:clip}
 a{color:inherit;text-decoration:none}
 h1,h2,h3,h4,p,ul,figure{margin:0}
 ul{padding:0;list-style:none}
 img{display:block;max-width:100%;height:auto}
 button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
 :focus-visible{outline:2px solid var(--rust-n);outline-offset:3px;border-radius:6px}
-::selection{background:rgba(192,107,84,.3)}
+::selection{background:rgba(192,107,84,.35)}
 .wrap{width:min(var(--wrap),100% - 2*var(--pad));margin-inline:auto}
-.skip{position:fixed;left:12px;top:-60px;z-index:100;padding:10px 14px;border-radius:8px;background:var(--paper);color:var(--ink);font-weight:500}
+.skip{position:fixed;left:12px;top:-60px;z-index:100;padding:10px 14px;border-radius:8px;background:var(--t1);color:var(--ink);font-weight:500}
 .skip:focus{top:12px}
 section{position:relative}
 [id]{scroll-margin-top:var(--nav)}
@@ -66,88 +69,65 @@ section{position:relative}
 .nav .brand.fold .wm-t span{opacity:0;transform:translateX(-.35em);transition-delay:calc((6 - var(--i)) * 40ms)}
 .nav .brand.fold:hover .wm-t,.nav .brand.fold:focus-visible .wm-t{max-width:var(--w,7em);transition-delay:0s}
 .nav .brand.fold:hover .wm-t span,.nav .brand.fold:focus-visible .wm-t span{opacity:1;transform:none;transition-delay:calc(var(--i) * 40ms + .1s)}
+/* i bottoni: chiaro pieno quello principale, scuro con il filo quello secondario (come i due di privacybox.html) */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:42px;padding:0 18px;border-radius:10px;font:500 15px/1 var(--sans);letter-spacing:-.01em;white-space:nowrap;transition:background-color .18s var(--ease),box-shadow .18s var(--ease),transform .18s var(--ease),color .18s}
 .btn:active{transform:translateY(1px)}
 .btn span{display:inline-block;transition:transform .22s var(--ease)}
 .btn:hover span{transform:translateX(3px)}
-.btn-l{background:var(--d1);color:var(--ink)}
-.btn-l:hover{background:#fff;box-shadow:0 0 0 4px rgba(255,255,255,.08)}
-.btn-gl{background:rgba(255,255,255,.05);box-shadow:inset 0 0 0 1px rgba(255,255,255,.16);color:var(--d1)}
+.btn-l,.btn-d{background:var(--t1);color:var(--ink)}
+.btn-l:hover,.btn-d:hover{background:#fff;box-shadow:0 0 0 4px rgba(255,255,255,.08)}
+.btn-gl{background:rgba(255,255,255,.05);box-shadow:inset 0 0 0 1px rgba(255,255,255,.16);color:var(--t1)}
 .btn-gl:hover{background:rgba(255,255,255,.1)}
-.btn-d{background:var(--ink);color:var(--paper)}
-.btn-d:hover{background:#2B2A28;box-shadow:0 10px 24px -12px rgba(20,19,17,.6)}
-.btn-g{background:#fff;box-shadow:inset 0 0 0 1px var(--l2);color:var(--ink)}
-.btn-g:hover{box-shadow:inset 0 0 0 1px var(--l3)}
+.btn-g{background:#1E1C1A;box-shadow:inset 0 0 0 1px rgba(255,255,255,.1);color:var(--t1)}
+.btn-g:hover{background:#272522}
 .btn-s{height:34px;padding:0 14px;font-size:14px;border-radius:8px}
-.lnk{display:inline-flex;align-items:center;gap:6px;font-weight:500;transition:color .18s var(--ease)}
-.lnk span{display:inline-block;transition:transform .22s var(--ease)}
-.lnk:hover span{transform:translateX(3px)}
-.lbl{display:inline-flex;align-items:center;gap:10px;font:500 14px/1 var(--sans);color:var(--ink3)}
-.lbl i{width:8px;height:8px;border-radius:2px;background:var(--rust)}
-.mono{font:400 12.5px/1.55 var(--mono);letter-spacing:.04em;color:var(--ink4)}
-.h2{font:600 clamp(32px,4.2vw,56px)/1.04 var(--display);letter-spacing:-.02em;text-wrap:balance;color:var(--ink)}
-.sec{padding:clamp(96px,15vh,170px) 0}
-.sec-h{display:grid;gap:22px;margin-bottom:clamp(44px,7vh,72px)}
-.sec-h.split{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:end;column-gap:64px}
-.sec-p{font-size:17px;line-height:1.6;color:var(--ink3);max-width:30em}
-.note{font:400 11px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink5)}
 
-/* ── menu: chiaro sul tunnel scuro, scuro sulla pagina chiara; sparisce appena si scorre in giù e torna solo scorrendo in su ── */
-.nav{position:fixed;inset:0 0 auto;z-index:50;height:var(--nav);color:var(--d1);transition:transform .38s var(--ease),background-color .3s var(--ease),box-shadow .3s var(--ease),color .3s var(--ease)}
+/* ── menu: sempre su fondo scuro, come nella pagina PrivacyBox; sparisce appena si scorre in giù e torna solo scorrendo in su ── */
+.nav{position:fixed;inset:0 0 auto;z-index:50;height:var(--nav);color:var(--t1);transition:transform .38s var(--ease),background-color .3s var(--ease),box-shadow .3s var(--ease)}
 .nav.up{transform:translateY(calc(-100% - 2px))}
-.nav.on-dark{background:rgba(20,19,17,.55);backdrop-filter:saturate(1.3) blur(14px);-webkit-backdrop-filter:saturate(1.3) blur(14px);box-shadow:0 1px 0 var(--dl)}
-.nav.on-light{color:var(--ink);background:rgba(251,250,248,.82);backdrop-filter:saturate(1.3) blur(14px);-webkit-backdrop-filter:saturate(1.3) blur(14px);box-shadow:0 1px 0 var(--l1)}
+.nav.on-dark{background:rgba(14,13,12,.66);backdrop-filter:saturate(1.3) blur(14px);-webkit-backdrop-filter:saturate(1.3) blur(14px);box-shadow:0 1px 0 var(--dl)}
 .nav-in{display:flex;align-items:center;gap:28px;height:100%}
 .links{display:flex;align-items:center;gap:4px;margin-left:auto;font-size:14px}
-.links>a,.sw-b{padding:8px 12px;border-radius:8px;color:var(--d3);transition:color .15s var(--ease),background-color .15s var(--ease)}
-.links>a:hover,.links>a.on,.sw-b:hover,.sw-b[aria-expanded="true"]{color:var(--d1)}
+.links>a,.sw-b{padding:8px 12px;border-radius:8px;color:var(--t3);transition:color .15s var(--ease),background-color .15s var(--ease)}
+.links>a:hover,.links>a.on,.sw-b:hover,.sw-b[aria-expanded="true"]{color:var(--t1)}
 .links>a:hover,.sw-b:hover{background:rgba(255,255,255,.05)}
-.nav.on-light .links>a,.nav.on-light .sw-b{color:var(--ink3)}
-.nav.on-light .links>a:hover,.nav.on-light .links>a.on,.nav.on-light .sw-b:hover,.nav.on-light .sw-b[aria-expanded="true"]{color:var(--ink)}
-.nav.on-light .links>a:hover,.nav.on-light .sw-b:hover{background:rgba(20,19,17,.04)}
-/* «Software»: al clic scende un pannello con i prodotti (per ora PrivacyBox); scuro sul tunnel, chiaro sulla pagina chiara */
+/* «Software»: al clic scende un pannello con i prodotti (per ora PrivacyBox) */
 .sw{position:relative}
 .sw-b{display:inline-flex;align-items:center;gap:7px;font-size:14px;line-height:1.6}
 .sw-b[aria-expanded="true"]{background:rgba(255,255,255,.08)}
-.nav.on-light .sw-b[aria-expanded="true"]{background:rgba(20,19,17,.06)}
 .chev{flex:none;width:10px;height:10px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;opacity:.75;transition:transform .22s var(--ease)}
 .sw-b[aria-expanded="true"] .chev{transform:rotate(180deg)}
-.sw-p{position:absolute;left:-6px;top:calc(100% + 12px);width:372px;padding:6px;border-radius:14px;background:rgba(23,22,20,.97);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 0 0 1px rgba(255,255,255,.09),0 26px 50px -14px rgba(0,0,0,.7);color:var(--d1);opacity:0;transform:translateY(-6px) scale(.98);transform-origin:28px 0;transition:opacity .16s var(--ease),transform .24s var(--ease)}
+.sw-p{position:absolute;left:-6px;top:calc(100% + 12px);width:372px;padding:6px;border-radius:14px;background:rgba(23,22,20,.97);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 0 0 1px rgba(255,255,255,.09),0 26px 50px -14px rgba(0,0,0,.7);color:var(--t1);opacity:0;transform:translateY(-6px) scale(.98);transform-origin:28px 0;transition:opacity .16s var(--ease),transform .24s var(--ease)}
 .sw-p.open{opacity:1;transform:none}
 .sw-p[hidden]{display:none}
 .sw-i{display:grid;grid-template-columns:40px minmax(0,1fr);align-items:center;column-gap:14px;padding:12px;border-radius:10px;transition:background-color .15s var(--ease)}
 .sw-i:hover{background:rgba(255,255,255,.05)}
 .sw-ic{display:block;width:40px;height:40px;border-radius:10px;box-shadow:0 0 0 1px rgba(255,255,255,.12)}
-.sw-tx b{display:block;font:500 14.5px/1.3 var(--sans);letter-spacing:-.01em}
-.sw-tx>span{display:block;margin-top:3px;font-size:13.5px;line-height:1.45;color:var(--d3)}
-.nav.on-light .sw-p{background:rgba(251,250,248,.98);box-shadow:0 0 0 1px var(--l2),0 26px 50px -18px rgba(20,19,17,.25);color:var(--ink)}
-.nav.on-light .sw-i:hover{background:rgba(20,19,17,.04)}
-.nav.on-light .sw-tx>span{color:var(--ink3)}
-.nav .btn-c{background:var(--d1);color:var(--ink)}
-.nav.on-light .btn-c{background:var(--ink);color:var(--paper)}
+.sw-tx b{display:block;font:500 14.5px/1.3 var(--sans);letter-spacing:-.01em;color:var(--t1)}
+.sw-tx>span{display:block;margin-top:3px;font-size:13.5px;line-height:1.45;color:var(--t3)}
+.nav .btn-c{background:var(--t1);color:var(--ink)}
+.nav .btn-c:hover{background:#fff;box-shadow:0 0 0 4px rgba(255,255,255,.08)}
 .menu-b{display:none;margin-left:auto;height:34px;padding:0 14px;border-radius:8px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.2);font-size:14px;font-weight:500}
-.nav.on-light .menu-b{box-shadow:inset 0 0 0 1px var(--l3)}
-.menu{position:fixed;inset:0;z-index:60;display:flex;flex-direction:column;padding:calc(var(--nav) + 24px) var(--pad) 32px;background:rgba(251,250,248,.97);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);color:var(--ink)}
+.menu{position:fixed;inset:0;z-index:60;display:flex;flex-direction:column;padding:calc(var(--nav) + 24px) var(--pad) 32px;overflow-y:auto;background:rgba(14,13,12,.97);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);color:var(--t1)}
 .menu[hidden]{display:none}
-.menu a{padding:12px 0;border-bottom:1px solid var(--l1);font:600 28px/1.2 var(--display);letter-spacing:-.02em}
+.menu a{padding:12px 0;border-bottom:1px solid var(--dl);font:600 28px/1.2 var(--display);letter-spacing:-.02em}
 .menu .btn{margin-top:28px;height:50px;font-size:16px;border:0}
-.menu-x{position:absolute;right:var(--pad);top:15px;height:34px;padding:0 14px;border-radius:8px;box-shadow:inset 0 0 0 1px var(--l3);font-size:14px;font-weight:500}
+.menu-x{position:absolute;right:var(--pad);top:15px;height:34px;padding:0 14px;border-radius:8px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.2);font-size:14px;font-weight:500}
 /* nel menu del telefono «Software» è una riga che si apre con il «+» */
-.menu-sw{display:flex;align-items:center;justify-content:space-between;width:100%;padding:12px 0;border-bottom:1px solid var(--l1);font:600 28px/1.2 var(--display);letter-spacing:-.02em;text-align:left}
+.menu-sw{display:flex;align-items:center;justify-content:space-between;width:100%;padding:12px 0;border-bottom:1px solid var(--dl);font:600 28px/1.2 var(--display);letter-spacing:-.02em;text-align:left}
 .pm{position:relative;flex:none;width:14px;height:14px;transition:transform .25s var(--ease)}
 .pm::before,.pm::after{content:"";position:absolute;left:0;top:6.4px;width:14px;height:1.4px;border-radius:1px;background:currentColor}
 .pm::after{transform:rotate(90deg)}
 .menu-sw[aria-expanded="true"] .pm{transform:rotate(45deg)}
-.menu-sw-p{padding:8px 0 10px;border-bottom:1px solid var(--l1)}
+.menu-sw-p{padding:8px 0 10px;border-bottom:1px solid var(--dl)}
 .menu-sw-p[hidden]{display:none}
 .menu .sw-i{padding:10px 0;border-bottom:0;font:inherit;letter-spacing:normal}
 .menu .sw-i:hover{background:none}
-.menu .sw-tx>span{color:var(--ink3)}
 
 /* ══ 1 · l'apertura: il tunnel ══ */
-.tunnel{height:350vh;background:var(--ink);color:var(--d1)}
+.tunnel{height:350vh;background:var(--bg);color:var(--t1)}
 .tun-pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
-.tun-pin.fin{background:var(--paper)}
+.tun-pin.fin{background:var(--bg)}
 .tun-pin.fin>*{visibility:hidden}
 .tun-glow{position:absolute;inset:0;background:radial-gradient(ellipse 46% 42% at 50% 50%,rgba(255,236,208,.1),transparent 72%),radial-gradient(ellipse 30% 26% at 50% 54%,rgba(192,107,84,.11),transparent 70%)}
 .tun-view{position:absolute;inset:0}
@@ -158,136 +138,141 @@ section{position:relative}
 /* la frase centrale: le stesse righe nel titolo e nella maschera */
 .hl{margin:0;font:700 clamp(42px,6.2vw,92px)/.98 var(--display);letter-spacing:-.025em;white-space:nowrap;text-align:center}
 .tun-title h1{background:linear-gradient(180deg,#FFFFFF 0%,#F4F1EC 45%,rgba(244,241,236,.42) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
-.tlead{margin-top:22px;max-width:34em;font-size:clamp(15px,1.25vw,18px);line-height:1.55;color:var(--d3)}
+.tlead{margin-top:22px;max-width:34em;font-size:clamp(15px,1.25vw,18px);line-height:1.55;color:var(--t3)}
 .tun-title .ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:30px}
 /* una parola: nel suo angolo attorno alla frase, maiuscola e grande (68 px sul computer, 44 sul telefono:
    lo script la adatta allo schermo); nessuna linea e nessun simbolo */
 .pr{position:absolute;left:0;top:0;margin:0;visibility:hidden;transform-origin:0 0;will-change:transform,opacity;pointer-events:none}
-.pr .q{position:absolute;left:0;top:0;margin:0;font:600 68px/1.1 var(--display);letter-spacing:.01em;text-transform:uppercase;color:#F4F1EC;white-space:nowrap}
+.pr .q{position:absolute;left:0;top:0;margin:0;font:600 68px/1.1 var(--display);letter-spacing:.01em;text-transform:uppercase;color:var(--t1);white-space:nowrap}
 /* il finale: l'ultima frase al centro, da sola, dove poi la ritaglia la maschera */
 .tun-end{position:absolute;inset:0;z-index:1001;display:flex;align-items:center;justify-content:center;pointer-events:none}
-.tun-last{color:#F4F1EC;opacity:0;will-change:opacity,transform,filter}
-.tun-cue{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:10px;font:500 11px/1 var(--mono);letter-spacing:.3em;text-transform:uppercase;color:var(--d3);opacity:var(--cue,1);pointer-events:none}
+.tun-last{color:var(--t1);opacity:0;will-change:opacity,transform,filter}
+.tun-cue{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:10px;font:500 11px/1 var(--mono);letter-spacing:.3em;text-transform:uppercase;color:var(--t3);opacity:var(--cue,1);pointer-events:none}
 .tun-cue i{width:1px;height:26px;background:linear-gradient(to bottom,var(--rust-n),transparent)}
-/* la maschera: tre strati fissi. Il primo moltiplica (nero, lettere bianche: dentro le lettere si vede ciò che
-   sta sotto), il secondo schiarisce il nero fino al colore del tunnel, il terzo disegna il bordo delle lettere */
+/* la maschera: tre strati fissi con le stesse righe dell'ultima frase.
+   · mk-mul moltiplica: nero, con le lettere bianche. Dentro le lettere si vede ciò che sta sotto: la pagina.
+   · mk-lit schiarisce: è il fondo del tunnel con il suo bagliore, e le lettere nere, così il bagliore resta fuori
+     dalle lettere. Mentre si entra il bagliore cresce (--ga) e le lettere, all'inizio trasparenti, diventano nere:
+     sagome scure in controluce.
+   · mk-fill è la frase accesa: all'inizio copre le lettere, ed è il testo di un attimo prima; poi si spegne.
+   La pagina sotto è scura come il tunnel: non c'è nessun lampo, la luce resta fuori dalle lettere e si allontana. */
 .mk{display:none}
 .mk.on,.mk.pre,.mk.measure{display:block}
 .mk.measure{visibility:hidden}
 .mk.pre:not(.on) .mk-l{opacity:.002}   /* quasi zero ma disegnati: all'arrivo non c'è un fotogramma vuoto */
-.mk-l{position:fixed;inset:0;z-index:45;display:flex;align-items:center;justify-content:center;overflow:hidden;pointer-events:none}
+.mk-l{position:fixed;inset:0;z-index:45;overflow:hidden;pointer-events:none}
+/* la frase sta nello stesso riquadro del tunnel (alto 100svh, in cima allo schermo), non al centro dello strato: sul
+   telefono, quando la barra del browser si ritira, lo strato fisso si allunga e il tunnel no, e allo scambio la frase
+   scenderebbe di mezza barra. Il bagliore è disegnato sullo stesso riquadro, per la stessa ragione */
+.mk-c{position:absolute;left:0;top:0;width:100%;height:100vh;height:100svh;display:flex;align-items:center;justify-content:center}
 .mk-mul{background:#000;mix-blend-mode:multiply}
 .mk-mul .mk-t{color:#fff}
-.mk-lit{background:radial-gradient(ellipse 46% 42% at 50% 50%,#28241F,#141311 72%);mix-blend-mode:lighten}
-.mk-edge .mk-t{color:transparent;-webkit-text-stroke:1px rgba(244,241,236,.55)}
+.mk-lit{background:radial-gradient(ellipse 46% 42% at 50% 50%,rgba(255,236,208,var(--ga,.1)),transparent 72%) 0 0/100% 100vh no-repeat,radial-gradient(ellipse 30% 26% at 50% 54%,rgba(192,107,84,.11),transparent 70%) 0 0/100% 100vh no-repeat,var(--bg);background:radial-gradient(ellipse 46% 42% at 50% 50%,rgba(255,236,208,var(--ga,.1)),transparent 72%) 0 0/100% 100svh no-repeat,radial-gradient(ellipse 30% 26% at 50% 54%,rgba(192,107,84,.11),transparent 70%) 0 0/100% 100svh no-repeat,var(--bg);mix-blend-mode:lighten}
+.mk-lit .mk-t{color:#000}
+.mk-fill .mk-t{color:var(--t1)}
 
-/* ══ 2 · la pagina chiara: sale sotto la maschera, poi si scorre ══ */
-.page-light{position:relative;z-index:3;margin-top:-100vh;background:var(--paper)}
+/* ══ 2 · la pagina: sale sotto la maschera, poi si scorre ══ */
+.page{position:relative;z-index:3;margin-top:-100vh;background:var(--bg)}
 
-/* principi: una frase che si scurisce scorrendo, tre figure al tratto in tre pannelli */
+/* principi: una frase che si accende scorrendo, tre figure al tratto in tre pannelli */
 .lx-sec{padding:clamp(110px,15vh,160px) 0 0}
 .lx-first{padding-top:34vh}   /* quando la maschera si apre del tutto, la frase sta a metà schermo */
-.lx-cap{display:flex;align-items:center;gap:12px;font:500 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink4)}
-.lx-cap b{font-weight:500;color:var(--ink)}
-.lx-stmt{margin-top:30px;max-width:27em;font:500 clamp(26px,2.8vw,40px)/1.13 var(--display);letter-spacing:-.02em;color:var(--ink4);text-wrap:pretty}
-.lx-stmt b{font-weight:500;color:var(--ink)}
+.lx-cap{display:flex;align-items:center;gap:12px;font:500 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--t3)}
+.lx-cap b{font-weight:500;color:var(--t1)}
+.lx-stmt{margin-top:30px;max-width:27em;font:500 clamp(26px,2.8vw,40px)/1.13 var(--display);letter-spacing:-.02em;color:#7A746B;text-wrap:pretty}
+.lx-stmt b{font-weight:500;color:var(--t1)}
 .lx-ch-h{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:64px;row-gap:22px;margin-top:30px}
-.lx-h2{font:600 clamp(36px,3.6vw,52px)/1.02 var(--display);letter-spacing:-.02em;color:var(--ink)}
-.lx-lead{font:400 clamp(17px,1.4vw,20px)/1.5 var(--sans);letter-spacing:0;color:var(--ink3);max-width:27em;padding-top:4px}
-.lx-more{display:inline-flex;align-items:center;gap:8px;margin-top:26px;font:500 15px/1 var(--sans);color:var(--ink)}
-.lx-more i{font-style:normal;color:var(--ink4);transition:transform .22s var(--ease)}
-.lx-more:hover i{transform:translate(2px,-2px)}
+.lx-h2{font:600 clamp(36px,3.6vw,52px)/1.02 var(--display);letter-spacing:-.02em;color:var(--t1)}
+.lx-lead{font:400 clamp(17px,1.4vw,20px)/1.5 var(--sans);letter-spacing:0;color:var(--t2);max-width:27em;padding-top:4px}
 .lx-figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:clamp(56px,8vh,80px)}
-.lx-fig{display:flex;flex-direction:column;min-height:470px;padding:22px 28px 30px;border-radius:16px;background:var(--paper2);box-shadow:inset 0 0 0 1px var(--l1)}
-.lx-fig .n{font:500 11px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ink4)}
+.lx-fig{display:flex;flex-direction:column;min-height:470px;padding:22px 28px 30px;border-radius:16px;background:var(--bg2);box-shadow:inset 0 0 0 1px var(--dl)}
+.lx-fig .n{font:500 11px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--t3)}
 .lx-fig svg{display:block;width:100%;height:240px;margin:30px 0 auto;overflow:visible}
 .lx-fig h3{margin-top:30px;font:600 17px/1.3 var(--display);letter-spacing:-.01em}
-.lx-fig p:not(.n){margin-top:6px;font-size:15px;line-height:1.55;color:var(--ink3);max-width:23em}
-.iso polygon,.iso path,.iso line{fill:var(--paper2);stroke:var(--ink);stroke-width:1;stroke-linejoin:round;vector-effect:non-scaling-stroke}
-.iso .hi polygon{stroke:var(--rust)}
-.iso .dim polygon{stroke:var(--ink5)}
-.iso .ghost polygon{fill:none;stroke:var(--ink4);stroke-dasharray:3 4}
-.iso .hidden-e{fill:none;stroke:var(--ink4);stroke-dasharray:3 4}
-.iso text{font:500 11px/1 var(--mono);letter-spacing:.06em;fill:var(--ink4);stroke:none}
+.lx-fig p:not(.n){margin-top:6px;font-size:15px;line-height:1.55;color:var(--t3);max-width:23em}
+.iso polygon,.iso path,.iso line{fill:var(--bg2);stroke:var(--t2);stroke-width:1;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.iso .hi polygon{stroke:var(--rust-n)}
+.iso .dim polygon{stroke:var(--t4)}
+.iso .ghost polygon{fill:none;stroke:var(--t4);stroke-dasharray:3 4}
+.iso .hidden-e{fill:none;stroke:var(--t4);stroke-dasharray:3 4}
+.iso text{font:500 11px/1 var(--mono);letter-spacing:.06em;fill:var(--t3);stroke:none}
 
 /* il palco delle finestre: disegnato su 1440 px, scalato sotto quella larghezza; i bordi escono dallo schermo */
 .lx-stage{position:relative;height:calc(var(--sh) * var(--s,1));margin-top:clamp(56px,8vh,80px);overflow-x:clip}
 .lx-canvas{position:absolute;left:50%;top:0;width:1440px;height:var(--sh);transform:translateX(-50%) scale(var(--s,1));transform-origin:50% 0}
-.lx-win{position:absolute;border-radius:14px;background:linear-gradient(180deg,#1C1B19,#141311 60%);color:var(--d1);overflow:hidden;box-shadow:inset 0 0 0 1px rgba(255,255,255,.07),0 70px 120px -60px rgba(20,19,17,.65),0 26px 44px -26px rgba(20,19,17,.45)}
+.lx-win{position:absolute;border-radius:14px;background:linear-gradient(180deg,#1E1C1A,#161513 55%);color:var(--t1);overflow:hidden;box-shadow:inset 0 0 0 1px rgba(255,255,255,.07),0 50px 100px -40px rgba(0,0,0,.9),0 20px 40px -24px rgba(0,0,0,.6)}
 /* un bagliore caldo fermo rispetto allo schermo, e un filo di luce sul bordo che segue lo scroll */
-.lx-glow{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 55% 300px at 72% var(--gy,120px),rgba(255,236,208,.075),transparent 70%)}
-.lx-shine{position:absolute;inset:0;z-index:3;border-radius:inherit;pointer-events:none;box-shadow:inset 0 0 0 1px rgba(255,255,255,.36);-webkit-mask-image:radial-gradient(ellipse 260px 260px at var(--mx,30%) var(--my,0%),#000 0%,rgba(0,0,0,.55) 30%,rgba(0,0,0,.18) 50%,transparent 70%);mask-image:radial-gradient(ellipse 260px 260px at var(--mx,30%) var(--my,0%),#000 0%,rgba(0,0,0,.55) 30%,rgba(0,0,0,.18) 50%,transparent 70%)}
-.lx-bar{position:relative;display:flex;align-items:center;gap:10px;height:46px;padding:0 18px;border-bottom:1px solid rgba(255,255,255,.06);font:400 12px/1 var(--mono);letter-spacing:.03em;color:var(--d3)}
+.lx-glow{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 55% 300px at 72% var(--gy,120px),rgba(255,236,208,.065),transparent 70%)}
+.lx-shine{position:absolute;inset:0;z-index:3;border-radius:inherit;pointer-events:none;box-shadow:inset 0 0 0 1px rgba(255,255,255,.34);-webkit-mask-image:radial-gradient(ellipse 260px 260px at var(--mx,30%) var(--my,0%),#000 0%,rgba(0,0,0,.55) 30%,rgba(0,0,0,.18) 50%,transparent 70%);mask-image:radial-gradient(ellipse 260px 260px at var(--mx,30%) var(--my,0%),#000 0%,rgba(0,0,0,.55) 30%,rgba(0,0,0,.18) 50%,transparent 70%)}
+.lx-bar{position:relative;display:flex;align-items:center;gap:10px;height:46px;padding:0 18px;border-bottom:1px solid rgba(255,255,255,.06);font:400 12px/1 var(--mono);letter-spacing:.03em;color:var(--t3)}
 .lx-bar>span:not(.t):not(.r){min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
-.lx-bar .t{flex:none;font:500 13.5px/1 var(--sans);letter-spacing:-.005em;color:var(--d1)}
+.lx-bar .t{flex:none;font:500 13.5px/1 var(--sans);letter-spacing:-.005em;color:var(--t1)}
 .lx-bar .r{margin-left:auto;display:flex;gap:6px}
 .lx-bar .r i{width:9px;height:9px;border-radius:3px;background:rgba(255,255,255,.1)}
 .w-jr{left:120px;top:0;width:780px;height:390px}
 .w-rel{left:860px;top:130px;width:460px;height:316px}
-.lx-jr{display:grid;grid-template-columns:56px minmax(0,1fr) 84px 84px;align-items:center;column-gap:16px;height:56px;padding:0 20px;border-top:1px solid rgba(255,255,255,.05);font:400 14px/1.3 var(--sans);color:var(--d1)}
-.lx-jr.h{height:38px;border-top:0;font:500 10.5px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--d4)}
-.lx-jr time,.lx-jr code{font:400 12.5px/1 var(--mono);color:var(--d3)}
-.lx-jr code.p{color:var(--d4)}
-.lx-jr code.x{color:var(--d1)}
+.lx-jr{display:grid;grid-template-columns:56px minmax(0,1fr) 84px 84px;align-items:center;column-gap:16px;height:56px;padding:0 20px;border-top:1px solid rgba(255,255,255,.05);font:400 14px/1.3 var(--sans);color:var(--t1)}
+.lx-jr.h{height:38px;border-top:0;font:500 10.5px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--t3)}
+.lx-jr time,.lx-jr code{font:400 12.5px/1 var(--mono);color:var(--t3)}
+.lx-jr code.x{color:var(--t1)}
 .lx-chain{position:absolute;left:0;top:0;pointer-events:none;fill:none;stroke:var(--rust-n);stroke-width:1.1;stroke-linecap:round;opacity:.75}
 .lx-story [data-k="draw"]{stroke-dasharray:1 1}
 .lx-chks{padding-top:6px}
 .lx-chk svg{flex:none;width:14px;height:14px;fill:none;stroke:var(--rust-n);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.lx-chk{display:grid;grid-template-columns:16px minmax(0,1fr) auto;align-items:center;column-gap:12px;height:52px;padding:0 20px;border-top:1px solid rgba(255,255,255,.05);font:400 14px/1.3 var(--sans);color:var(--d1)}
+.lx-chk{display:grid;grid-template-columns:16px minmax(0,1fr) auto;align-items:center;column-gap:12px;height:52px;padding:0 20px;border-top:1px solid rgba(255,255,255,.05);font:400 14px/1.3 var(--sans);color:var(--t1)}
 .lx-chk:first-child{border-top:0}
 .lx-chk b{font-weight:400}
-.lx-chk span{font:400 12px/1 var(--mono);color:var(--d3)}
-.lx-rel-f{padding:16px 20px 0;font:400 12px/1 var(--mono);color:var(--d4)}
+.lx-chk span{font:400 12px/1 var(--mono);color:var(--t3)}
+.lx-rel-f{padding:16px 20px 0;font:400 12px/1 var(--mono);color:var(--t3)}
 /* le storie delle finestre: fino a quando non entrano, il contenuto aspetta */
 .js:not(.rm) .lx-story:not(.on) [data-s]{opacity:0}
 .js:not(.rm) .lx-story:not(.on) [data-k="draw"]{stroke-dashoffset:1}
 
 /* sicurezza: quattro garanzie in fila */
-.lx-g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(56px,8vh,80px);border-top:1px solid var(--l1)}
-.lx-g4 .cell{padding:30px 28px 6px;border-right:1px solid var(--l1)}
+.lx-g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(56px,8vh,80px);border-top:1px solid var(--dl)}
+.lx-g4 .cell{padding:30px 28px 6px;border-right:1px solid var(--dl)}
 .lx-g4 .cell:first-child{padding-left:0}
 .lx-g4 .cell:last-child{border-right:0;padding-right:0}
 .lx-g4 svg{display:block;width:40px;height:40px;margin-bottom:34px;overflow:visible}
-.lx-g4 svg *{fill:none;stroke:var(--ink);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
-.lx-g4 svg .hi{stroke:var(--rust)}
+.lx-g4 svg *{fill:none;stroke:var(--t2);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.lx-g4 svg .hi{stroke:var(--rust-n)}
 .lx-g4 h3{font:600 16px/1.3 var(--display);letter-spacing:-.01em}
-.lx-g4 p{margin-top:8px;font-size:14.5px;line-height:1.55;color:var(--ink3)}
+.lx-g4 p{margin-top:8px;font-size:14.5px;line-height:1.55;color:var(--t3)}
 
 /* chi siamo */
 .lx-about{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:clamp(56px,8vh,72px)}
 .lx-box{padding:28px 30px 14px;border-radius:16px}
 .lx-box h3{margin-bottom:14px;font:500 11.5px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase}
-.lx-box li{padding:14px 0;border-top:1px solid var(--l1);font-size:15.5px;line-height:1.5}
-.lx-box.yes{background:linear-gradient(180deg,#1C1B19,#141311 60%);color:var(--d1);box-shadow:inset 0 0 0 1px rgba(255,255,255,.06),0 50px 80px -46px rgba(20,19,17,.6)}
-.lx-box.yes h3{color:var(--rust-n)}
-.lx-box.yes li{border-color:rgba(255,255,255,.08)}
-.lx-box.no{border:1px dashed var(--l3);color:var(--ink3)}
-.lx-box.no h3{color:var(--ink4)}
-.lx-name{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;column-gap:48px;row-gap:14px;margin-top:12px;padding:26px 30px;border-radius:16px;background:var(--paper2);box-shadow:inset 0 0 0 1px var(--l1)}
+.lx-box li{padding:14px 0;border-top:1px solid var(--dl);font-size:15.5px;line-height:1.5}
+.lx-box.yes{background:linear-gradient(180deg,#1E1C1A,#161513 55%);color:var(--t1);box-shadow:inset 0 0 0 1px rgba(255,255,255,.07),0 50px 100px -40px rgba(0,0,0,.9)}
+.lx-box.yes h3{color:var(--rust-l)}
+.lx-box.no{border:1px dashed rgba(255,255,255,.2);color:var(--t3)}
+.lx-box.no h3{color:var(--t3)}
+.lx-name{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;column-gap:48px;row-gap:14px;margin-top:12px;padding:26px 30px;border-radius:16px;background:var(--bg2);box-shadow:inset 0 0 0 1px var(--dl)}
 .lx-name h3{font:600 17px/1.3 var(--display);letter-spacing:-.01em}
-.lx-name div p{margin-top:6px;font-size:15px;line-height:1.6;color:var(--ink3);max-width:52em}
-.lx-name .pl{font:400 12.5px/1.6 var(--mono);color:var(--ink4);text-align:right}
+.lx-name div p{margin-top:6px;font-size:15px;line-height:1.6;color:var(--t3);max-width:52em}
+.lx-name .pl{font:400 12.5px/1.6 var(--mono);color:var(--t3);text-align:right}
 
-/* il contatto e il piè di pagina nero */
+/* il contatto e il piè di pagina, sullo stesso fondo */
 .lx-close{padding:clamp(130px,18vh,170px) 0 clamp(120px,16vh,150px);text-align:center}
 .lx-close .lx-cap{justify-content:center}
 .lx-close h2{margin-top:26px;font:600 clamp(34px,3.6vw,52px)/1.06 var(--display);letter-spacing:-.02em;text-wrap:balance}
-.lx-close .wrap>p:not(.lx-cap){margin-top:20px;font-size:17px;color:var(--ink3)}
+.lx-close .wrap>p:not(.lx-cap){margin-top:20px;font-size:17px;color:var(--t3)}
 .lx-ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:34px}
-.lx-ft{background:var(--ink);color:var(--d2);padding:72px 0 36px;font-size:14px}
+.lx-ft{padding:72px 0 36px;border-top:1px solid var(--dl);color:var(--t2);font-size:14px}
 .lx-ft-in{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(3,minmax(0,1fr));column-gap:32px;row-gap:36px}
-.lx-ft .brand{color:var(--d1)}
-.lx-ft-b p{margin-top:16px;max-width:20em;color:var(--d3)}
-.lx-ft h4{margin-bottom:14px;font:500 13px/1 var(--sans);color:var(--d1)}
-.lx-ft-c a,.lx-ft-c span{display:block;padding:5px 0;color:var(--d3);transition:color .15s var(--ease)}
-.lx-ft-c a:hover{color:var(--d1)}
-.lx-ft-bot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 20px;margin-top:64px;padding-top:22px;border-top:1px solid var(--dl);font:400 12.5px/1 var(--mono);color:var(--d4)}
+.lx-ft .brand{color:var(--t1)}
+.lx-ft-b p{margin-top:16px;max-width:20em;color:var(--t3)}
+.lx-ft h4{margin-bottom:14px;font:500 13px/1 var(--sans);color:var(--t1)}
+.lx-ft-c a,.lx-ft-c span{display:block;padding:5px 0;color:var(--t3);transition:color .15s var(--ease)}
+.lx-ft-c a:hover{color:var(--t1)}
+.lx-ft-bot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 20px;margin-top:64px;padding-top:22px;border-top:1px solid var(--dl);font:400 12.5px/1 var(--mono);color:var(--t3)}
 
 /* ── comparsa al primo caricamento (una volta) ── */
 .js .intro{opacity:0;transform:translateY(14px);filter:blur(6px)}
 .js.ready .intro{opacity:1;transform:none;filter:none;transition:opacity .9s var(--ease),transform .9s var(--ease),filter .9s var(--ease);transition-delay:calc(var(--d,0) * 1ms)}
 .js .nav{opacity:0}
-.js.ready .nav{opacity:1;transition:opacity .8s var(--ease) .1s,transform .38s var(--ease),background-color .3s var(--ease),box-shadow .3s var(--ease),color .3s var(--ease)}
+.js.ready .nav{opacity:1;transition:opacity .8s var(--ease) .1s,transform .38s var(--ease),background-color .3s var(--ease),box-shadow .3s var(--ease)}
 .rm .nav,.js.ready.rm .nav,.rm .sw-p{transition:none}
 
 /* ── telefono e tablet ── */
@@ -303,8 +288,8 @@ section{position:relative}
   .lx-canvas{position:relative;left:auto;top:auto;width:auto;height:auto;transform:none;display:flex;flex-direction:column;gap:14px}
   .lx-canvas>*{position:relative!important;left:auto!important;top:auto!important;width:auto!important;height:auto!important}
   .lx-g4{grid-template-columns:1fr 1fr}
-  .lx-g4 .cell{padding:28px 20px 30px 0!important;border-right:0;border-bottom:1px solid var(--l1)}
-  .lx-g4 .cell:nth-child(odd){padding-right:20px!important;border-right:1px solid var(--l1)}
+  .lx-g4 .cell{padding:28px 20px 30px 0!important;border-right:0;border-bottom:1px solid var(--dl)}
+  .lx-g4 .cell:nth-child(odd){padding-right:20px!important;border-right:1px solid var(--dl)}
   .lx-g4 .cell:nth-child(even){padding-left:20px!important}
   .lx-g4 .cell:nth-last-child(-n+2){border-bottom:0}
   .lx-about{grid-template-columns:1fr}
@@ -319,7 +304,7 @@ section{position:relative}
   .lx-jr .p,.lx-jr.h span:nth-child(3),.lx-chain{display:none}
   .lx-chk{padding:0 14px;font-size:13.5px}
   .lx-g4{grid-template-columns:1fr}
-  .lx-g4 .cell,.lx-g4 .cell:nth-child(odd),.lx-g4 .cell:nth-child(even){padding:26px 0!important;border-right:0!important;border-bottom:1px solid var(--l1)!important}
+  .lx-g4 .cell,.lx-g4 .cell:nth-child(odd),.lx-g4 .cell:nth-child(even){padding:26px 0!important;border-right:0!important;border-bottom:1px solid var(--dl)!important}
   .lx-g4 .cell:last-child{border-bottom:0!important}
   .lx-g4 svg{margin-bottom:22px}
   .lx-name{grid-template-columns:1fr}
@@ -339,7 +324,7 @@ section{position:relative}
 .rm .tun-end{position:relative;inset:auto;display:block;margin-top:72px;text-align:center}
 .rm .tun-last{opacity:1}
 @media (max-width:720px){.rm .tun-world{grid-template-columns:1fr}}
-.rm .page-light{margin-top:0}
+.rm .page{margin-top:0}
 .rm .lx-story [data-s]{opacity:1!important;filter:none!important;transform:none!important;stroke-dashoffset:0!important}
 </style>
 </head>
@@ -404,15 +389,15 @@ section{position:relative}
     <p class="tun-cue">Derulați<i></i></p>
   </div>
 </section>
-<!-- la maschera finale: l'ultima frase, ritagliata nel buio sopra la pagina chiara -->
+<!-- la maschera finale: l'ultima frase, ritagliata nel buio sopra la pagina -->
 <div class="mk" id="mk" aria-hidden="true">
-  <div class="mk-l mk-mul"><p class="hl mk-t">Stau <span class="mk-f">l</span>a baza<br>soluțiilor noastre.</p></div>
-  <div class="mk-l mk-lit"></div>
-  <div class="mk-l mk-edge"><p class="hl mk-t">Stau la baza<br>soluțiilor noastre.</p></div>
+  <div class="mk-l mk-mul"><div class="mk-c"><p class="hl mk-t">Stau <span class="mk-f">l</span>a baza<br>soluțiilor noastre.</p></div></div>
+  <div class="mk-l mk-lit"><div class="mk-c"><p class="hl mk-t">Stau la baza<br>soluțiilor noastre.</p></div></div>
+  <div class="mk-l mk-fill"><div class="mk-c"><p class="hl mk-t">Stau la baza<br>soluțiilor noastre.</p></div></div>
 </div>
 
-<!-- ═══ 2 · la pagina chiara ═══ -->
-<div class="page-light" id="light">
+<!-- ═══ 2 · la pagina (scura come tutto il sito) ═══ -->
+<div class="page" id="pagina">
 
 <!-- 1.0 · i principi: una frase ferma e tre figure al tratto -->
 <section class="lx-sec lx-first" id="principii">
@@ -537,15 +522,9 @@ const io = new IntersectionObserver(es => { for (const e of es) for (const o of 
 addEventListener('scroll', measure, { passive: true });
 addEventListener('resize', () => { for (const o of parts) if (o.resize) o.resize(); for (const o of parts) o.dirty = true; measure(); });
 
-/* ═════════════ menu: chiaro sul tunnel, scuro sulla pagina chiara ═════════════ */
-const nav = $('#nav'), light = $('#light');
-let maskDark = false;
-const onNav = () => {
-  const lt = light.getBoundingClientRect().top;
-  const onLight = lt <= 64 && $('.ft').getBoundingClientRect().top > 64 && !maskDark;
-  nav.classList.toggle('on-light', onLight);
-  nav.classList.toggle('on-dark', !onLight && scrollY > 8);
-};
+/* ═════════════ menu: sempre su fondo scuro; prende il suo velo appena si scorre ═════════════ */
+const nav = $('#nav'), pageEl = $('#pagina');
+const onNav = () => nav.classList.toggle('on-dark', scrollY > 8);
 addEventListener('scroll', onNav, { passive: true }); addEventListener('resize', onNav); onNav();
 const spy = new IntersectionObserver(es => {
   for (const e of es) if (e.isIntersecting) $$('.links>a').forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id));
@@ -605,16 +584,17 @@ nav.addEventListener('focusin', () => nav.classList.toggle('up', false));
    1,12 → 1,6  il nocciolo svanisce mentre passa l'ultima parola; al suo posto si accende, da sola, l'ultima frase,
                «Stau la baza soluțiilor noastre.» (la fila delle quattro parole sotto la frase è uscita il 30/11,
                e con lei il tratto di scroll che occupava: un elemento in più, che non serviva);
-   1,70        la frase, appena accesa, passa alla maschera (tre strati fissi con le stesse righe): dentro le
-               lettere c'è carta;
-   1,5 → 2,5   sotto sale la pagina chiara e la si vede nelle lettere;
+   1,70        la frase, appena accesa, passa alla maschera (tre strati fissi con le stesse righe);
+   1,72 → 1,96 la frase accesa si spegne e attorno cresce il bagliore del tunnel: le lettere restano sagome scure in
+               controluce, e dentro c'è la pagina, scura come il tunnel. Nessun lampo: la luce resta fuori;
+   1,5 → 2,5   sotto sale la pagina e la si vede nelle lettere;
    1,78 → 2,42 si entra nella «l» di «la», finché la pagina riempie lo schermo; a 2,5 la pagina è in cima.
    Tutto torna indietro scorrendo all'insù. Niente scorre da solo. */
 {
   const el = $('.tunnel'), pin = $('#tun-pin'), title = $('#tun-title'), hw = $('#tun-h');
   const fades = $$('.tun-title .tf');
   const end = $('#tun-end'), last = $('.tun-last', end);
-  const mk = $('#mk'), mkT = $$('#mk .mk-t'), mkEdge = $('#mk .mk-edge'), mkF = $('#mk .mk-f');
+  const mk = $('#mk'), mkT = $$('#mk .mk-t'), mkFill = $('#mk .mk-fill'), mkLit = $('#mk .mk-lit'), mkLitT = $('.mk-t', mkLit), mkF = $('#mk .mk-f');
   const S0 = 0.16, SP = 0.17, DUR = 1.0, R0 = 1.12, M0 = 1.70, Z0 = 1.78, Z1 = 2.5;   /* Z1 + 1 = altezza del tunnel (350vh) */
   const pairs = $$('.pr', el).map((n, i) => {
     const q = $('.q', n);
@@ -698,9 +678,9 @@ nav.addEventListener('focusin', () => nav.classList.toggle('up', false));
     const nw = P.words.length;
     P.words.forEach((w, i) => { w.style.opacity = (0.12 + 0.88 * clamp01((pw - (i / nw) * 0.6) / 0.4)).toFixed(3); });
   }
-  /* le frasi grandi (1.0 Principii, 3.0 Despre noi): ogni parola parte chiarissima e diventa scura mentre si scorre;
-     la prima frase arriva al nero, il resto quasi nero */
-  const ST0 = [229, 223, 213], STB = [20, 19, 17], STR = [43, 42, 40];
+  /* le frasi grandi (1.0 Principii, 3.0 Despre noi): ogni parola parte appena visibile e si accende mentre si scorre;
+     la prima frase arriva al chiaro pieno, il resto al grigio, come la frase di privacybox.html */
+  const ST0 = [46, 43, 40], STB = [244, 241, 236], STR = [122, 116, 107];
   function splitWords(el) {
     const W = [];
     for (const node of [...el.childNodes]) {
@@ -772,6 +752,9 @@ nav.addEventListener('focusin', () => nav.classList.toggle('up', false));
       last.style.opacity = lp.toFixed(3);
       last.style.filter = lp > 0.995 ? '' : `blur(${((1 - lp) * 8).toFixed(2)}px)`;
       last.style.transform = lp > 0.995 ? '' : `translateY(${((1 - lp) * 16).toFixed(1)}px)`;
+      /* ferma e accesa, la frase torna nel disegno del tunnel: su uno strato suo il browser la appoggia al pixel intero
+         più vicino, e le copie della maschera no; allo scambio le lettere si sposterebbero di una frazione di pixel */
+      last.style.willChange = lp > 0.995 ? 'auto' : '';
       pin.style.setProperty('--cue', (1 - win(s, 0.008, 0.05)).toFixed(3));
       /* le parole: ognuna fa il suo cammino, una dopo l'altra; le vite si sovrappongono */
       for (const P of pairs) {
@@ -798,11 +781,14 @@ nav.addEventListener('focusin', () => nav.classList.toggle('up', false));
         draw(P);
       }
       /* la maschera */
-      const on = s >= M0 - 0.05 && s < Z1;   /* prima la maschera, poi la carta sotto */
+      /* la maschera si accende nello stesso fotogramma in cui il tunnel spegne la sua frase: se per un tratto le due
+         frasi restassero una sull'altra, il bordo delle lettere si vedrebbe ingrossare (i tre strati lo compongono due
+         volte). Gli strati sono già disegnati da prima (classe «pre»), quindi lo scambio non costa un fotogramma */
+      const on = s >= M0 && s < Z1;
       pin.classList.toggle('fin', s >= M0);
-      /* la pagina chiara si mostra solo quando la maschera la copre già: con una spinta forte la pagina, che segue lo
-         scroll vero, arrivava prima della maschera, che lo segue con il piccolo ritardo, e lampeggiava bianca */
-      light.style.visibility = s >= M0 ? '' : 'hidden';
+      /* la pagina si mostra solo quando la maschera la copre già: con una spinta forte la pagina, che segue lo scroll
+         vero, arriverebbe prima della maschera, che lo segue con il piccolo ritardo */
+      pageEl.style.visibility = s >= M0 ? '' : 'hidden';
       title.style.visibility = s >= R0 + 0.26 ? 'hidden' : '';
       mk.classList.toggle('pre', s > R0 - 0.15 && s < Z1 + 0.3);   /* gli strati si preparano prima, senza scatti all'arrivo */
       mk.classList.toggle('on', on);
@@ -813,15 +799,21 @@ nav.addEventListener('focusin', () => nav.classList.toggle('up', false));
         const u = clamp01((s - Z0) / (Z1 - 0.08 - Z0));
         k = Math.exp(Math.log(geo.kmax) * sm(u));
         mkT.forEach(t => { t.style.transform = k > 1.0005 ? `scale(${k.toFixed(4)})` : ''; });
-        mkEdge.style.opacity = (sm(win(s, M0, M0 + 0.14)) * (1 - sm(win(k, 1.6, 5)))).toFixed(3);
-      } else if (mkEdge.style.opacity !== '' || mkT[0].style.transform !== '') {
-        /* fuori dalla maschera non resta acceso niente: tornando su dallo zoom, il bordo delle lettere (ingrandite)
-           restava visibile sopra il finale, perché la sua opacità in linea vince sulla regola degli strati preparati */
-        mkEdge.style.opacity = '';
+        /* la frase accesa si spegne e il bagliore cresce; nello stesso tempo le lettere si ritagliano nel bagliore
+           (all'inizio non lo toccano: lo strato è identico al fondo del tunnel, e lo scambio non cambia un pixel).
+           Alla fine il bagliore sta solo fuori dalle lettere: restano le sagome */
+        const d = sm(win(s, M0 + 0.02, M0 + 0.26));
+        mkFill.style.opacity = (1 - d).toFixed(3);
+        mkLitT.style.color = `rgba(0,0,0,${d.toFixed(3)})`;
+        mkLit.style.setProperty('--ga', lerp(0.1, 0.28, d).toFixed(3));
+      } else if (mkFill.style.opacity !== '' || mkT[0].style.transform !== '') {
+        /* fuori dalla maschera non resta acceso niente: gli stili in linea vincono sulla regola degli strati preparati,
+           e tornando su dallo zoom le lettere ingrandite resterebbero sopra il finale */
+        mkFill.style.opacity = '';
+        mkLitT.style.color = '';
+        mkLit.style.removeProperty('--ga');
         mkT.forEach(t => { t.style.transform = ''; });
       }
-      const dark = on && k < 25;
-      if (dark !== maskDark) { maskDark = dark; onNav(); }
       const pS = clamp01((s - (Z1 - 0.25)) / 0.55);
       if (Math.abs(pS - stmtP) > 1e-4) { stmtP = pS; paintStmt(pS); }
     }
@@ -889,7 +881,7 @@ function figDurable(svg) {
       const e = easeOut(win(t, 0.08 + i * 0.15, 0.3 + i * 0.15));
       slabs[i].set(P, -4.2, -4.2, i * 1.25 + (1 - e) * 4.2, 8.4, 8.4, 0.62).draw(1).show(e);
       tags[i].style.opacity = (e * (i === N - 1 ? 1 : 0.7)).toFixed(3);
-      if (i === N - 1) tags[i].style.fill = 'var(--rust)';
+      if (i === N - 1) tags[i].style.fill = 'var(--rust-l)';
     }
   };
 }
