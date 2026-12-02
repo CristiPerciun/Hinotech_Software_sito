@@ -29,9 +29,14 @@ pagina sotto la maschera è scura come il tunnel e si entra ancora dalla «l», 
 Repository git proprio su GitHub (`CristiPerciun/Hinotech_Software_sito`, ramo `main`), pubblico dal 19/11,
 escluso da Brainstorming con `.git/info/exclude`.
 
+**I documenti della SRL** non stanno in questo repository, che è pubblico: il concept, la strategia, la ricerca e i
+documenti della società sono nella cartella `Hinotech_SRL/` di Brainstorming, accanto a questa (la mappa è nel suo
+`README.md`). In questo file «Dossier §2.x» è il concept aziendale (CA §2.x), in `Hinotech_SRL/1_Concept_e_strategia/`;
+«dosar §n» è il dosar del 2026, in archivio nel repository del prodotto.
+
 ## Che cosa è
 
-Il sito della casa madre del Dossier Strategico §2.6: chi siamo, principi, portafoglio (PrivacyBox
+Il sito della casa madre del concept aziendale (Dossier §2.6, in `Hinotech_SRL/1_Concept_e_strategia/`): chi siamo, principi, portafoglio (PrivacyBox
 come primo prodotto, «un prodotto di Hinotech Software»), sicurezza e conformità, lavora con noi,
 contatti istituzionali. **Nessun prezzo di prodotto**: i prezzi stanno sui siti di prodotto.
 Chi lo legge: ODA, banche, partner istituzionali, futuri collaboratori, investitori.
